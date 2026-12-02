@@ -1332,6 +1332,19 @@ function selOnly(n){ selectedBrands = new Set([n]); selSync(); }
 function selLabel(){
   if (selIsAll()) return 'Select Brand';
   if (selectedBrands.size === 1) return [...selectedBrands][0];
+  // Name the preset instead of reporting "12 brands", which tells you nothing about
+  // WHICH twelve and is the state most screenshots of this dashboard get taken in.
+  if (DATA && DATA.monthly) {
+    const md = DATA.monthly.find(m => m.month === selectedMonth);
+    if (md) {
+      const spenders = md.brands.filter(b => b.spend > 0);
+      if (spenders.length - 1 === selectedBrands.size
+          && !selectedBrands.has('Skinuva')
+          && spenders.every(b => b.name === 'Skinuva' || selectedBrands.has(b.name))) {
+        return 'All except Skinuva';
+      }
+    }
+  }
   return selectedBrands.size + ' brands';
 }
 let DATA = null, selectedMonth = null, selectedBrand = 'All', trendMode = 'spend_vs_sales', brandBarMode = 'spend', charts = {}, sortKey = 'name', sortDir = 1;
@@ -2150,6 +2163,38 @@ function renderBrandSelector(md) {
 
   const menu = document.createElement('div');
   menu.className = 'brand-dropdown-menu';
+
+  // ── Preset: everything except the dominant brand ──────────────────────────
+  // Skinuva is ~70% of portfolio spend, so it drowns out the other twelve brands in
+  // every chart and average. "How is the rest of the book doing?" is a routine
+  // question and ticking twelve boxes to answer it is not reasonable, so it gets a
+  // one-click preset at the top of the menu.
+  const DOMINANT_BRAND = 'Skinuva';
+  if (brands.some(b => b.name === DOMINANT_BRAND)) {
+    const exRow = document.createElement('div');
+    const exActive = selectedBrands.size === brands.length - 1
+                     && !selectedBrands.has(DOMINANT_BRAND)
+                     && brands.every(b => b.name === DOMINANT_BRAND || selectedBrands.has(b.name));
+    exRow.className = 'brand-dropdown-item' + (exActive ? ' active' : '');
+    exRow.style.cssText = 'font-weight:600;';
+    exRow.innerHTML = '<span style="width:13px;height:13px;border-radius:3px;flex-shrink:0;'
+      + 'border:1px solid ' + (exActive ? 'rgba(129,140,248,0.9)' : 'rgba(255,255,255,0.25)') + ';'
+      + 'background:' + (exActive ? 'rgba(129,140,248,0.9)' : 'transparent') + ';'
+      + 'display:inline-flex;align-items:center;justify-content:center;font-size:9px;color:#0b0b14;font-weight:800;">'
+      + (exActive ? '&#10003;' : '') + '</span>'
+      + '<span>All except ' + DOMINANT_BRAND + '</span>';
+    exRow.onclick = (ev) => {
+      ev.stopPropagation();
+      // Toggle: a second click on an active preset clears back to the full portfolio.
+      if (exActive) { selClear(); }
+      else {
+        selectedBrands = new Set(brands.filter(b => b.name !== DOMINANT_BRAND).map(b => b.name));
+        selSync();
+      }
+      internalAdsMode = false; render();
+    };
+    menu.appendChild(exRow);
+  }
 
   const clearRow = document.createElement('div');
   clearRow.className = 'brand-dropdown-item';
