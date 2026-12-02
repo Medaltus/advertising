@@ -595,7 +595,7 @@
     "shopify": 34304.45,
     "walmart": 3289.0,
     "combinedTotalSales": 173527.65,
-    "fetched_at": "2026-12-01T04:28:46Z",
+    "fetched_at": "2026-12-02T01:18:12Z",
     "refunds": 4827.58,
     "refundsSource": "sp-api-finances",
     "netAmazonSales": 131106.62,
@@ -603,28 +603,52 @@
   },
   "November 2026": {
     "amazon": {
-      "spend": 17842.66,
-      "adSales": 59916.66,
-      "totalSales": 142276.55,
-      "orders": 770,
-      "clicks": 6174,
-      "impressions": 2229290,
+      "spend": 18066.65,
+      "adSales": 60884.66,
+      "totalSales": 150586.52,
+      "orders": 785,
+      "clicks": 6245,
+      "impressions": 2249314,
       "totalSalesSource": "sp-api-brand-filtered"
     },
     "google": {
-      "spend": 7721.77,
-      "adSales": 17448.28,
-      "conversions": 163,
-      "clicks": 3252,
-      "impressions": 519572
+      "spend": 8351.42,
+      "adSales": 19208.28,
+      "conversions": 178,
+      "clicks": 3427,
+      "impressions": 549752
     },
-    "shopify": 0.0,
-    "walmart": 1308.0,
-    "combinedTotalSales": 143584.55,
-    "fetched_at": "2026-12-01T04:28:46Z",
+    "shopify": 45250.83,
+    "walmart": 1372.0,
+    "combinedTotalSales": 197209.35,
+    "fetched_at": "2026-12-02T01:18:12Z",
     "refunds": 5476.6,
     "refundsSource": "sp-api-finances",
-    "netAmazonSales": 136799.95,
-    "netCombinedTotalSales": 138107.95
+    "netAmazonSales": 145109.92,
+    "netCombinedTotalSales": 191732.75
+  },
+  "December 2026": {
+    "amazon": {
+      "spend": 512.57,
+      "adSales": 1381.99,
+      "totalSales": null,
+      "orders": 17,
+      "clicks": 170,
+      "impressions": 62887,
+      "totalSalesSource": "unavailable (brand missing from SP-API response)"
+    },
+    "google": {
+      "spend": 0.0,
+      "adSales": 0.0,
+      "conversions": 0,
+      "clicks": 0,
+      "impressions": 0
+    },
+    "shopify": 0.0,
+    "walmart": 0.0,
+    "combinedTotalSales": null,
+    "fetched_at": "2026-12-02T01:18:12Z",
+    "refunds": 0.0,
+    "refundsSource": "sp-api-finances"
   }
 }

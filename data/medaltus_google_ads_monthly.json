@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T05:07:03Z",
+  "fetched_at": "2026-12-02T02:04:55Z",
   "monthly_summary": {
     "July 2025": {
       "impressions": 26,
@@ -162,14 +162,24 @@
       "cpl": null
     },
     "November 2026": {
-      "impressions": 13020,
-      "clicks": 1178,
-      "spend": 203.78,
+      "impressions": 13017,
+      "clicks": 1177,
+      "spend": 203.4,
       "conversions": 9,
       "revenue": 9.0,
       "cpc": 0.17,
-      "ctr": 0.0905,
-      "cpl": 22.64
+      "ctr": 0.0904,
+      "cpl": 22.6
+    },
+    "December 2026": {
+      "impressions": 294,
+      "clicks": 7,
+      "spend": 2.81,
+      "conversions": 0,
+      "revenue": 0.0,
+      "cpc": 0.4,
+      "ctr": 0.0238,
+      "cpl": null
     }
   },
   "by_month_campaign": [
@@ -934,27 +944,55 @@
       "campaign_id": "24447310929",
       "campaign_name": "Medaltus - Search - eComm Leads 11.26",
       "type": "SEARCH",
-      "impressions": 11104,
-      "clicks": 1123,
-      "spend": 157.84,
+      "impressions": 11102,
+      "clicks": 1122,
+      "spend": 157.46,
       "conversions": 9,
       "revenue": 9.0,
       "cpc": 0.14,
       "ctr": 0.1011,
-      "cpl": 17.54
+      "cpl": 17.5
     },
     {
       "month": "November 2026",
       "campaign_id": "24447289122",
       "campaign_name": "Medaltus - Search - 3PL Leads 11.26",
       "type": "SEARCH",
-      "impressions": 1916,
+      "impressions": 1915,
       "clicks": 55,
       "spend": 45.94,
       "conversions": 0,
       "revenue": 0.0,
       "cpc": 0.84,
       "ctr": 0.0287,
+      "cpl": null
+    },
+    {
+      "month": "December 2026",
+      "campaign_id": "24447289122",
+      "campaign_name": "Medaltus - Search - 3PL Leads 11.26",
+      "type": "SEARCH",
+      "impressions": 285,
+      "clicks": 7,
+      "spend": 2.81,
+      "conversions": 0,
+      "revenue": 0.0,
+      "cpc": 0.4,
+      "ctr": 0.0246,
+      "cpl": null
+    },
+    {
+      "month": "December 2026",
+      "campaign_id": "24585512098",
+      "campaign_name": "Medaltus - Search - eComm Leads 11.26 #2",
+      "type": "SEARCH",
+      "impressions": 9,
+      "clicks": 0,
+      "spend": 0.0,
+      "conversions": 0,
+      "revenue": 0.0,
+      "cpc": null,
+      "ctr": 0.0,
       "cpl": null
     }
   ]
