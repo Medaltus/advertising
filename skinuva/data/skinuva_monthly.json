@@ -603,25 +603,25 @@
   },
   "November 2026": {
     "amazon": {
-      "spend": 18066.65,
+      "spend": 18069.62,
       "adSales": 60884.66,
       "totalSales": 150586.52,
       "orders": 785,
-      "clicks": 6245,
-      "impressions": 2249314,
+      "clicks": 6246,
+      "impressions": 2252610,
       "totalSalesSource": "sp-api-brand-filtered"
     },
     "google": {
-      "spend": 8351.42,
-      "adSales": 19208.28,
-      "conversions": 178,
-      "clicks": 3427,
-      "impressions": 549752
+      "spend": 8392.55,
+      "adSales": 19748.28,
+      "conversions": 183,
+      "clicks": 3440,
+      "impressions": 551629
     },
     "shopify": 45250.83,
     "walmart": 1372.0,
     "combinedTotalSales": 197209.35,
-    "fetched_at": "2026-12-02T01:18:12Z",
+    "fetched_at": "2026-12-02T12:52:25Z",
     "refunds": 5476.6,
     "refundsSource": "sp-api-finances",
     "netAmazonSales": 145109.92,
@@ -629,25 +629,25 @@
   },
   "December 2026": {
     "amazon": {
-      "spend": 512.57,
-      "adSales": 1381.99,
+      "spend": 866.43,
+      "adSales": 1956.99,
       "totalSales": null,
-      "orders": 17,
-      "clicks": 170,
-      "impressions": 62887,
+      "orders": 24,
+      "clicks": 289,
+      "impressions": 89184,
       "totalSalesSource": "unavailable (brand missing from SP-API response)"
     },
     "google": {
-      "spend": 0.0,
-      "adSales": 0.0,
-      "conversions": 0,
-      "clicks": 0,
-      "impressions": 0
+      "spend": 441.88,
+      "adSales": 140.0,
+      "conversions": 2,
+      "clicks": 157,
+      "impressions": 24769
     },
-    "shopify": 0.0,
+    "shopify": 1085.82,
     "walmart": 0.0,
     "combinedTotalSales": null,
-    "fetched_at": "2026-12-02T01:18:12Z",
+    "fetched_at": "2026-12-02T12:52:25Z",
     "refunds": 0.0,
     "refundsSource": "sp-api-finances"
   }

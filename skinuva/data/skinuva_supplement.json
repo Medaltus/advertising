@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-02T01:18:12Z",
+  "fetched_at": "2026-12-02T12:52:25Z",
   "lookback_days": 31,
   "currency": "USD",
   "summary": {
-    "impressions": 2312201,
-    "clicks": 6415,
-    "spend": 18579.22,
-    "sales": 62266.65,
-    "purchases": 802,
+    "impressions": 2341794,
+    "clicks": 6535,
+    "spend": 18936.05,
+    "sales": 62841.65,
+    "purchases": 809,
     "ctr": 0.0028,
-    "cpc": 2.8962,
-    "acos": 29.84,
-    "roas": 3.35,
+    "cpc": 2.8976,
+    "acos": 30.13,
+    "roas": 3.32,
     "totalSales": 150586.52
   },
   "timeline": [
@@ -39,7 +39,7 @@
     },
     {
       "date": "2026-11-03",
-      "impressions": 65991,
+      "impressions": 65990,
       "clicks": 194,
       "spend": 526.6,
       "sales": 2424.99,
@@ -127,7 +127,7 @@
     },
     {
       "date": "2026-11-11",
-      "impressions": 71409,
+      "impressions": 71408,
       "clicks": 197,
       "spend": 507.41,
       "sales": 2104.41,
@@ -171,7 +171,7 @@
     },
     {
       "date": "2026-11-15",
-      "impressions": 81167,
+      "impressions": 81162,
       "clicks": 176,
       "spend": 512.72,
       "sales": 1510.0,
@@ -259,7 +259,7 @@
     },
     {
       "date": "2026-11-23",
-      "impressions": 87008,
+      "impressions": 87004,
       "clicks": 238,
       "spend": 604.27,
       "sales": 2422.59,
@@ -303,7 +303,7 @@
     },
     {
       "date": "2026-11-27",
-      "impressions": 102453,
+      "impressions": 102442,
       "clicks": 285,
       "spend": 953.21,
       "sales": 2749.0,
@@ -336,32 +336,45 @@
     },
     {
       "date": "2026-11-30",
-      "impressions": 105856,
-      "clicks": 280,
-      "spend": 929.91,
+      "impressions": 109174,
+      "clicks": 281,
+      "spend": 932.88,
       "sales": 2392.0,
       "purchases": 33,
-      "acos": 38.88,
-      "roas": 2.57,
+      "acos": 39.0,
+      "roas": 2.56,
       "totalSales": 16145.76
     },
     {
       "date": "2026-12-01",
-      "impressions": 62887,
-      "clicks": 170,
-      "spend": 512.57,
-      "sales": 1381.99,
-      "purchases": 17,
-      "acos": 37.09,
-      "roas": 2.7,
+      "impressions": 89184,
+      "clicks": 289,
+      "spend": 866.43,
+      "sales": 1956.99,
+      "purchases": 24,
+      "acos": 44.27,
+      "roas": 2.26,
       "totalSales": null
     }
   ],
   "campaigns": [
     {
+      "id": 136712096276255,
+      "name": "Skinuva - SP - Scar - BRANDED/NB SECONDARY - KW/Product",
+      "impressions": 278006,
+      "clicks": 1178,
+      "spend": 2873.63,
+      "sales": 14077.68,
+      "purchases": 183,
+      "ctr": 0.0042,
+      "cpc": 2.4394,
+      "acos": 20.41,
+      "roas": 4.9
+    },
+    {
       "id": 323998374938641,
       "name": "Skinuva - SP - Scar - BRANDED MAIN - KW",
-      "impressions": 72178,
+      "impressions": 72304,
       "clicks": 799,
       "spend": 2718.42,
       "sales": 19559.99,
@@ -372,100 +385,87 @@
       "roas": 7.2
     },
     {
-      "id": 136712096276255,
-      "name": "Skinuva - SP - Scar - BRANDED/NB SECONDARY - KW/Product",
-      "impressions": 270774,
-      "clicks": 1113,
-      "spend": 2702.56,
-      "sales": 13927.68,
-      "purchases": 181,
-      "ctr": 0.0041,
-      "cpc": 2.4282,
-      "acos": 19.4,
-      "roas": 5.15
-    },
-    {
       "id": 518107798403243,
       "name": "Skinuva - SP - Scar - M Non-Branded - Exact - Audience_HighPurchaseIntent",
-      "impressions": 292652,
-      "clicks": 542,
-      "spend": 2002.27,
-      "sales": 3160.0,
-      "purchases": 39,
-      "ctr": 0.0019,
-      "cpc": 3.6942,
-      "acos": 63.36,
-      "roas": 1.58
+      "impressions": 305664,
+      "clicks": 555,
+      "spend": 2050.81,
+      "sales": 3380.0,
+      "purchases": 41,
+      "ctr": 0.0018,
+      "cpc": 3.6952,
+      "acos": 60.67,
+      "roas": 1.65
     },
     {
       "id": 167954968501330,
       "name": "Skinuva - SB - M - Scar/Scar+ - Store 6.26",
-      "impressions": 587669,
-      "clicks": 522,
-      "spend": 1944.08,
+      "impressions": 590175,
+      "clicks": 525,
+      "spend": 1954.11,
       "sales": 3776.0,
       "purchases": 50,
       "ctr": 0.0009,
-      "cpc": 3.7243,
-      "acos": 51.49,
-      "roas": 1.94
+      "cpc": 3.7221,
+      "acos": 51.75,
+      "roas": 1.93
     },
     {
       "id": 406203289932613,
       "name": "Skinuva - SP - Scar - Competitor Targeting",
-      "impressions": 152381,
-      "clicks": 511,
-      "spend": 1598.75,
-      "sales": 4106.2,
-      "purchases": 54,
+      "impressions": 152488,
+      "clicks": 516,
+      "spend": 1616.26,
+      "sales": 4271.2,
+      "purchases": 56,
       "ctr": 0.0034,
-      "cpc": 3.1287,
-      "acos": 38.94,
-      "roas": 2.57
+      "cpc": 3.1323,
+      "acos": 37.84,
+      "roas": 2.64
     },
     {
       "id": 517833975216797,
       "name": "Skinuva - SP - Scar - M Non-Branded - Phrase - Audience_HighPurchaseIntent",
-      "impressions": 267177,
-      "clicks": 515,
-      "spend": 1369.88,
+      "impressions": 270024,
+      "clicks": 527,
+      "spend": 1413.58,
       "sales": 3240.0,
       "purchases": 37,
-      "ctr": 0.0019,
-      "cpc": 2.66,
-      "acos": 42.28,
-      "roas": 2.37
+      "ctr": 0.002,
+      "cpc": 2.6823,
+      "acos": 43.63,
+      "roas": 2.29
     },
     {
       "id": 3742606196226,
       "name": "Skinuva - SP - Scar - Auto - CANADA 7.26",
-      "impressions": 131058,
-      "clicks": 378,
-      "spend": 732.91,
+      "impressions": 131362,
+      "clicks": 379,
+      "spend": 733.17,
       "sales": 1285.35,
       "purchases": 14,
       "ctr": 0.0029,
-      "cpc": 1.9389,
-      "acos": 57.02,
+      "cpc": 1.9345,
+      "acos": 57.04,
       "roas": 1.75
     },
     {
       "id": 220529032320588,
       "name": "Skinuva - SB - M - Scar - NB - 3.26",
-      "impressions": 14749,
-      "clicks": 223,
-      "spend": 700.41,
+      "impressions": 15133,
+      "clicks": 227,
+      "spend": 714.84,
       "sales": 2039.0,
       "purchases": 24,
-      "ctr": 0.0151,
-      "cpc": 3.1409,
-      "acos": 34.35,
-      "roas": 2.91
+      "ctr": 0.015,
+      "cpc": 3.1491,
+      "acos": 35.06,
+      "roas": 2.85
     },
     {
       "id": 484416431108290,
       "name": "Skinuva - SP - Scar - M - Product - Audience_HighPurchaseIntent",
-      "impressions": 36991,
+      "impressions": 36993,
       "clicks": 214,
       "spend": 699.15,
       "sales": 1595.0,
@@ -478,33 +478,33 @@
     {
       "id": 547810297868558,
       "name": "Skinuva Bruise ARC - SP - Exact Match - Audience_High Purchase Intent",
-      "impressions": 33773,
-      "clicks": 135,
-      "spend": 503.84,
+      "impressions": 34177,
+      "clicks": 138,
+      "spend": 517.89,
       "sales": 2219.0,
       "purchases": 33,
       "ctr": 0.004,
-      "cpc": 3.7321,
-      "acos": 22.71,
-      "roas": 4.4
+      "cpc": 3.7528,
+      "acos": 23.34,
+      "roas": 4.28
     },
     {
       "id": 457413881444169,
       "name": "Skinuva Bruise ARC - SP - Product",
-      "impressions": 10700,
-      "clicks": 92,
-      "spend": 350.72,
+      "impressions": 10296,
+      "clicks": 93,
+      "spend": 357.15,
       "sales": 1641.99,
       "purchases": 25,
-      "ctr": 0.0086,
-      "cpc": 3.8122,
-      "acos": 21.36,
-      "roas": 4.68
+      "ctr": 0.009,
+      "cpc": 3.8403,
+      "acos": 21.75,
+      "roas": 4.6
     },
     {
       "id": 361085379482418,
       "name": "Skinuva Brite - SP - Auto",
-      "impressions": 37809,
+      "impressions": 37740,
       "clicks": 135,
       "spend": 349.57,
       "sales": 723.96,
@@ -517,7 +517,7 @@
     {
       "id": 17828482994536,
       "name": "Skinuva Bruise - SP - M 6.26",
-      "impressions": 102551,
+      "impressions": 103269,
       "clicks": 126,
       "spend": 346.48,
       "sales": 976.0,
@@ -530,28 +530,28 @@
     {
       "id": 461070044768139,
       "name": "Skinuva - SD - A - Scar v1",
-      "impressions": 91628,
-      "clicks": 97,
-      "spend": 257.57,
+      "impressions": 92481,
+      "clicks": 99,
+      "spend": 264.17,
       "sales": 488.0,
       "purchases": 7,
       "ctr": 0.0011,
-      "cpc": 2.6554,
-      "acos": 52.78,
-      "roas": 1.89
+      "cpc": 2.6684,
+      "acos": 54.13,
+      "roas": 1.85
     },
     {
       "id": 11656615028207,
       "name": "Skinuva Bruise - SB - Auto 5.26",
-      "impressions": 6272,
-      "clicks": 64,
-      "spend": 253.38,
-      "sales": 96.0,
-      "purchases": 3,
-      "ctr": 0.0102,
-      "cpc": 3.9591,
-      "acos": 263.94,
-      "roas": 0.38
+      "impressions": 6363,
+      "clicks": 67,
+      "spend": 261.06,
+      "sales": 136.0,
+      "purchases": 4,
+      "ctr": 0.0105,
+      "cpc": 3.8964,
+      "acos": 191.96,
+      "roas": 0.52
     },
     {
       "id": 388293394499092,
@@ -569,54 +569,54 @@
     {
       "id": 122012372566532,
       "name": "Skinuva - SP - M - NB Scar HERO CLINICAL 8.26",
-      "impressions": 26914,
-      "clicks": 135,
-      "spend": 234.46,
+      "impressions": 27057,
+      "clicks": 137,
+      "spend": 238.94,
       "sales": 330.0,
       "purchases": 4,
-      "ctr": 0.005,
-      "cpc": 1.7367,
-      "acos": 71.05,
-      "roas": 1.41
+      "ctr": 0.0051,
+      "cpc": 1.7441,
+      "acos": 72.41,
+      "roas": 1.38
     },
     {
       "id": 258496712306781,
       "name": "Skinuva - SP - Brite - Auto - CANADA 7.26",
-      "impressions": 48874,
-      "clicks": 242,
-      "spend": 208.44,
+      "impressions": 49027,
+      "clicks": 245,
+      "spend": 210.93,
       "sales": 82.76,
       "purchases": 1,
       "ctr": 0.005,
-      "cpc": 0.8613,
-      "acos": 251.86,
-      "roas": 0.4
+      "cpc": 0.8609,
+      "acos": 254.87,
+      "roas": 0.39
     },
     {
       "id": 8590466904033,
       "name": "Skinuva Bruise - SP - Manual NB HERO KWs 4.26",
-      "impressions": 30236,
-      "clicks": 69,
-      "spend": 204.57,
+      "impressions": 30436,
+      "clicks": 70,
+      "spend": 209.07,
       "sales": 380.6,
       "purchases": 10,
       "ctr": 0.0023,
-      "cpc": 2.9648,
-      "acos": 53.75,
-      "roas": 1.86
+      "cpc": 2.9867,
+      "acos": 54.93,
+      "roas": 1.82
     },
     {
       "id": 519230732254229,
       "name": "Skinuva - SB - M - Scar+ - v1",
-      "impressions": 1907,
-      "clicks": 51,
-      "spend": 194.74,
+      "impressions": 1952,
+      "clicks": 52,
+      "spend": 197.04,
       "sales": 1134.0,
       "purchases": 15,
-      "ctr": 0.0267,
-      "cpc": 3.8184,
-      "acos": 17.17,
-      "roas": 5.82
+      "ctr": 0.0266,
+      "cpc": 3.7892,
+      "acos": 17.38,
+      "roas": 5.76
     },
     {
       "id": 162664212305184,
@@ -647,12 +647,12 @@
     {
       "id": 555498797323580,
       "name": "Skinuva - SB - M - Bruise ARC- v1",
-      "impressions": 1992,
+      "impressions": 2000,
       "clicks": 40,
       "spend": 138.09,
       "sales": 174.15,
       "purchases": 4,
-      "ctr": 0.0201,
+      "ctr": 0.02,
       "cpc": 3.4523,
       "acos": 79.29,
       "roas": 1.26
@@ -660,12 +660,12 @@
     {
       "id": 266304761884919,
       "name": "Skinuva Brite - SP - M 11.26",
-      "impressions": 8289,
+      "impressions": 8986,
       "clicks": 37,
       "spend": 112.77,
       "sales": 143.98,
       "purchases": 2,
-      "ctr": 0.0045,
+      "ctr": 0.0041,
       "cpc": 3.0478,
       "acos": 78.32,
       "roas": 1.28
@@ -673,20 +673,20 @@
     {
       "id": 210728859605274,
       "name": "Skinuva Bruise - SP - Competitor Product",
-      "impressions": 5065,
+      "impressions": 4984,
       "clicks": 37,
-      "spend": 107.87,
+      "spend": 109.55,
       "sales": 152.0,
       "purchases": 3,
-      "ctr": 0.0073,
-      "cpc": 2.9154,
-      "acos": 70.97,
-      "roas": 1.41
+      "ctr": 0.0074,
+      "cpc": 2.9608,
+      "acos": 72.07,
+      "roas": 1.39
     },
     {
       "id": 196378975034114,
       "name": "Skinuva Bruise - SP - Auto",
-      "impressions": 12390,
+      "impressions": 12472,
       "clicks": 51,
       "spend": 104.51,
       "sales": 481.0,
@@ -699,7 +699,7 @@
     {
       "id": 243483412386915,
       "name": "Skinuva - Scar - SB - M NB - Video 10.26",
-      "impressions": 994,
+      "impressions": 997,
       "clicks": 17,
       "spend": 70.93,
       "sales": 254.0,
@@ -712,12 +712,12 @@
     {
       "id": 425153213345413,
       "name": "Skinuva Bruise ARC - SP - Phrase Match - Audience_High Purchase Intent",
-      "impressions": 3388,
+      "impressions": 3498,
       "clicks": 23,
       "spend": 50.17,
       "sales": 85.0,
       "purchases": 2,
-      "ctr": 0.0068,
+      "ctr": 0.0066,
       "cpc": 2.1813,
       "acos": 59.02,
       "roas": 1.69
@@ -725,12 +725,12 @@
     {
       "id": 362147717828189,
       "name": "Skinuva - SB - Stretch - Pregnancy",
-      "impressions": 2041,
+      "impressions": 2096,
       "clicks": 18,
       "spend": 45.84,
       "sales": 0.0,
       "purchases": 0,
-      "ctr": 0.0088,
+      "ctr": 0.0086,
       "cpc": 2.5467,
       "acos": null,
       "roas": 0.0
@@ -738,12 +738,12 @@
     {
       "id": 421029899919297,
       "name": "Skinuva - SB - Stretch - General",
-      "impressions": 798,
+      "impressions": 825,
       "clicks": 12,
       "spend": 12.76,
       "sales": 0.0,
       "purchases": 0,
-      "ctr": 0.015,
+      "ctr": 0.0145,
       "cpc": 1.0633,
       "acos": null,
       "roas": 0.0
@@ -751,13 +751,13 @@
     {
       "id": 72420044913484,
       "name": "Skinuva Brite - SB - M 11.26",
-      "impressions": 1676,
-      "clicks": 4,
-      "spend": 5.36,
+      "impressions": 1714,
+      "clicks": 5,
+      "spend": 6.45,
       "sales": 0.0,
       "purchases": 0,
-      "ctr": 0.0024,
-      "cpc": 1.34,
+      "ctr": 0.0029,
+      "cpc": 1.29,
       "acos": null,
       "roas": 0.0
     },
@@ -789,24 +789,24 @@
       "name": "Skinuva - SP - Scar - BRANDED/NB SECONDARY - KW/Product",
       "state": "enabled",
       "dailyBudget": 120.0,
-      "recentSpend": 87.18,
-      "pacingPct": 72.6
+      "recentSpend": 92.7,
+      "pacingPct": 77.2
     },
     {
       "id": 517833975216797,
       "name": "Skinuva - SP - Scar - M Non-Branded - Phrase - Audience_HighPurchaseIntent",
       "state": "enabled",
       "dailyBudget": 50.0,
-      "recentSpend": 44.19,
-      "pacingPct": 88.4
+      "recentSpend": 45.6,
+      "pacingPct": 91.2
     },
     {
       "id": 518107798403243,
       "name": "Skinuva - SP - Scar - M Non-Branded - Exact - Audience_HighPurchaseIntent",
       "state": "enabled",
       "dailyBudget": 50.0,
-      "recentSpend": 64.59,
-      "pacingPct": 129.2
+      "recentSpend": 66.16,
+      "pacingPct": 132.3
     },
     {
       "id": 196378975034114,
@@ -829,24 +829,24 @@
       "name": "Skinuva Bruise ARC - SP - Exact Match - Audience_High Purchase Intent",
       "state": "enabled",
       "dailyBudget": 30.0,
-      "recentSpend": 16.25,
-      "pacingPct": 54.2
+      "recentSpend": 16.71,
+      "pacingPct": 55.7
     },
     {
       "id": 406203289932613,
       "name": "Skinuva - SP - Scar - Competitor Targeting",
       "state": "enabled",
       "dailyBudget": 30.0,
-      "recentSpend": 51.57,
-      "pacingPct": 171.9
+      "recentSpend": 52.14,
+      "pacingPct": 173.8
     },
     {
       "id": 167954968501330,
       "name": "Skinuva - SB - M - Scar/Scar+ - Store 6.26",
       "state": "enabled",
       "dailyBudget": 30.0,
-      "recentSpend": 62.71,
-      "pacingPct": 209.0
+      "recentSpend": 63.04,
+      "pacingPct": 210.1
     },
     {
       "id": 484416431108290,
@@ -869,8 +869,8 @@
       "name": "Skinuva - SB - M - Scar - NB - 3.26",
       "state": "enabled",
       "dailyBudget": 20.0,
-      "recentSpend": 22.59,
-      "pacingPct": 113.0
+      "recentSpend": 23.06,
+      "pacingPct": 115.3
     },
     {
       "id": 243483412386915,
@@ -885,32 +885,32 @@
       "name": "Skinuva Bruise - SP - Manual NB HERO KWs 4.26",
       "state": "enabled",
       "dailyBudget": 15.0,
-      "recentSpend": 6.6,
-      "pacingPct": 44.0
+      "recentSpend": 6.74,
+      "pacingPct": 45.0
     },
     {
       "id": 457413881444169,
       "name": "Skinuva Bruise ARC - SP - Product",
       "state": "enabled",
       "dailyBudget": 15.0,
-      "recentSpend": 11.31,
-      "pacingPct": 75.4
+      "recentSpend": 11.52,
+      "pacingPct": 76.8
     },
     {
       "id": 461070044768139,
       "name": "Skinuva - SD - A - Scar v1",
       "state": "enabled",
       "dailyBudget": 15.0,
-      "recentSpend": 8.31,
-      "pacingPct": 55.4
+      "recentSpend": 8.52,
+      "pacingPct": 56.8
     },
     {
       "id": 258496712306781,
       "name": "Skinuva - SP - Brite - Auto - CANADA 7.26",
       "state": "enabled",
       "dailyBudget": 10.95,
-      "recentSpend": 6.72,
-      "pacingPct": 61.4
+      "recentSpend": 6.8,
+      "pacingPct": 62.1
     },
     {
       "id": 162664212305184,
@@ -925,8 +925,8 @@
       "name": "Skinuva - SP - M - NB Scar HERO CLINICAL 8.26",
       "state": "enabled",
       "dailyBudget": 10.0,
-      "recentSpend": 7.56,
-      "pacingPct": 75.6
+      "recentSpend": 7.71,
+      "pacingPct": 77.1
     },
     {
       "id": 266304761884919,
@@ -973,24 +973,24 @@
       "name": "Skinuva Bruise - SB - Auto 5.26",
       "state": "enabled",
       "dailyBudget": 10.0,
-      "recentSpend": 8.17,
-      "pacingPct": 81.7
+      "recentSpend": 8.42,
+      "pacingPct": 84.2
     },
     {
       "id": 72420044913484,
       "name": "Skinuva Brite - SB - M 11.26",
       "state": "enabled",
       "dailyBudget": 10.0,
-      "recentSpend": 0.17,
-      "pacingPct": 1.7
+      "recentSpend": 0.21,
+      "pacingPct": 2.1
     },
     {
       "id": 519230732254229,
       "name": "Skinuva - SB - M - Scar+ - v1",
       "state": "enabled",
       "dailyBudget": 10.0,
-      "recentSpend": 6.28,
-      "pacingPct": 62.8
+      "recentSpend": 6.36,
+      "pacingPct": 63.6
     },
     {
       "id": 555498797323580,
@@ -1005,8 +1005,8 @@
       "name": "Skinuva Bruise - SP - Competitor Product",
       "state": "enabled",
       "dailyBudget": 6.0,
-      "recentSpend": 3.48,
-      "pacingPct": 58.0
+      "recentSpend": 3.53,
+      "pacingPct": 58.9
     },
     {
       "id": 421029899919297,
@@ -1029,16 +1029,16 @@
       "name": "Skinuva - SP - Scar - Auto - CANADA 7.26",
       "state": "enabled",
       "dailyBudget": 3.65,
-      "recentSpend": 23.64,
-      "pacingPct": 647.7
+      "recentSpend": 23.65,
+      "pacingPct": 648.0
     }
   ],
   "search_terms": [
     {
       "query": "skinuva scar cream",
-      "impressions": 31664,
-      "clicks": 621,
-      "spend": 2001.24,
+      "impressions": 31571,
+      "clicks": 622,
+      "spend": 2004.69,
       "sales": 17047.48,
       "purchases": 211,
       "daily": [
@@ -1276,7 +1276,7 @@
         },
         {
           "date": "2026-11-30",
-          "impressions": 2208,
+          "impressions": 2192,
           "clicks": 26,
           "spend": 105.88,
           "sales": 392.0,
@@ -1284,25 +1284,25 @@
         },
         {
           "date": "2026-12-01",
-          "impressions": 945,
-          "clicks": 15,
-          "spend": 52.47,
+          "impressions": 868,
+          "clicks": 16,
+          "spend": 55.92,
           "sales": 434.99,
-          "cpc": 3.498
+          "cpc": 3.495
         }
       ],
-      "acos": 11.74,
-      "cvr": 0.3398,
-      "ctr": 0.0196,
-      "cpc": 3.2226
+      "acos": 11.76,
+      "cvr": 0.3392,
+      "ctr": 0.0197,
+      "cpc": 3.223
     },
     {
       "query": "scar cream",
-      "impressions": 283280,
-      "clicks": 552,
-      "spend": 1838.13,
-      "sales": 3333.87,
-      "purchases": 43,
+      "impressions": 292964,
+      "clicks": 565,
+      "spend": 1888.87,
+      "sales": 3553.87,
+      "purchases": 45,
       "daily": [
         {
           "date": "2026-11-01",
@@ -1450,7 +1450,7 @@
         },
         {
           "date": "2026-11-19",
-          "impressions": 9960,
+          "impressions": 9959,
           "clicks": 22,
           "spend": 64.4,
           "sales": 160.0,
@@ -1514,7 +1514,7 @@
         },
         {
           "date": "2026-11-27",
-          "impressions": 18844,
+          "impressions": 18836,
           "clicks": 39,
           "spend": 165.2,
           "sales": 132.0,
@@ -1530,7 +1530,7 @@
         },
         {
           "date": "2026-11-29",
-          "impressions": 26721,
+          "impressions": 26722,
           "clicks": 36,
           "spend": 150.88,
           "sales": 308.0,
@@ -1538,7 +1538,7 @@
         },
         {
           "date": "2026-11-30",
-          "impressions": 20322,
+          "impressions": 20055,
           "clicks": 33,
           "spend": 127.66,
           "sales": 248.0,
@@ -1546,23 +1546,23 @@
         },
         {
           "date": "2026-12-01",
-          "impressions": 4673,
-          "clicks": 11,
-          "spend": 42.87,
-          "sales": 0.0,
-          "cpc": 3.8973
+          "impressions": 14632,
+          "clicks": 24,
+          "spend": 93.61,
+          "sales": 220.0,
+          "cpc": 3.9004
         }
       ],
-      "acos": 55.14,
-      "cvr": 0.0779,
+      "acos": 53.15,
+      "cvr": 0.0796,
       "ctr": 0.0019,
-      "cpc": 3.3299
+      "cpc": 3.3431
     },
     {
       "query": "skinuva",
-      "impressions": 25226,
-      "clicks": 331,
-      "spend": 797.35,
+      "impressions": 25613,
+      "clicks": 333,
+      "spend": 803.99,
       "sales": 5792.09,
       "purchases": 69,
       "daily": [
@@ -1800,7 +1800,7 @@
         },
         {
           "date": "2026-11-30",
-          "impressions": 895,
+          "impressions": 1276,
           "clicks": 15,
           "spend": 46.33,
           "sales": 336.0,
@@ -1808,25 +1808,25 @@
         },
         {
           "date": "2026-12-01",
-          "impressions": 280,
-          "clicks": 22,
-          "spend": 80.35,
+          "impressions": 286,
+          "clicks": 24,
+          "spend": 86.99,
           "sales": 340.0,
-          "cpc": 3.6523
+          "cpc": 3.6246
         }
       ],
-      "acos": 13.77,
-      "cvr": 0.2085,
-      "ctr": 0.0131,
-      "cpc": 2.4089
+      "acos": 13.88,
+      "cvr": 0.2072,
+      "ctr": 0.013,
+      "cpc": 2.4144
     },
     {
       "query": "b00g17u5k6",
-      "impressions": 36212,
-      "clicks": 146,
-      "spend": 491.83,
-      "sales": 1284.0,
-      "purchases": 16,
+      "impressions": 37283,
+      "clicks": 148,
+      "spend": 499.93,
+      "sales": 1389.0,
+      "purchases": 17,
       "daily": [
         {
           "date": "2026-11-01",
@@ -2006,7 +2006,7 @@
         },
         {
           "date": "2026-11-23",
-          "impressions": 1009,
+          "impressions": 1008,
           "clicks": 3,
           "spend": 10.35,
           "sales": 0.0,
@@ -2054,7 +2054,7 @@
         },
         {
           "date": "2026-11-29",
-          "impressions": 1260,
+          "impressions": 1261,
           "clicks": 10,
           "spend": 39.96,
           "sales": 104.0,
@@ -2062,7 +2062,7 @@
         },
         {
           "date": "2026-11-30",
-          "impressions": 2360,
+          "impressions": 2320,
           "clicks": 7,
           "spend": 27.94,
           "sales": 0.0,
@@ -2070,21 +2070,21 @@
         },
         {
           "date": "2026-12-01",
-          "impressions": 2406,
-          "clicks": 6,
-          "spend": 23.4,
-          "sales": 0.0,
-          "cpc": 3.9
+          "impressions": 3517,
+          "clicks": 8,
+          "spend": 31.5,
+          "sales": 105.0,
+          "cpc": 3.9375
         }
       ],
-      "acos": 38.3,
-      "cvr": 0.1096,
+      "acos": 35.99,
+      "cvr": 0.1149,
       "ctr": 0.004,
-      "cpc": 3.3687
+      "cpc": 3.3779
     },
     {
       "query": "b07rcjdfn4",
-      "impressions": 9040,
+      "impressions": 9242,
       "clicks": 115,
       "spend": 468.76,
       "sales": 2273.0,
@@ -2308,7 +2308,7 @@
         },
         {
           "date": "2026-11-30",
-          "impressions": 299,
+          "impressions": 295,
           "clicks": 4,
           "spend": 18.86,
           "sales": 104.0,
@@ -2316,7 +2316,7 @@
         },
         {
           "date": "2026-12-01",
-          "impressions": 128,
+          "impressions": 334,
           "clicks": 1,
           "spend": 1.91,
           "sales": 0.0,
@@ -2325,14 +2325,14 @@
       ],
       "acos": 20.62,
       "cvr": 0.2348,
-      "ctr": 0.0127,
+      "ctr": 0.0124,
       "cpc": 4.0762
     },
     {
       "query": "scar gel",
-      "impressions": 45750,
-      "clicks": 174,
-      "spend": 459.93,
+      "impressions": 48586,
+      "clicks": 175,
+      "spend": 464.25,
       "sales": 684.0,
       "purchases": 9,
       "daily": [
@@ -2506,7 +2506,7 @@
         },
         {
           "date": "2026-11-29",
-          "impressions": 4594,
+          "impressions": 4598,
           "clicks": 15,
           "spend": 37.78,
           "sales": 0.0,
@@ -2514,7 +2514,7 @@
         },
         {
           "date": "2026-11-30",
-          "impressions": 2719,
+          "impressions": 4726,
           "clicks": 24,
           "spend": 50.29,
           "sales": 252.0,
@@ -2522,21 +2522,21 @@
         },
         {
           "date": "2026-12-01",
-          "impressions": 255,
-          "clicks": 3,
-          "spend": 9.08,
+          "impressions": 1080,
+          "clicks": 4,
+          "spend": 13.4,
           "sales": 0.0,
-          "cpc": 3.0267
+          "cpc": 3.35
         }
       ],
-      "acos": 67.24,
-      "cvr": 0.0517,
-      "ctr": 0.0038,
-      "cpc": 2.6433
+      "acos": 67.87,
+      "cvr": 0.0514,
+      "ctr": 0.0036,
+      "cpc": 2.6529
     },
     {
       "query": "skinuva scar",
-      "impressions": 5466,
+      "impressions": 5474,
       "clicks": 116,
       "spend": 380.51,
       "sales": 2676.99,
@@ -2768,7 +2768,7 @@
         },
         {
           "date": "2026-12-01",
-          "impressions": 66,
+          "impressions": 74,
           "clicks": 2,
           "spend": 6.31,
           "sales": 60.0,
@@ -2779,6 +2779,244 @@
       "cvr": 0.2845,
       "ctr": 0.0212,
       "cpc": 3.2803
+    },
+    {
+      "query": "b0d3fwrqcy",
+      "impressions": 16221,
+      "clicks": 116,
+      "spend": 338.74,
+      "sales": 1316.0,
+      "purchases": 19,
+      "daily": [
+        {
+          "date": "2026-11-01",
+          "impressions": 152,
+          "clicks": 2,
+          "spend": 5.94,
+          "sales": 0.0,
+          "cpc": 2.97
+        },
+        {
+          "date": "2026-11-02",
+          "impressions": 321,
+          "clicks": 1,
+          "spend": 1.56,
+          "sales": 0.0,
+          "cpc": 1.56
+        },
+        {
+          "date": "2026-11-03",
+          "impressions": 123,
+          "clicks": 1,
+          "spend": 3.19,
+          "sales": 0.0,
+          "cpc": 3.19
+        },
+        {
+          "date": "2026-11-04",
+          "impressions": 193,
+          "clicks": 3,
+          "spend": 7.17,
+          "sales": 0.0,
+          "cpc": 2.39
+        },
+        {
+          "date": "2026-11-05",
+          "impressions": 202,
+          "clicks": 2,
+          "spend": 5.65,
+          "sales": 0.0,
+          "cpc": 2.825
+        },
+        {
+          "date": "2026-11-07",
+          "impressions": 183,
+          "clicks": 2,
+          "spend": 3.95,
+          "sales": 60.0,
+          "cpc": 1.975
+        },
+        {
+          "date": "2026-11-08",
+          "impressions": 188,
+          "clicks": 4,
+          "spend": 10.04,
+          "sales": 0.0,
+          "cpc": 2.51
+        },
+        {
+          "date": "2026-11-09",
+          "impressions": 104,
+          "clicks": 1,
+          "spend": 1.56,
+          "sales": 80.0,
+          "cpc": 1.56
+        },
+        {
+          "date": "2026-11-10",
+          "impressions": 78,
+          "clicks": 2,
+          "spend": 6.86,
+          "sales": 0.0,
+          "cpc": 3.43
+        },
+        {
+          "date": "2026-11-11",
+          "impressions": 202,
+          "clicks": 4,
+          "spend": 11.16,
+          "sales": 60.0,
+          "cpc": 2.79
+        },
+        {
+          "date": "2026-11-12",
+          "impressions": 75,
+          "clicks": 1,
+          "spend": 1.8,
+          "sales": 0.0,
+          "cpc": 1.8
+        },
+        {
+          "date": "2026-11-13",
+          "impressions": 233,
+          "clicks": 2,
+          "spend": 6.26,
+          "sales": 0.0,
+          "cpc": 3.13
+        },
+        {
+          "date": "2026-11-14",
+          "impressions": 100,
+          "clicks": 1,
+          "spend": 2.39,
+          "sales": 0.0,
+          "cpc": 2.39
+        },
+        {
+          "date": "2026-11-15",
+          "impressions": 111,
+          "clicks": 1,
+          "spend": 2.75,
+          "sales": 130.0,
+          "cpc": 2.75
+        },
+        {
+          "date": "2026-11-18",
+          "impressions": 448,
+          "clicks": 5,
+          "spend": 7.36,
+          "sales": 80.0,
+          "cpc": 1.472
+        },
+        {
+          "date": "2026-11-19",
+          "impressions": 87,
+          "clicks": 2,
+          "spend": 3.6,
+          "sales": 150.0,
+          "cpc": 1.8
+        },
+        {
+          "date": "2026-11-20",
+          "impressions": 40,
+          "clicks": 1,
+          "spend": 1.8,
+          "sales": 0.0,
+          "cpc": 1.8
+        },
+        {
+          "date": "2026-11-21",
+          "impressions": 36,
+          "clicks": 1,
+          "spend": 3.19,
+          "sales": 0.0,
+          "cpc": 3.19
+        },
+        {
+          "date": "2026-11-22",
+          "impressions": 156,
+          "clicks": 3,
+          "spend": 6.79,
+          "sales": 60.0,
+          "cpc": 2.2633
+        },
+        {
+          "date": "2026-11-23",
+          "impressions": 983,
+          "clicks": 7,
+          "spend": 19.8,
+          "sales": 108.0,
+          "cpc": 2.8286
+        },
+        {
+          "date": "2026-11-24",
+          "impressions": 572,
+          "clicks": 4,
+          "spend": 11.75,
+          "sales": 0.0,
+          "cpc": 2.9375
+        },
+        {
+          "date": "2026-11-25",
+          "impressions": 823,
+          "clicks": 10,
+          "spend": 32.46,
+          "sales": 0.0,
+          "cpc": 3.246
+        },
+        {
+          "date": "2026-11-26",
+          "impressions": 1499,
+          "clicks": 13,
+          "spend": 41.39,
+          "sales": 48.0,
+          "cpc": 3.1838
+        },
+        {
+          "date": "2026-11-27",
+          "impressions": 1855,
+          "clicks": 12,
+          "spend": 40.26,
+          "sales": 64.0,
+          "cpc": 3.355
+        },
+        {
+          "date": "2026-11-28",
+          "impressions": 1830,
+          "clicks": 9,
+          "spend": 29.7,
+          "sales": 284.0,
+          "cpc": 3.3
+        },
+        {
+          "date": "2026-11-29",
+          "impressions": 1327,
+          "clicks": 6,
+          "spend": 18.8,
+          "sales": 132.0,
+          "cpc": 3.1333
+        },
+        {
+          "date": "2026-11-30",
+          "impressions": 2341,
+          "clicks": 9,
+          "spend": 29.7,
+          "sales": 0.0,
+          "cpc": 3.3
+        },
+        {
+          "date": "2026-12-01",
+          "impressions": 1959,
+          "clicks": 7,
+          "spend": 21.86,
+          "sales": 60.0,
+          "cpc": 3.1229
+        }
+      ],
+      "acos": 25.74,
+      "cvr": 0.1638,
+      "ctr": 0.0072,
+      "cpc": 2.9202
     },
     {
       "query": "skinuva scar gel",
@@ -2971,248 +3209,10 @@
       "cpc": 3.1261
     },
     {
-      "query": "b0d3fwrqcy",
-      "impressions": 16512,
-      "clicks": 114,
-      "spend": 333.38,
-      "sales": 1256.0,
-      "purchases": 18,
-      "daily": [
-        {
-          "date": "2026-11-01",
-          "impressions": 152,
-          "clicks": 2,
-          "spend": 5.94,
-          "sales": 0.0,
-          "cpc": 2.97
-        },
-        {
-          "date": "2026-11-02",
-          "impressions": 321,
-          "clicks": 1,
-          "spend": 1.56,
-          "sales": 0.0,
-          "cpc": 1.56
-        },
-        {
-          "date": "2026-11-03",
-          "impressions": 123,
-          "clicks": 1,
-          "spend": 3.19,
-          "sales": 0.0,
-          "cpc": 3.19
-        },
-        {
-          "date": "2026-11-04",
-          "impressions": 193,
-          "clicks": 3,
-          "spend": 7.17,
-          "sales": 0.0,
-          "cpc": 2.39
-        },
-        {
-          "date": "2026-11-05",
-          "impressions": 202,
-          "clicks": 2,
-          "spend": 5.65,
-          "sales": 0.0,
-          "cpc": 2.825
-        },
-        {
-          "date": "2026-11-07",
-          "impressions": 183,
-          "clicks": 2,
-          "spend": 3.95,
-          "sales": 60.0,
-          "cpc": 1.975
-        },
-        {
-          "date": "2026-11-08",
-          "impressions": 188,
-          "clicks": 4,
-          "spend": 10.04,
-          "sales": 0.0,
-          "cpc": 2.51
-        },
-        {
-          "date": "2026-11-09",
-          "impressions": 104,
-          "clicks": 1,
-          "spend": 1.56,
-          "sales": 80.0,
-          "cpc": 1.56
-        },
-        {
-          "date": "2026-11-10",
-          "impressions": 78,
-          "clicks": 2,
-          "spend": 6.86,
-          "sales": 0.0,
-          "cpc": 3.43
-        },
-        {
-          "date": "2026-11-11",
-          "impressions": 202,
-          "clicks": 4,
-          "spend": 11.16,
-          "sales": 60.0,
-          "cpc": 2.79
-        },
-        {
-          "date": "2026-11-12",
-          "impressions": 75,
-          "clicks": 1,
-          "spend": 1.8,
-          "sales": 0.0,
-          "cpc": 1.8
-        },
-        {
-          "date": "2026-11-13",
-          "impressions": 233,
-          "clicks": 2,
-          "spend": 6.26,
-          "sales": 0.0,
-          "cpc": 3.13
-        },
-        {
-          "date": "2026-11-14",
-          "impressions": 100,
-          "clicks": 1,
-          "spend": 2.39,
-          "sales": 0.0,
-          "cpc": 2.39
-        },
-        {
-          "date": "2026-11-15",
-          "impressions": 111,
-          "clicks": 1,
-          "spend": 2.75,
-          "sales": 130.0,
-          "cpc": 2.75
-        },
-        {
-          "date": "2026-11-18",
-          "impressions": 448,
-          "clicks": 5,
-          "spend": 7.36,
-          "sales": 80.0,
-          "cpc": 1.472
-        },
-        {
-          "date": "2026-11-19",
-          "impressions": 87,
-          "clicks": 2,
-          "spend": 3.6,
-          "sales": 150.0,
-          "cpc": 1.8
-        },
-        {
-          "date": "2026-11-20",
-          "impressions": 40,
-          "clicks": 1,
-          "spend": 1.8,
-          "sales": 0.0,
-          "cpc": 1.8
-        },
-        {
-          "date": "2026-11-21",
-          "impressions": 36,
-          "clicks": 1,
-          "spend": 3.19,
-          "sales": 0.0,
-          "cpc": 3.19
-        },
-        {
-          "date": "2026-11-22",
-          "impressions": 156,
-          "clicks": 3,
-          "spend": 6.79,
-          "sales": 60.0,
-          "cpc": 2.2633
-        },
-        {
-          "date": "2026-11-23",
-          "impressions": 983,
-          "clicks": 7,
-          "spend": 19.8,
-          "sales": 108.0,
-          "cpc": 2.8286
-        },
-        {
-          "date": "2026-11-24",
-          "impressions": 572,
-          "clicks": 4,
-          "spend": 11.75,
-          "sales": 0.0,
-          "cpc": 2.9375
-        },
-        {
-          "date": "2026-11-25",
-          "impressions": 823,
-          "clicks": 10,
-          "spend": 32.46,
-          "sales": 0.0,
-          "cpc": 3.246
-        },
-        {
-          "date": "2026-11-26",
-          "impressions": 1499,
-          "clicks": 13,
-          "spend": 41.39,
-          "sales": 48.0,
-          "cpc": 3.1838
-        },
-        {
-          "date": "2026-11-27",
-          "impressions": 1859,
-          "clicks": 12,
-          "spend": 40.26,
-          "sales": 64.0,
-          "cpc": 3.355
-        },
-        {
-          "date": "2026-11-28",
-          "impressions": 1830,
-          "clicks": 9,
-          "spend": 29.7,
-          "sales": 284.0,
-          "cpc": 3.3
-        },
-        {
-          "date": "2026-11-29",
-          "impressions": 1327,
-          "clicks": 6,
-          "spend": 18.8,
-          "sales": 132.0,
-          "cpc": 3.1333
-        },
-        {
-          "date": "2026-11-30",
-          "impressions": 2364,
-          "clicks": 9,
-          "spend": 29.7,
-          "sales": 0.0,
-          "cpc": 3.3
-        },
-        {
-          "date": "2026-12-01",
-          "impressions": 2223,
-          "clicks": 5,
-          "spend": 16.5,
-          "sales": 0.0,
-          "cpc": 3.3
-        }
-      ],
-      "acos": 26.54,
-      "cvr": 0.1579,
-      "ctr": 0.0069,
-      "cpc": 2.9244
-    },
-    {
       "query": "b0f45btsb7",
-      "impressions": 5487,
-      "clicks": 62,
-      "spend": 285.92,
+      "impressions": 5298,
+      "clicks": 64,
+      "spend": 297.48,
       "sales": 1356.99,
       "purchases": 19,
       "daily": [
@@ -3426,7 +3426,7 @@
         },
         {
           "date": "2026-11-30",
-          "impressions": 298,
+          "impressions": 287,
           "clicks": 3,
           "spend": 16.0,
           "sales": 0.0,
@@ -3434,17 +3434,247 @@
         },
         {
           "date": "2026-12-01",
-          "impressions": 541,
-          "clicks": 1,
-          "spend": 4.41,
+          "impressions": 363,
+          "clicks": 3,
+          "spend": 15.97,
           "sales": 40.0,
-          "cpc": 4.41
+          "cpc": 5.3233
         }
       ],
-      "acos": 21.07,
-      "cvr": 0.3065,
-      "ctr": 0.0113,
-      "cpc": 4.6116
+      "acos": 21.92,
+      "cvr": 0.2969,
+      "ctr": 0.0121,
+      "cpc": 4.6481
+    },
+    {
+      "query": "skinuva bruise",
+      "impressions": 7946,
+      "clicks": 88,
+      "spend": 262.55,
+      "sales": 1606.0,
+      "purchases": 21,
+      "daily": [
+        {
+          "date": "2026-11-02",
+          "impressions": 38,
+          "clicks": 1,
+          "spend": 0.9,
+          "sales": 40.0,
+          "cpc": 0.9
+        },
+        {
+          "date": "2026-11-03",
+          "impressions": 72,
+          "clicks": 1,
+          "spend": 1.22,
+          "sales": 590.0,
+          "cpc": 1.22
+        },
+        {
+          "date": "2026-11-04",
+          "impressions": 299,
+          "clicks": 6,
+          "spend": 15.54,
+          "sales": 115.0,
+          "cpc": 2.59
+        },
+        {
+          "date": "2026-11-05",
+          "impressions": 62,
+          "clicks": 2,
+          "spend": 7.09,
+          "sales": 45.0,
+          "cpc": 3.545
+        },
+        {
+          "date": "2026-11-06",
+          "impressions": 48,
+          "clicks": 3,
+          "spend": 9.85,
+          "sales": 40.0,
+          "cpc": 3.2833
+        },
+        {
+          "date": "2026-11-09",
+          "impressions": 170,
+          "clicks": 2,
+          "spend": 5.76,
+          "sales": 0.0,
+          "cpc": 2.88
+        },
+        {
+          "date": "2026-11-10",
+          "impressions": 165,
+          "clicks": 4,
+          "spend": 10.97,
+          "sales": 0.0,
+          "cpc": 2.7425
+        },
+        {
+          "date": "2026-11-12",
+          "impressions": 145,
+          "clicks": 2,
+          "spend": 7.05,
+          "sales": 0.0,
+          "cpc": 3.525
+        },
+        {
+          "date": "2026-11-13",
+          "impressions": 25,
+          "clicks": 1,
+          "spend": 5.2,
+          "sales": 0.0,
+          "cpc": 5.2
+        },
+        {
+          "date": "2026-11-14",
+          "impressions": 357,
+          "clicks": 2,
+          "spend": 2.14,
+          "sales": 0.0,
+          "cpc": 1.07
+        },
+        {
+          "date": "2026-11-15",
+          "impressions": 1380,
+          "clicks": 9,
+          "spend": 19.46,
+          "sales": 40.0,
+          "cpc": 2.1622
+        },
+        {
+          "date": "2026-11-16",
+          "impressions": 191,
+          "clicks": 2,
+          "spend": 4.32,
+          "sales": 220.0,
+          "cpc": 2.16
+        },
+        {
+          "date": "2026-11-17",
+          "impressions": 338,
+          "clicks": 4,
+          "spend": 14.69,
+          "sales": 40.0,
+          "cpc": 3.6725
+        },
+        {
+          "date": "2026-11-18",
+          "impressions": 1141,
+          "clicks": 8,
+          "spend": 20.95,
+          "sales": 0.0,
+          "cpc": 2.6187
+        },
+        {
+          "date": "2026-11-19",
+          "impressions": 339,
+          "clicks": 3,
+          "spend": 12.9,
+          "sales": 0.0,
+          "cpc": 4.3
+        },
+        {
+          "date": "2026-11-20",
+          "impressions": 409,
+          "clicks": 4,
+          "spend": 5.73,
+          "sales": 80.0,
+          "cpc": 1.4325
+        },
+        {
+          "date": "2026-11-21",
+          "impressions": 239,
+          "clicks": 2,
+          "spend": 9.49,
+          "sales": 0.0,
+          "cpc": 4.745
+        },
+        {
+          "date": "2026-11-22",
+          "impressions": 359,
+          "clicks": 4,
+          "spend": 5.7,
+          "sales": 0.0,
+          "cpc": 1.425
+        },
+        {
+          "date": "2026-11-23",
+          "impressions": 156,
+          "clicks": 3,
+          "spend": 10.57,
+          "sales": 0.0,
+          "cpc": 3.5233
+        },
+        {
+          "date": "2026-11-24",
+          "impressions": 307,
+          "clicks": 4,
+          "spend": 4.89,
+          "sales": 0.0,
+          "cpc": 1.2225
+        },
+        {
+          "date": "2026-11-25",
+          "impressions": 163,
+          "clicks": 2,
+          "spend": 5.72,
+          "sales": 32.0,
+          "cpc": 2.86
+        },
+        {
+          "date": "2026-11-26",
+          "impressions": 225,
+          "clicks": 1,
+          "spend": 5.65,
+          "sales": 124.0,
+          "cpc": 5.65
+        },
+        {
+          "date": "2026-11-27",
+          "impressions": 431,
+          "clicks": 4,
+          "spend": 15.39,
+          "sales": 116.0,
+          "cpc": 3.8475
+        },
+        {
+          "date": "2026-11-28",
+          "impressions": 176,
+          "clicks": 2,
+          "spend": 3.49,
+          "sales": 0.0,
+          "cpc": 1.745
+        },
+        {
+          "date": "2026-11-29",
+          "impressions": 193,
+          "clicks": 2,
+          "spend": 9.08,
+          "sales": 32.0,
+          "cpc": 4.54
+        },
+        {
+          "date": "2026-11-30",
+          "impressions": 347,
+          "clicks": 7,
+          "spend": 34.65,
+          "sales": 92.0,
+          "cpc": 4.95
+        },
+        {
+          "date": "2026-12-01",
+          "impressions": 171,
+          "clicks": 3,
+          "spend": 14.15,
+          "sales": 0.0,
+          "cpc": 4.7167
+        }
+      ],
+      "acos": 16.35,
+      "cvr": 0.2386,
+      "ctr": 0.0111,
+      "cpc": 2.9835
     },
     {
       "query": "b00es3xuvq",
@@ -3653,236 +3883,6 @@
       "cpc": 3.5121
     },
     {
-      "query": "skinuva bruise",
-      "impressions": 7610,
-      "clicks": 86,
-      "spend": 251.82,
-      "sales": 1606.0,
-      "purchases": 21,
-      "daily": [
-        {
-          "date": "2026-11-02",
-          "impressions": 38,
-          "clicks": 1,
-          "spend": 0.9,
-          "sales": 40.0,
-          "cpc": 0.9
-        },
-        {
-          "date": "2026-11-03",
-          "impressions": 72,
-          "clicks": 1,
-          "spend": 1.22,
-          "sales": 590.0,
-          "cpc": 1.22
-        },
-        {
-          "date": "2026-11-04",
-          "impressions": 299,
-          "clicks": 6,
-          "spend": 15.54,
-          "sales": 115.0,
-          "cpc": 2.59
-        },
-        {
-          "date": "2026-11-05",
-          "impressions": 62,
-          "clicks": 2,
-          "spend": 7.09,
-          "sales": 45.0,
-          "cpc": 3.545
-        },
-        {
-          "date": "2026-11-06",
-          "impressions": 48,
-          "clicks": 3,
-          "spend": 9.85,
-          "sales": 40.0,
-          "cpc": 3.2833
-        },
-        {
-          "date": "2026-11-09",
-          "impressions": 170,
-          "clicks": 2,
-          "spend": 5.76,
-          "sales": 0.0,
-          "cpc": 2.88
-        },
-        {
-          "date": "2026-11-10",
-          "impressions": 165,
-          "clicks": 4,
-          "spend": 10.97,
-          "sales": 0.0,
-          "cpc": 2.7425
-        },
-        {
-          "date": "2026-11-12",
-          "impressions": 145,
-          "clicks": 2,
-          "spend": 7.05,
-          "sales": 0.0,
-          "cpc": 3.525
-        },
-        {
-          "date": "2026-11-13",
-          "impressions": 25,
-          "clicks": 1,
-          "spend": 5.2,
-          "sales": 0.0,
-          "cpc": 5.2
-        },
-        {
-          "date": "2026-11-14",
-          "impressions": 357,
-          "clicks": 2,
-          "spend": 2.14,
-          "sales": 0.0,
-          "cpc": 1.07
-        },
-        {
-          "date": "2026-11-15",
-          "impressions": 1380,
-          "clicks": 9,
-          "spend": 19.46,
-          "sales": 40.0,
-          "cpc": 2.1622
-        },
-        {
-          "date": "2026-11-16",
-          "impressions": 191,
-          "clicks": 2,
-          "spend": 4.32,
-          "sales": 220.0,
-          "cpc": 2.16
-        },
-        {
-          "date": "2026-11-17",
-          "impressions": 338,
-          "clicks": 4,
-          "spend": 14.69,
-          "sales": 40.0,
-          "cpc": 3.6725
-        },
-        {
-          "date": "2026-11-18",
-          "impressions": 1141,
-          "clicks": 8,
-          "spend": 20.95,
-          "sales": 0.0,
-          "cpc": 2.6187
-        },
-        {
-          "date": "2026-11-19",
-          "impressions": 339,
-          "clicks": 3,
-          "spend": 12.9,
-          "sales": 0.0,
-          "cpc": 4.3
-        },
-        {
-          "date": "2026-11-20",
-          "impressions": 409,
-          "clicks": 4,
-          "spend": 5.73,
-          "sales": 80.0,
-          "cpc": 1.4325
-        },
-        {
-          "date": "2026-11-21",
-          "impressions": 239,
-          "clicks": 2,
-          "spend": 9.49,
-          "sales": 0.0,
-          "cpc": 4.745
-        },
-        {
-          "date": "2026-11-22",
-          "impressions": 359,
-          "clicks": 4,
-          "spend": 5.7,
-          "sales": 0.0,
-          "cpc": 1.425
-        },
-        {
-          "date": "2026-11-23",
-          "impressions": 156,
-          "clicks": 3,
-          "spend": 10.57,
-          "sales": 0.0,
-          "cpc": 3.5233
-        },
-        {
-          "date": "2026-11-24",
-          "impressions": 307,
-          "clicks": 4,
-          "spend": 4.89,
-          "sales": 0.0,
-          "cpc": 1.2225
-        },
-        {
-          "date": "2026-11-25",
-          "impressions": 163,
-          "clicks": 2,
-          "spend": 5.72,
-          "sales": 32.0,
-          "cpc": 2.86
-        },
-        {
-          "date": "2026-11-26",
-          "impressions": 225,
-          "clicks": 1,
-          "spend": 5.65,
-          "sales": 124.0,
-          "cpc": 5.65
-        },
-        {
-          "date": "2026-11-27",
-          "impressions": 431,
-          "clicks": 4,
-          "spend": 15.39,
-          "sales": 116.0,
-          "cpc": 3.8475
-        },
-        {
-          "date": "2026-11-28",
-          "impressions": 176,
-          "clicks": 2,
-          "spend": 3.49,
-          "sales": 0.0,
-          "cpc": 1.745
-        },
-        {
-          "date": "2026-11-29",
-          "impressions": 193,
-          "clicks": 2,
-          "spend": 9.08,
-          "sales": 32.0,
-          "cpc": 4.54
-        },
-        {
-          "date": "2026-11-30",
-          "impressions": 170,
-          "clicks": 7,
-          "spend": 34.65,
-          "sales": 92.0,
-          "cpc": 4.95
-        },
-        {
-          "date": "2026-12-01",
-          "impressions": 12,
-          "clicks": 1,
-          "spend": 3.42,
-          "sales": 0.0,
-          "cpc": 3.42
-        }
-      ],
-      "acos": 15.68,
-      "cvr": 0.2442,
-      "ctr": 0.0113,
-      "cpc": 2.9281
-    },
-    {
       "query": "b0861cgwlf",
       "impressions": 6763,
       "clicks": 54,
@@ -4017,10 +4017,112 @@
       "cpc": 4.5544
     },
     {
+      "query": "skinuva scar tape",
+      "impressions": 3453,
+      "clicks": 100,
+      "spend": 173.27,
+      "sales": 297.0,
+      "purchases": 4,
+      "daily": [
+        {
+          "date": "2026-11-07",
+          "impressions": 3,
+          "clicks": 1,
+          "spend": 6.32,
+          "sales": 45.0,
+          "cpc": 6.32
+        },
+        {
+          "date": "2026-11-14",
+          "impressions": 8,
+          "clicks": 1,
+          "spend": 4.66,
+          "sales": 0.0,
+          "cpc": 4.66
+        },
+        {
+          "date": "2026-11-21",
+          "impressions": 725,
+          "clicks": 11,
+          "spend": 10.84,
+          "sales": 0.0,
+          "cpc": 0.9855
+        },
+        {
+          "date": "2026-11-22",
+          "impressions": 798,
+          "clicks": 10,
+          "spend": 8.46,
+          "sales": 0.0,
+          "cpc": 0.846
+        },
+        {
+          "date": "2026-11-23",
+          "impressions": 1093,
+          "clicks": 14,
+          "spend": 11.7,
+          "sales": 0.0,
+          "cpc": 0.8357
+        },
+        {
+          "date": "2026-11-24",
+          "impressions": 19,
+          "clicks": 1,
+          "spend": 0.65,
+          "sales": 0.0,
+          "cpc": 0.65
+        },
+        {
+          "date": "2026-11-25",
+          "impressions": 79,
+          "clicks": 1,
+          "spend": 1.92,
+          "sales": 0.0,
+          "cpc": 1.92
+        },
+        {
+          "date": "2026-11-27",
+          "impressions": 284,
+          "clicks": 5,
+          "spend": 10.91,
+          "sales": 188.0,
+          "cpc": 2.182
+        },
+        {
+          "date": "2026-11-28",
+          "impressions": 2,
+          "clicks": 1,
+          "spend": 6.37,
+          "sales": 64.0,
+          "cpc": 6.37
+        },
+        {
+          "date": "2026-11-30",
+          "impressions": 390,
+          "clicks": 4,
+          "spend": 3.34,
+          "sales": 0.0,
+          "cpc": 0.835
+        },
+        {
+          "date": "2026-12-01",
+          "impressions": 52,
+          "clicks": 51,
+          "spend": 108.1,
+          "sales": 0.0,
+          "cpc": 2.1196
+        }
+      ],
+      "acos": 58.34,
+      "cvr": 0.04,
+      "ctr": 0.029,
+      "cpc": 1.7327
+    },
+    {
       "query": "silicone scar gel",
-      "impressions": 23343,
-      "clicks": 55,
-      "spend": 165.63,
+      "impressions": 24682,
+      "clicks": 57,
+      "spend": 168.65,
       "sales": 366.0,
       "purchases": 5,
       "daily": [
@@ -4146,7 +4248,7 @@
         },
         {
           "date": "2026-11-23",
-          "impressions": 1874,
+          "impressions": 1873,
           "clicks": 1,
           "spend": 3.0,
           "sales": 0.0,
@@ -4202,21 +4304,155 @@
         },
         {
           "date": "2026-11-30",
-          "impressions": 762,
+          "impressions": 760,
           "clicks": 4,
           "spend": 13.8,
           "sales": 48.0,
           "cpc": 3.45
+        },
+        {
+          "date": "2026-12-01",
+          "impressions": 1342,
+          "clicks": 2,
+          "spend": 3.02,
+          "sales": 0.0,
+          "cpc": 1.51
         }
       ],
-      "acos": 45.25,
-      "cvr": 0.0909,
-      "ctr": 0.0024,
-      "cpc": 3.0115
+      "acos": 46.08,
+      "cvr": 0.0877,
+      "ctr": 0.0023,
+      "cpc": 2.9588
+    },
+    {
+      "query": "arnica",
+      "impressions": 5456,
+      "clicks": 28,
+      "spend": 148.44,
+      "sales": 0.0,
+      "purchases": 0,
+      "daily": [
+        {
+          "date": "2026-11-01",
+          "impressions": 170,
+          "clicks": 1,
+          "spend": 5.67,
+          "sales": 0.0,
+          "cpc": 5.67
+        },
+        {
+          "date": "2026-11-11",
+          "impressions": 452,
+          "clicks": 1,
+          "spend": 3.0,
+          "sales": 0.0,
+          "cpc": 3.0
+        },
+        {
+          "date": "2026-11-18",
+          "impressions": 704,
+          "clicks": 1,
+          "spend": 3.45,
+          "sales": 0.0,
+          "cpc": 3.45
+        },
+        {
+          "date": "2026-11-19",
+          "impressions": 604,
+          "clicks": 3,
+          "spend": 14.48,
+          "sales": 0.0,
+          "cpc": 4.8267
+        },
+        {
+          "date": "2026-11-20",
+          "impressions": 372,
+          "clicks": 2,
+          "spend": 12.97,
+          "sales": 0.0,
+          "cpc": 6.485
+        },
+        {
+          "date": "2026-11-21",
+          "impressions": 452,
+          "clicks": 2,
+          "spend": 3.9,
+          "sales": 0.0,
+          "cpc": 1.95
+        },
+        {
+          "date": "2026-11-22",
+          "impressions": 308,
+          "clicks": 1,
+          "spend": 6.33,
+          "sales": 0.0,
+          "cpc": 6.33
+        },
+        {
+          "date": "2026-11-23",
+          "impressions": 193,
+          "clicks": 5,
+          "spend": 29.42,
+          "sales": 0.0,
+          "cpc": 5.884
+        },
+        {
+          "date": "2026-11-24",
+          "impressions": 178,
+          "clicks": 3,
+          "spend": 19.37,
+          "sales": 0.0,
+          "cpc": 6.4567
+        },
+        {
+          "date": "2026-11-25",
+          "impressions": 537,
+          "clicks": 2,
+          "spend": 11.56,
+          "sales": 0.0,
+          "cpc": 5.78
+        },
+        {
+          "date": "2026-11-26",
+          "impressions": 375,
+          "clicks": 1,
+          "spend": 8.44,
+          "sales": 0.0,
+          "cpc": 8.44
+        },
+        {
+          "date": "2026-11-28",
+          "impressions": 405,
+          "clicks": 1,
+          "spend": 8.83,
+          "sales": 0.0,
+          "cpc": 8.83
+        },
+        {
+          "date": "2026-11-29",
+          "impressions": 425,
+          "clicks": 1,
+          "spend": 8.21,
+          "sales": 0.0,
+          "cpc": 8.21
+        },
+        {
+          "date": "2026-12-01",
+          "impressions": 281,
+          "clicks": 4,
+          "spend": 12.81,
+          "sales": 0.0,
+          "cpc": 3.2025
+        }
+      ],
+      "acos": null,
+      "cvr": 0.0,
+      "ctr": 0.0051,
+      "cpc": 5.3014
     },
     {
       "query": "scar cream for surgical scars",
-      "impressions": 14794,
+      "impressions": 14986,
       "clicks": 50,
       "spend": 136.95,
       "sales": 294.0,
@@ -4384,7 +4620,7 @@
         },
         {
           "date": "2026-11-30",
-          "impressions": 1170,
+          "impressions": 1150,
           "clicks": 2,
           "spend": 6.34,
           "sales": 84.0,
@@ -4392,7 +4628,7 @@
         },
         {
           "date": "2026-12-01",
-          "impressions": 508,
+          "impressions": 720,
           "clicks": 1,
           "spend": 3.7,
           "sales": 0.0,
@@ -4401,140 +4637,14 @@
       ],
       "acos": 46.58,
       "cvr": 0.06,
-      "ctr": 0.0034,
+      "ctr": 0.0033,
       "cpc": 2.739
     },
     {
-      "query": "arnica",
-      "impressions": 5178,
-      "clicks": 26,
-      "spend": 136.57,
-      "sales": 0.0,
-      "purchases": 0,
-      "daily": [
-        {
-          "date": "2026-11-01",
-          "impressions": 170,
-          "clicks": 1,
-          "spend": 5.67,
-          "sales": 0.0,
-          "cpc": 5.67
-        },
-        {
-          "date": "2026-11-11",
-          "impressions": 452,
-          "clicks": 1,
-          "spend": 3.0,
-          "sales": 0.0,
-          "cpc": 3.0
-        },
-        {
-          "date": "2026-11-18",
-          "impressions": 704,
-          "clicks": 1,
-          "spend": 3.45,
-          "sales": 0.0,
-          "cpc": 3.45
-        },
-        {
-          "date": "2026-11-19",
-          "impressions": 604,
-          "clicks": 3,
-          "spend": 14.48,
-          "sales": 0.0,
-          "cpc": 4.8267
-        },
-        {
-          "date": "2026-11-20",
-          "impressions": 373,
-          "clicks": 2,
-          "spend": 12.97,
-          "sales": 0.0,
-          "cpc": 6.485
-        },
-        {
-          "date": "2026-11-21",
-          "impressions": 452,
-          "clicks": 2,
-          "spend": 3.9,
-          "sales": 0.0,
-          "cpc": 1.95
-        },
-        {
-          "date": "2026-11-22",
-          "impressions": 308,
-          "clicks": 1,
-          "spend": 6.33,
-          "sales": 0.0,
-          "cpc": 6.33
-        },
-        {
-          "date": "2026-11-23",
-          "impressions": 193,
-          "clicks": 5,
-          "spend": 29.42,
-          "sales": 0.0,
-          "cpc": 5.884
-        },
-        {
-          "date": "2026-11-24",
-          "impressions": 178,
-          "clicks": 3,
-          "spend": 19.37,
-          "sales": 0.0,
-          "cpc": 6.4567
-        },
-        {
-          "date": "2026-11-25",
-          "impressions": 537,
-          "clicks": 2,
-          "spend": 11.56,
-          "sales": 0.0,
-          "cpc": 5.78
-        },
-        {
-          "date": "2026-11-26",
-          "impressions": 375,
-          "clicks": 1,
-          "spend": 8.44,
-          "sales": 0.0,
-          "cpc": 8.44
-        },
-        {
-          "date": "2026-11-28",
-          "impressions": 405,
-          "clicks": 1,
-          "spend": 8.83,
-          "sales": 0.0,
-          "cpc": 8.83
-        },
-        {
-          "date": "2026-11-29",
-          "impressions": 425,
-          "clicks": 1,
-          "spend": 8.21,
-          "sales": 0.0,
-          "cpc": 8.21
-        },
-        {
-          "date": "2026-12-01",
-          "impressions": 2,
-          "clicks": 2,
-          "spend": 0.94,
-          "sales": 0.0,
-          "cpc": 0.47
-        }
-      ],
-      "acos": null,
-      "cvr": 0.0,
-      "ctr": 0.005,
-      "cpc": 5.2527
-    },
-    {
       "query": "arnica tablets",
-      "impressions": 8025,
+      "impressions": 8640,
       "clicks": 54,
-      "spend": 126.55,
+      "spend": 129.91,
       "sales": 176.0,
       "purchases": 5,
       "daily": [
@@ -4700,7 +4810,7 @@
         },
         {
           "date": "2026-11-30",
-          "impressions": 322,
+          "impressions": 352,
           "clicks": 5,
           "spend": 5.04,
           "sales": 0.0,
@@ -4708,25 +4818,25 @@
         },
         {
           "date": "2026-12-01",
-          "impressions": 2,
+          "impressions": 587,
           "clicks": 2,
-          "spend": 2.8,
+          "spend": 6.16,
           "sales": 0.0,
-          "cpc": 1.4
+          "cpc": 3.08
         }
       ],
-      "acos": 71.9,
+      "acos": 73.81,
       "cvr": 0.0926,
-      "ctr": 0.0067,
-      "cpc": 2.3435
+      "ctr": 0.0063,
+      "cpc": 2.4057
     },
     {
       "query": "silicone scar tape",
-      "impressions": 35169,
-      "clicks": 44,
-      "spend": 122.5,
-      "sales": 60.0,
-      "purchases": 1,
+      "impressions": 37189,
+      "clicks": 46,
+      "spend": 128.43,
+      "sales": 130.0,
+      "purchases": 2,
       "daily": [
         {
           "date": "2026-11-01",
@@ -4882,23 +4992,31 @@
         },
         {
           "date": "2026-11-30",
-          "impressions": 2495,
+          "impressions": 2424,
           "clicks": 2,
           "spend": 6.0,
           "sales": 0.0,
           "cpc": 3.0
+        },
+        {
+          "date": "2026-12-01",
+          "impressions": 2091,
+          "clicks": 2,
+          "spend": 5.93,
+          "sales": 70.0,
+          "cpc": 2.965
         }
       ],
-      "acos": 204.17,
-      "cvr": 0.0227,
-      "ctr": 0.0013,
-      "cpc": 2.7841
+      "acos": 98.79,
+      "cvr": 0.0435,
+      "ctr": 0.0012,
+      "cpc": 2.792
     },
     {
       "query": "skinuva scar+",
-      "impressions": 8672,
-      "clicks": 81,
-      "spend": 106.05,
+      "impressions": 8681,
+      "clicks": 82,
+      "spend": 108.47,
       "sales": 330.0,
       "purchases": 4,
       "daily": [
@@ -5021,12 +5139,20 @@
           "spend": 13.6,
           "sales": 0.0,
           "cpc": 1.1333
+        },
+        {
+          "date": "2026-12-01",
+          "impressions": 9,
+          "clicks": 1,
+          "spend": 2.42,
+          "sales": 0.0,
+          "cpc": 2.42
         }
       ],
-      "acos": 32.14,
-      "cvr": 0.0494,
-      "ctr": 0.0093,
-      "cpc": 1.3093
+      "acos": 32.87,
+      "cvr": 0.0488,
+      "ctr": 0.0094,
+      "cpc": 1.3228
     },
     {
       "query": "skinuva bruise capsules",
@@ -5574,7 +5700,7 @@
     },
     {
       "query": "b08x12wcf7",
-      "impressions": 4152,
+      "impressions": 4117,
       "clicks": 30,
       "spend": 84.54,
       "sales": 90.0,
@@ -5702,7 +5828,7 @@
         },
         {
           "date": "2026-12-01",
-          "impressions": 291,
+          "impressions": 256,
           "clicks": 1,
           "spend": 3.0,
           "sales": 0.0,
@@ -5711,7 +5837,7 @@
       ],
       "acos": 93.93,
       "cvr": 0.0333,
-      "ctr": 0.0072,
+      "ctr": 0.0073,
       "cpc": 2.818
     },
     {
@@ -5799,108 +5925,6 @@
       "cvr": 0.05,
       "ctr": 0.0131,
       "cpc": 1.212
-    },
-    {
-      "query": "skinuva scar tape",
-      "impressions": 3019,
-      "clicks": 52,
-      "spend": 66.67,
-      "sales": 297.0,
-      "purchases": 4,
-      "daily": [
-        {
-          "date": "2026-11-07",
-          "impressions": 3,
-          "clicks": 1,
-          "spend": 6.32,
-          "sales": 45.0,
-          "cpc": 6.32
-        },
-        {
-          "date": "2026-11-14",
-          "impressions": 8,
-          "clicks": 1,
-          "spend": 4.66,
-          "sales": 0.0,
-          "cpc": 4.66
-        },
-        {
-          "date": "2026-11-21",
-          "impressions": 725,
-          "clicks": 11,
-          "spend": 10.84,
-          "sales": 0.0,
-          "cpc": 0.9855
-        },
-        {
-          "date": "2026-11-22",
-          "impressions": 798,
-          "clicks": 10,
-          "spend": 8.46,
-          "sales": 0.0,
-          "cpc": 0.846
-        },
-        {
-          "date": "2026-11-23",
-          "impressions": 1093,
-          "clicks": 14,
-          "spend": 11.7,
-          "sales": 0.0,
-          "cpc": 0.8357
-        },
-        {
-          "date": "2026-11-24",
-          "impressions": 19,
-          "clicks": 1,
-          "spend": 0.65,
-          "sales": 0.0,
-          "cpc": 0.65
-        },
-        {
-          "date": "2026-11-25",
-          "impressions": 79,
-          "clicks": 1,
-          "spend": 1.92,
-          "sales": 0.0,
-          "cpc": 1.92
-        },
-        {
-          "date": "2026-11-27",
-          "impressions": 284,
-          "clicks": 5,
-          "spend": 10.91,
-          "sales": 188.0,
-          "cpc": 2.182
-        },
-        {
-          "date": "2026-11-28",
-          "impressions": 2,
-          "clicks": 1,
-          "spend": 6.37,
-          "sales": 64.0,
-          "cpc": 6.37
-        },
-        {
-          "date": "2026-11-30",
-          "impressions": 5,
-          "clicks": 4,
-          "spend": 3.34,
-          "sales": 0.0,
-          "cpc": 0.835
-        },
-        {
-          "date": "2026-12-01",
-          "impressions": 3,
-          "clicks": 3,
-          "spend": 1.5,
-          "sales": 0.0,
-          "cpc": 0.5
-        }
-      ],
-      "acos": 22.45,
-      "cvr": 0.0769,
-      "ctr": 0.0172,
-      "cpc": 1.2821
     },
     {
       "query": "dark spot cream for face",
@@ -6218,7 +6242,7 @@
     },
     {
       "query": "skinuva bruise cream",
-      "impressions": 1475,
+      "impressions": 1652,
       "clicks": 21,
       "spend": 51.94,
       "sales": 333.0,
@@ -6322,7 +6346,7 @@
         },
         {
           "date": "2026-11-30",
-          "impressions": 40,
+          "impressions": 217,
           "clicks": 2,
           "spend": 5.11,
           "sales": 100.0,
@@ -6339,8 +6363,134 @@
       ],
       "acos": 15.6,
       "cvr": 0.2857,
-      "ctr": 0.0142,
+      "ctr": 0.0127,
       "cpc": 2.4733
+    },
+    {
+      "query": "scar gel for surgical scars",
+      "impressions": 3585,
+      "clicks": 22,
+      "spend": 51.72,
+      "sales": 0.0,
+      "purchases": 0,
+      "daily": [
+        {
+          "date": "2026-11-02",
+          "impressions": 125,
+          "clicks": 1,
+          "spend": 2.36,
+          "sales": 0.0,
+          "cpc": 2.36
+        },
+        {
+          "date": "2026-11-04",
+          "impressions": 83,
+          "clicks": 1,
+          "spend": 3.6,
+          "sales": 0.0,
+          "cpc": 3.6
+        },
+        {
+          "date": "2026-11-07",
+          "impressions": 165,
+          "clicks": 1,
+          "spend": 3.6,
+          "sales": 0.0,
+          "cpc": 3.6
+        },
+        {
+          "date": "2026-11-08",
+          "impressions": 477,
+          "clicks": 3,
+          "spend": 10.8,
+          "sales": 0.0,
+          "cpc": 3.6
+        },
+        {
+          "date": "2026-11-11",
+          "impressions": 521,
+          "clicks": 3,
+          "spend": 2.77,
+          "sales": 0.0,
+          "cpc": 0.9233
+        },
+        {
+          "date": "2026-11-19",
+          "impressions": 416,
+          "clicks": 2,
+          "spend": 1.98,
+          "sales": 0.0,
+          "cpc": 0.99
+        },
+        {
+          "date": "2026-11-20",
+          "impressions": 564,
+          "clicks": 3,
+          "spend": 3.63,
+          "sales": 0.0,
+          "cpc": 1.21
+        },
+        {
+          "date": "2026-11-21",
+          "impressions": 182,
+          "clicks": 1,
+          "spend": 3.6,
+          "sales": 0.0,
+          "cpc": 3.6
+        },
+        {
+          "date": "2026-11-24",
+          "impressions": 511,
+          "clicks": 1,
+          "spend": 3.0,
+          "sales": 0.0,
+          "cpc": 3.0
+        },
+        {
+          "date": "2026-11-25",
+          "impressions": 413,
+          "clicks": 1,
+          "spend": 2.45,
+          "sales": 0.0,
+          "cpc": 2.45
+        },
+        {
+          "date": "2026-11-26",
+          "impressions": 7,
+          "clicks": 1,
+          "spend": 1.15,
+          "sales": 0.0,
+          "cpc": 1.15
+        },
+        {
+          "date": "2026-11-27",
+          "impressions": 75,
+          "clicks": 2,
+          "spend": 7.0,
+          "sales": 0.0,
+          "cpc": 3.5
+        },
+        {
+          "date": "2026-11-29",
+          "impressions": 31,
+          "clicks": 1,
+          "spend": 3.6,
+          "sales": 0.0,
+          "cpc": 3.6
+        },
+        {
+          "date": "2026-12-01",
+          "impressions": 15,
+          "clicks": 1,
+          "spend": 2.18,
+          "sales": 0.0,
+          "cpc": 2.18
+        }
+      ],
+      "acos": null,
+      "cvr": 0.0,
+      "ctr": 0.0061,
+      "cpc": 2.3509
     },
     {
       "query": "silicone scar sheets",
@@ -6467,124 +6617,6 @@
       "cvr": 0.0556,
       "ctr": 0.0018,
       "cpc": 2.82
-    },
-    {
-      "query": "scar gel for surgical scars",
-      "impressions": 3570,
-      "clicks": 21,
-      "spend": 49.54,
-      "sales": 0.0,
-      "purchases": 0,
-      "daily": [
-        {
-          "date": "2026-11-02",
-          "impressions": 125,
-          "clicks": 1,
-          "spend": 2.36,
-          "sales": 0.0,
-          "cpc": 2.36
-        },
-        {
-          "date": "2026-11-04",
-          "impressions": 83,
-          "clicks": 1,
-          "spend": 3.6,
-          "sales": 0.0,
-          "cpc": 3.6
-        },
-        {
-          "date": "2026-11-07",
-          "impressions": 165,
-          "clicks": 1,
-          "spend": 3.6,
-          "sales": 0.0,
-          "cpc": 3.6
-        },
-        {
-          "date": "2026-11-08",
-          "impressions": 477,
-          "clicks": 3,
-          "spend": 10.8,
-          "sales": 0.0,
-          "cpc": 3.6
-        },
-        {
-          "date": "2026-11-11",
-          "impressions": 521,
-          "clicks": 3,
-          "spend": 2.77,
-          "sales": 0.0,
-          "cpc": 0.9233
-        },
-        {
-          "date": "2026-11-19",
-          "impressions": 416,
-          "clicks": 2,
-          "spend": 1.98,
-          "sales": 0.0,
-          "cpc": 0.99
-        },
-        {
-          "date": "2026-11-20",
-          "impressions": 564,
-          "clicks": 3,
-          "spend": 3.63,
-          "sales": 0.0,
-          "cpc": 1.21
-        },
-        {
-          "date": "2026-11-21",
-          "impressions": 182,
-          "clicks": 1,
-          "spend": 3.6,
-          "sales": 0.0,
-          "cpc": 3.6
-        },
-        {
-          "date": "2026-11-24",
-          "impressions": 511,
-          "clicks": 1,
-          "spend": 3.0,
-          "sales": 0.0,
-          "cpc": 3.0
-        },
-        {
-          "date": "2026-11-25",
-          "impressions": 413,
-          "clicks": 1,
-          "spend": 2.45,
-          "sales": 0.0,
-          "cpc": 2.45
-        },
-        {
-          "date": "2026-11-26",
-          "impressions": 7,
-          "clicks": 1,
-          "spend": 1.15,
-          "sales": 0.0,
-          "cpc": 1.15
-        },
-        {
-          "date": "2026-11-27",
-          "impressions": 75,
-          "clicks": 2,
-          "spend": 7.0,
-          "sales": 0.0,
-          "cpc": 3.5
-        },
-        {
-          "date": "2026-11-29",
-          "impressions": 31,
-          "clicks": 1,
-          "spend": 3.6,
-          "sales": 0.0,
-          "cpc": 3.6
-        }
-      ],
-      "acos": null,
-      "cvr": 0.0,
-      "ctr": 0.0059,
-      "cpc": 2.359
     },
     {
       "query": "stretch mark cream",
@@ -6730,7 +6762,7 @@
     },
     {
       "query": "skinuva bruise advanced recovery cream",
-      "impressions": 55,
+      "impressions": 60,
       "clicks": 12,
       "spend": 44.6,
       "sales": 190.0,
@@ -6794,7 +6826,7 @@
         },
         {
           "date": "2026-12-01",
-          "impressions": 8,
+          "impressions": 13,
           "clicks": 1,
           "spend": 4.41,
           "sales": 45.0,
@@ -6803,7 +6835,7 @@
       ],
       "acos": 23.47,
       "cvr": 0.3333,
-      "ctr": 0.2182,
+      "ctr": 0.2,
       "cpc": 3.7167
     },
     {
@@ -6878,7 +6910,7 @@
     },
     {
       "query": "scar removal cream",
-      "impressions": 811,
+      "impressions": 810,
       "clicks": 15,
       "spend": 40.43,
       "sales": 0.0,
@@ -6966,7 +6998,7 @@
         },
         {
           "date": "2026-11-30",
-          "impressions": 49,
+          "impressions": 48,
           "clicks": 1,
           "spend": 2.88,
           "sales": 0.0,
@@ -7207,80 +7239,10 @@
       "cpc": 2.3382
     },
     {
-      "query": "best scar cream for surgical scars",
-      "impressions": 1712,
-      "clicks": 23,
-      "spend": 37.61,
-      "sales": 0.0,
-      "purchases": 0,
-      "daily": [
-        {
-          "date": "2026-11-03",
-          "impressions": 42,
-          "clicks": 1,
-          "spend": 3.3,
-          "sales": 0.0,
-          "cpc": 3.3
-        },
-        {
-          "date": "2026-11-18",
-          "impressions": 1331,
-          "clicks": 17,
-          "spend": 18.59,
-          "sales": 0.0,
-          "cpc": 1.0935
-        },
-        {
-          "date": "2026-11-20",
-          "impressions": 5,
-          "clicks": 1,
-          "spend": 3.3,
-          "sales": 0.0,
-          "cpc": 3.3
-        },
-        {
-          "date": "2026-11-21",
-          "impressions": 11,
-          "clicks": 1,
-          "spend": 3.3,
-          "sales": 0.0,
-          "cpc": 3.3
-        },
-        {
-          "date": "2026-11-22",
-          "impressions": 48,
-          "clicks": 1,
-          "spend": 3.23,
-          "sales": 0.0,
-          "cpc": 3.23
-        },
-        {
-          "date": "2026-11-29",
-          "impressions": 274,
-          "clicks": 1,
-          "spend": 4.27,
-          "sales": 0.0,
-          "cpc": 4.27
-        },
-        {
-          "date": "2026-12-01",
-          "impressions": 1,
-          "clicks": 1,
-          "spend": 1.62,
-          "sales": 0.0,
-          "cpc": 1.62
-        }
-      ],
-      "acos": null,
-      "cvr": 0.0,
-      "ctr": 0.0134,
-      "cpc": 1.6352
-    },
-    {
       "query": "b07ghl7nmp",
-      "impressions": 618,
-      "clicks": 12,
-      "spend": 35.76,
+      "impressions": 660,
+      "clicks": 13,
+      "spend": 38.58,
       "sales": 32.0,
       "purchases": 1,
       "daily": [
@@ -7363,12 +7325,90 @@
           "spend": 2.85,
           "sales": 0.0,
           "cpc": 2.85
+        },
+        {
+          "date": "2026-12-01",
+          "impressions": 42,
+          "clicks": 1,
+          "spend": 2.82,
+          "sales": 0.0,
+          "cpc": 2.82
         }
       ],
-      "acos": 111.75,
-      "cvr": 0.0833,
-      "ctr": 0.0194,
-      "cpc": 2.98
+      "acos": 120.56,
+      "cvr": 0.0769,
+      "ctr": 0.0197,
+      "cpc": 2.9677
+    },
+    {
+      "query": "best scar cream for surgical scars",
+      "impressions": 1716,
+      "clicks": 23,
+      "spend": 37.61,
+      "sales": 0.0,
+      "purchases": 0,
+      "daily": [
+        {
+          "date": "2026-11-03",
+          "impressions": 42,
+          "clicks": 1,
+          "spend": 3.3,
+          "sales": 0.0,
+          "cpc": 3.3
+        },
+        {
+          "date": "2026-11-18",
+          "impressions": 1331,
+          "clicks": 17,
+          "spend": 18.59,
+          "sales": 0.0,
+          "cpc": 1.0935
+        },
+        {
+          "date": "2026-11-20",
+          "impressions": 5,
+          "clicks": 1,
+          "spend": 3.3,
+          "sales": 0.0,
+          "cpc": 3.3
+        },
+        {
+          "date": "2026-11-21",
+          "impressions": 11,
+          "clicks": 1,
+          "spend": 3.3,
+          "sales": 0.0,
+          "cpc": 3.3
+        },
+        {
+          "date": "2026-11-22",
+          "impressions": 48,
+          "clicks": 1,
+          "spend": 3.23,
+          "sales": 0.0,
+          "cpc": 3.23
+        },
+        {
+          "date": "2026-11-29",
+          "impressions": 274,
+          "clicks": 1,
+          "spend": 4.27,
+          "sales": 0.0,
+          "cpc": 4.27
+        },
+        {
+          "date": "2026-12-01",
+          "impressions": 5,
+          "clicks": 1,
+          "spend": 1.62,
+          "sales": 0.0,
+          "cpc": 1.62
+        }
+      ],
+      "acos": null,
+      "cvr": 0.0,
+      "ctr": 0.0134,
+      "cpc": 1.6352
     },
     {
       "query": "skinuva scar plus",
@@ -7433,6 +7473,68 @@
       "cpc": 3.2018
     },
     {
+      "query": "silicone scar cream",
+      "impressions": 2188,
+      "clicks": 8,
+      "spend": 34.59,
+      "sales": 189.0,
+      "purchases": 2,
+      "daily": [
+        {
+          "date": "2026-11-17",
+          "impressions": 17,
+          "clicks": 1,
+          "spend": 5.4,
+          "sales": 0.0,
+          "cpc": 5.4
+        },
+        {
+          "date": "2026-11-19",
+          "impressions": 552,
+          "clicks": 2,
+          "spend": 8.69,
+          "sales": 189.0,
+          "cpc": 4.345
+        },
+        {
+          "date": "2026-11-27",
+          "impressions": 291,
+          "clicks": 1,
+          "spend": 6.41,
+          "sales": 0.0,
+          "cpc": 6.41
+        },
+        {
+          "date": "2026-11-29",
+          "impressions": 513,
+          "clicks": 1,
+          "spend": 3.69,
+          "sales": 0.0,
+          "cpc": 3.69
+        },
+        {
+          "date": "2026-11-30",
+          "impressions": 504,
+          "clicks": 1,
+          "spend": 3.7,
+          "sales": 0.0,
+          "cpc": 3.7
+        },
+        {
+          "date": "2026-12-01",
+          "impressions": 311,
+          "clicks": 2,
+          "spend": 6.7,
+          "sales": 0.0,
+          "cpc": 3.35
+        }
+      ],
+      "acos": 18.3,
+      "cvr": 0.25,
+      "ctr": 0.0037,
+      "cpc": 4.3238
+    },
+    {
       "query": "scar treatment",
       "impressions": 8884,
       "clicks": 12,
@@ -7495,96 +7597,10 @@
       "cpc": 2.8042
     },
     {
-      "query": "b08ss4t6zt",
-      "impressions": 2505,
-      "clicks": 13,
-      "spend": 31.21,
-      "sales": 0.0,
-      "purchases": 0,
-      "daily": [
-        {
-          "date": "2026-11-09",
-          "impressions": 35,
-          "clicks": 2,
-          "spend": 3.44,
-          "sales": 0.0,
-          "cpc": 1.72
-        },
-        {
-          "date": "2026-11-11",
-          "impressions": 340,
-          "clicks": 1,
-          "spend": 2.55,
-          "sales": 0.0,
-          "cpc": 2.55
-        },
-        {
-          "date": "2026-11-12",
-          "impressions": 561,
-          "clicks": 1,
-          "spend": 2.55,
-          "sales": 0.0,
-          "cpc": 2.55
-        },
-        {
-          "date": "2026-11-13",
-          "impressions": 331,
-          "clicks": 3,
-          "spend": 7.37,
-          "sales": 0.0,
-          "cpc": 2.4567
-        },
-        {
-          "date": "2026-11-15",
-          "impressions": 441,
-          "clicks": 1,
-          "spend": 2.55,
-          "sales": 0.0,
-          "cpc": 2.55
-        },
-        {
-          "date": "2026-11-18",
-          "impressions": 42,
-          "clicks": 1,
-          "spend": 2.55,
-          "sales": 0.0,
-          "cpc": 2.55
-        },
-        {
-          "date": "2026-11-19",
-          "impressions": 390,
-          "clicks": 1,
-          "spend": 2.55,
-          "sales": 0.0,
-          "cpc": 2.55
-        },
-        {
-          "date": "2026-11-20",
-          "impressions": 243,
-          "clicks": 2,
-          "spend": 5.1,
-          "sales": 0.0,
-          "cpc": 2.55
-        },
-        {
-          "date": "2026-11-26",
-          "impressions": 122,
-          "clicks": 1,
-          "spend": 2.55,
-          "sales": 0.0,
-          "cpc": 2.55
-        }
-      ],
-      "acos": null,
-      "cvr": 0.0,
-      "ctr": 0.0052,
-      "cpc": 2.4008
-    },
-    {
       "query": "silicone scar stick",
-      "impressions": 2979,
-      "clicks": 11,
-      "spend": 30.56,
+      "impressions": 3616,
+      "clicks": 12,
+      "spend": 33.56,
       "sales": 80.0,
       "purchases": 1,
       "daily": [
@@ -7667,12 +7683,286 @@
           "spend": 2.93,
           "sales": 0.0,
           "cpc": 2.93
+        },
+        {
+          "date": "2026-12-01",
+          "impressions": 637,
+          "clicks": 1,
+          "spend": 3.0,
+          "sales": 0.0,
+          "cpc": 3.0
         }
       ],
-      "acos": 38.2,
+      "acos": 41.95,
+      "cvr": 0.0833,
+      "ctr": 0.0033,
+      "cpc": 2.7967
+    },
+    {
+      "query": "b08ss4t6zt",
+      "impressions": 2504,
+      "clicks": 13,
+      "spend": 31.21,
+      "sales": 0.0,
+      "purchases": 0,
+      "daily": [
+        {
+          "date": "2026-11-09",
+          "impressions": 35,
+          "clicks": 2,
+          "spend": 3.44,
+          "sales": 0.0,
+          "cpc": 1.72
+        },
+        {
+          "date": "2026-11-11",
+          "impressions": 340,
+          "clicks": 1,
+          "spend": 2.55,
+          "sales": 0.0,
+          "cpc": 2.55
+        },
+        {
+          "date": "2026-11-12",
+          "impressions": 561,
+          "clicks": 1,
+          "spend": 2.55,
+          "sales": 0.0,
+          "cpc": 2.55
+        },
+        {
+          "date": "2026-11-13",
+          "impressions": 331,
+          "clicks": 3,
+          "spend": 7.37,
+          "sales": 0.0,
+          "cpc": 2.4567
+        },
+        {
+          "date": "2026-11-15",
+          "impressions": 441,
+          "clicks": 1,
+          "spend": 2.55,
+          "sales": 0.0,
+          "cpc": 2.55
+        },
+        {
+          "date": "2026-11-18",
+          "impressions": 42,
+          "clicks": 1,
+          "spend": 2.55,
+          "sales": 0.0,
+          "cpc": 2.55
+        },
+        {
+          "date": "2026-11-19",
+          "impressions": 390,
+          "clicks": 1,
+          "spend": 2.55,
+          "sales": 0.0,
+          "cpc": 2.55
+        },
+        {
+          "date": "2026-11-20",
+          "impressions": 242,
+          "clicks": 2,
+          "spend": 5.1,
+          "sales": 0.0,
+          "cpc": 2.55
+        },
+        {
+          "date": "2026-11-26",
+          "impressions": 122,
+          "clicks": 1,
+          "spend": 2.55,
+          "sales": 0.0,
+          "cpc": 2.55
+        }
+      ],
+      "acos": null,
+      "cvr": 0.0,
+      "ctr": 0.0052,
+      "cpc": 2.4008
+    },
+    {
+      "query": "skin nuva scar cream",
+      "impressions": 975,
+      "clicks": 15,
+      "spend": 30.82,
+      "sales": 60.0,
+      "purchases": 1,
+      "daily": [
+        {
+          "date": "2026-11-07",
+          "impressions": 66,
+          "clicks": 1,
+          "spend": 4.86,
+          "sales": 0.0,
+          "cpc": 4.86
+        },
+        {
+          "date": "2026-11-09",
+          "impressions": 6,
+          "clicks": 1,
+          "spend": 1.25,
+          "sales": 60.0,
+          "cpc": 1.25
+        },
+        {
+          "date": "2026-11-11",
+          "impressions": 14,
+          "clicks": 2,
+          "spend": 2.28,
+          "sales": 0.0,
+          "cpc": 1.14
+        },
+        {
+          "date": "2026-11-12",
+          "impressions": 7,
+          "clicks": 1,
+          "spend": 3.2,
+          "sales": 0.0,
+          "cpc": 3.2
+        },
+        {
+          "date": "2026-11-13",
+          "impressions": 293,
+          "clicks": 2,
+          "spend": 6.14,
+          "sales": 0.0,
+          "cpc": 3.07
+        },
+        {
+          "date": "2026-11-14",
+          "impressions": 57,
+          "clicks": 1,
+          "spend": 0.02,
+          "sales": 0.0,
+          "cpc": 0.02
+        },
+        {
+          "date": "2026-11-16",
+          "impressions": 198,
+          "clicks": 1,
+          "spend": 0.02,
+          "sales": 0.0,
+          "cpc": 0.02
+        },
+        {
+          "date": "2026-11-18",
+          "impressions": 95,
+          "clicks": 2,
+          "spend": 3.81,
+          "sales": 0.0,
+          "cpc": 1.905
+        },
+        {
+          "date": "2026-11-22",
+          "impressions": 234,
+          "clicks": 1,
+          "spend": 0.84,
+          "sales": 0.0,
+          "cpc": 0.84
+        },
+        {
+          "date": "2026-12-01",
+          "impressions": 5,
+          "clicks": 3,
+          "spend": 8.4,
+          "sales": 0.0,
+          "cpc": 2.8
+        }
+      ],
+      "acos": 51.37,
+      "cvr": 0.0667,
+      "ctr": 0.0154,
+      "cpc": 2.0547
+    },
+    {
+      "query": "cicatricure",
+      "impressions": 1239,
+      "clicks": 11,
+      "spend": 30.54,
+      "sales": 72.0,
+      "purchases": 1,
+      "daily": [
+        {
+          "date": "2026-11-10",
+          "impressions": 31,
+          "clicks": 1,
+          "spend": 2.62,
+          "sales": 0.0,
+          "cpc": 2.62
+        },
+        {
+          "date": "2026-11-17",
+          "impressions": 71,
+          "clicks": 1,
+          "spend": 2.62,
+          "sales": 0.0,
+          "cpc": 2.62
+        },
+        {
+          "date": "2026-11-18",
+          "impressions": 3,
+          "clicks": 1,
+          "spend": 1.2,
+          "sales": 0.0,
+          "cpc": 1.2
+        },
+        {
+          "date": "2026-11-21",
+          "impressions": 280,
+          "clicks": 2,
+          "spend": 5.64,
+          "sales": 0.0,
+          "cpc": 2.82
+        },
+        {
+          "date": "2026-11-27",
+          "impressions": 152,
+          "clicks": 1,
+          "spend": 2.62,
+          "sales": 72.0,
+          "cpc": 2.62
+        },
+        {
+          "date": "2026-11-28",
+          "impressions": 153,
+          "clicks": 2,
+          "spend": 6.71,
+          "sales": 0.0,
+          "cpc": 3.355
+        },
+        {
+          "date": "2026-11-29",
+          "impressions": 184,
+          "clicks": 1,
+          "spend": 3.85,
+          "sales": 0.0,
+          "cpc": 3.85
+        },
+        {
+          "date": "2026-11-30",
+          "impressions": 114,
+          "clicks": 1,
+          "spend": 2.64,
+          "sales": 0.0,
+          "cpc": 2.64
+        },
+        {
+          "date": "2026-12-01",
+          "impressions": 251,
+          "clicks": 1,
+          "spend": 2.64,
+          "sales": 0.0,
+          "cpc": 2.64
+        }
+      ],
+      "acos": 42.42,
       "cvr": 0.0909,
-      "ctr": 0.0037,
-      "cpc": 2.7782
+      "ctr": 0.0089,
+      "cpc": 2.7764
     },
     {
       "query": "keloid scar cream",
@@ -7829,6 +8119,36 @@
       "cvr": 0.0588,
       "ctr": 0.0252,
       "cpc": 1.7841
+    },
+    {
+      "query": "caesarian scar cream",
+      "impressions": 26,
+      "clicks": 6,
+      "spend": 29.69,
+      "sales": 0.0,
+      "purchases": 0,
+      "daily": [
+        {
+          "date": "2026-11-27",
+          "impressions": 14,
+          "clicks": 4,
+          "spend": 22.33,
+          "sales": 0.0,
+          "cpc": 5.5825
+        },
+        {
+          "date": "2026-12-01",
+          "impressions": 12,
+          "clicks": 2,
+          "spend": 7.36,
+          "sales": 0.0,
+          "cpc": 3.68
+        }
+      ],
+      "acos": null,
+      "cvr": 0.0,
+      "ctr": 0.2308,
+      "cpc": 4.9483
     },
     {
       "query": "b0b7tw96t6",
@@ -8065,136 +8385,66 @@
       "cpc": 4.765
     },
     {
-      "query": "cicatricure",
-      "impressions": 989,
-      "clicks": 10,
-      "spend": 27.9,
-      "sales": 72.0,
-      "purchases": 1,
+      "query": "biocorneum scar cream",
+      "impressions": 1791,
+      "clicks": 9,
+      "spend": 28.03,
+      "sales": 0.0,
+      "purchases": 0,
       "daily": [
         {
-          "date": "2026-11-10",
-          "impressions": 31,
-          "clicks": 1,
-          "spend": 2.62,
-          "sales": 0.0,
-          "cpc": 2.62
-        },
-        {
-          "date": "2026-11-17",
-          "impressions": 71,
-          "clicks": 1,
-          "spend": 2.62,
-          "sales": 0.0,
-          "cpc": 2.62
-        },
-        {
-          "date": "2026-11-18",
-          "impressions": 3,
-          "clicks": 1,
-          "spend": 1.2,
-          "sales": 0.0,
-          "cpc": 1.2
-        },
-        {
-          "date": "2026-11-21",
-          "impressions": 280,
+          "date": "2026-11-15",
+          "impressions": 429,
           "clicks": 2,
-          "spend": 5.64,
+          "spend": 4.18,
           "sales": 0.0,
-          "cpc": 2.82
+          "cpc": 2.09
+        },
+        {
+          "date": "2026-11-23",
+          "impressions": 175,
+          "clicks": 1,
+          "spend": 2.66,
+          "sales": 0.0,
+          "cpc": 2.66
+        },
+        {
+          "date": "2026-11-25",
+          "impressions": 159,
+          "clicks": 3,
+          "spend": 8.5,
+          "sales": 0.0,
+          "cpc": 2.8333
         },
         {
           "date": "2026-11-27",
-          "impressions": 153,
+          "impressions": 452,
           "clicks": 1,
-          "spend": 2.62,
-          "sales": 72.0,
-          "cpc": 2.62
-        },
-        {
-          "date": "2026-11-28",
-          "impressions": 153,
-          "clicks": 2,
-          "spend": 6.71,
+          "spend": 5.29,
           "sales": 0.0,
-          "cpc": 3.355
-        },
-        {
-          "date": "2026-11-29",
-          "impressions": 184,
-          "clicks": 1,
-          "spend": 3.85,
-          "sales": 0.0,
-          "cpc": 3.85
+          "cpc": 5.29
         },
         {
           "date": "2026-11-30",
-          "impressions": 114,
+          "impressions": 343,
           "clicks": 1,
-          "spend": 2.64,
+          "spend": 3.7,
           "sales": 0.0,
-          "cpc": 2.64
-        }
-      ],
-      "acos": 38.75,
-      "cvr": 0.1,
-      "ctr": 0.0101,
-      "cpc": 2.79
-    },
-    {
-      "query": "silicone scar cream",
-      "impressions": 1882,
-      "clicks": 6,
-      "spend": 27.89,
-      "sales": 189.0,
-      "purchases": 2,
-      "daily": [
-        {
-          "date": "2026-11-17",
-          "impressions": 17,
-          "clicks": 1,
-          "spend": 5.4,
-          "sales": 0.0,
-          "cpc": 5.4
+          "cpc": 3.7
         },
         {
-          "date": "2026-11-19",
-          "impressions": 552,
-          "clicks": 2,
-          "spend": 8.69,
-          "sales": 189.0,
-          "cpc": 4.345
-        },
-        {
-          "date": "2026-11-27",
-          "impressions": 291,
-          "clicks": 1,
-          "spend": 6.41,
-          "sales": 0.0,
-          "cpc": 6.41
-        },
-        {
-          "date": "2026-11-29",
-          "impressions": 513,
-          "clicks": 1,
-          "spend": 3.69,
-          "sales": 0.0,
-          "cpc": 3.69
-        },
-        {
-          "date": "2026-11-30",
-          "impressions": 509,
+          "date": "2026-12-01",
+          "impressions": 233,
           "clicks": 1,
           "spend": 3.7,
           "sales": 0.0,
           "cpc": 3.7
         }
       ],
-      "acos": 14.76,
-      "cvr": 0.3333,
-      "ctr": 0.0032,
-      "cpc": 4.6483
+      "acos": null,
+      "cvr": 0.0,
+      "ctr": 0.005,
+      "cpc": 3.1144
     },
     {
       "query": "b08ss4tj9c",
@@ -8259,94 +8509,64 @@
       "cpc": 3.0644
     },
     {
-      "query": "caesarian scar cream",
-      "impressions": 20,
-      "clicks": 5,
-      "spend": 26.21,
-      "sales": 0.0,
-      "purchases": 0,
+      "query": "skinuva scar cream for eyelids",
+      "impressions": 5040,
+      "clicks": 41,
+      "spend": 27.19,
+      "sales": 210.0,
+      "purchases": 2,
       "daily": [
         {
-          "date": "2026-11-27",
-          "impressions": 14,
-          "clicks": 4,
-          "spend": 22.33,
+          "date": "2026-11-21",
+          "impressions": 236,
+          "clicks": 2,
+          "spend": 1.89,
           "sales": 0.0,
-          "cpc": 5.5825
+          "cpc": 0.945
         },
         {
-          "date": "2026-12-01",
-          "impressions": 6,
-          "clicks": 1,
-          "spend": 3.88,
-          "sales": 0.0,
-          "cpc": 3.88
-        }
-      ],
-      "acos": null,
-      "cvr": 0.0,
-      "ctr": 0.25,
-      "cpc": 5.242
-    },
-    {
-      "query": "biocorneum scar cream",
-      "impressions": 1563,
-      "clicks": 8,
-      "spend": 24.33,
-      "sales": 0.0,
-      "purchases": 0,
-      "daily": [
-        {
-          "date": "2026-11-15",
-          "impressions": 429,
-          "clicks": 2,
-          "spend": 4.18,
-          "sales": 0.0,
-          "cpc": 2.09
+          "date": "2026-11-22",
+          "impressions": 471,
+          "clicks": 3,
+          "spend": 2.47,
+          "sales": 130.0,
+          "cpc": 0.8233
         },
         {
           "date": "2026-11-23",
-          "impressions": 175,
-          "clicks": 1,
-          "spend": 2.66,
+          "impressions": 282,
+          "clicks": 2,
+          "spend": 1.51,
           "sales": 0.0,
-          "cpc": 2.66
-        },
-        {
-          "date": "2026-11-25",
-          "impressions": 159,
-          "clicks": 3,
-          "spend": 8.5,
-          "sales": 0.0,
-          "cpc": 2.8333
+          "cpc": 0.755
         },
         {
           "date": "2026-11-27",
-          "impressions": 452,
-          "clicks": 1,
-          "spend": 5.29,
+          "impressions": 4032,
+          "clicks": 16,
+          "spend": 0.32,
           "sales": 0.0,
-          "cpc": 5.29
+          "cpc": 0.02
         },
         {
-          "date": "2026-11-30",
-          "impressions": 348,
-          "clicks": 1,
-          "spend": 3.7,
-          "sales": 0.0,
-          "cpc": 3.7
+          "date": "2026-12-01",
+          "impressions": 19,
+          "clicks": 18,
+          "spend": 21.0,
+          "sales": 80.0,
+          "cpc": 1.1667
         }
       ],
-      "acos": null,
-      "cvr": 0.0,
-      "ctr": 0.0051,
-      "cpc": 3.0412
+      "acos": 12.95,
+      "cvr": 0.0488,
+      "ctr": 0.0081,
+      "cpc": 0.6632
     },
     {
       "query": "surgery scar cream",
-      "impressions": 3293,
-      "clicks": 18,
-      "spend": 24.01,
+      "impressions": 3306,
+      "clicks": 19,
+      "spend": 26.31,
       "sales": 204.0,
       "purchases": 2,
       "daily": [
@@ -8416,17 +8636,87 @@
         },
         {
           "date": "2026-12-01",
-          "impressions": 7,
-          "clicks": 1,
-          "spend": 3.18,
+          "impressions": 20,
+          "clicks": 2,
+          "spend": 5.48,
           "sales": 0.0,
-          "cpc": 3.18
+          "cpc": 2.74
         }
       ],
-      "acos": 11.77,
-      "cvr": 0.1111,
-      "ctr": 0.0055,
-      "cpc": 1.3339
+      "acos": 12.9,
+      "cvr": 0.1053,
+      "ctr": 0.0057,
+      "cpc": 1.3847
+    },
+    {
+      "query": "biovelvet scar cream",
+      "impressions": 848,
+      "clicks": 8,
+      "spend": 26.23,
+      "sales": 0.0,
+      "purchases": 0,
+      "daily": [
+        {
+          "date": "2026-11-05",
+          "impressions": 58,
+          "clicks": 1,
+          "spend": 4.2,
+          "sales": 0.0,
+          "cpc": 4.2
+        },
+        {
+          "date": "2026-11-08",
+          "impressions": 92,
+          "clicks": 1,
+          "spend": 2.8,
+          "sales": 0.0,
+          "cpc": 2.8
+        },
+        {
+          "date": "2026-11-11",
+          "impressions": 149,
+          "clicks": 1,
+          "spend": 2.93,
+          "sales": 0.0,
+          "cpc": 2.93
+        },
+        {
+          "date": "2026-11-20",
+          "impressions": 214,
+          "clicks": 2,
+          "spend": 6.0,
+          "sales": 0.0,
+          "cpc": 3.0
+        },
+        {
+          "date": "2026-11-21",
+          "impressions": 33,
+          "clicks": 1,
+          "spend": 3.3,
+          "sales": 0.0,
+          "cpc": 3.3
+        },
+        {
+          "date": "2026-11-22",
+          "impressions": 15,
+          "clicks": 1,
+          "spend": 3.3,
+          "sales": 0.0,
+          "cpc": 3.3
+        },
+        {
+          "date": "2026-12-01",
+          "impressions": 287,
+          "clicks": 1,
+          "spend": 3.7,
+          "sales": 0.0,
+          "cpc": 3.7
+        }
+      ],
+      "acos": null,
+      "cvr": 0.0,
+      "ctr": 0.0094,
+      "cpc": 3.2788
     },
     {
       "query": "b0bz7nq4cd",
@@ -8489,6 +8779,68 @@
       "cvr": 0.1,
       "ctr": 0.0202,
       "cpc": 2.395
+    },
+    {
+      "query": "silicone scar tape for surgical scars",
+      "impressions": 3385,
+      "clicks": 8,
+      "spend": 23.6,
+      "sales": 60.0,
+      "purchases": 1,
+      "daily": [
+        {
+          "date": "2026-11-01",
+          "impressions": 470,
+          "clicks": 1,
+          "spend": 2.6,
+          "sales": 0.0,
+          "cpc": 2.6
+        },
+        {
+          "date": "2026-11-23",
+          "impressions": 650,
+          "clicks": 2,
+          "spend": 6.0,
+          "sales": 60.0,
+          "cpc": 3.0
+        },
+        {
+          "date": "2026-11-24",
+          "impressions": 733,
+          "clicks": 1,
+          "spend": 3.0,
+          "sales": 0.0,
+          "cpc": 3.0
+        },
+        {
+          "date": "2026-11-25",
+          "impressions": 537,
+          "clicks": 2,
+          "spend": 6.0,
+          "sales": 0.0,
+          "cpc": 3.0
+        },
+        {
+          "date": "2026-11-27",
+          "impressions": 600,
+          "clicks": 1,
+          "spend": 3.0,
+          "sales": 0.0,
+          "cpc": 3.0
+        },
+        {
+          "date": "2026-12-01",
+          "impressions": 395,
+          "clicks": 1,
+          "spend": 3.0,
+          "sales": 0.0,
+          "cpc": 3.0
+        }
+      ],
+      "acos": 39.33,
+      "cvr": 0.125,
+      "ctr": 0.0024,
+      "cpc": 2.95
     },
     {
       "query": "arnica and bromelain skinuva",
@@ -8613,154 +8965,6 @@
       "cvr": 0.1429,
       "ctr": 0.0062,
       "cpc": 3.24
-    },
-    {
-      "query": "biovelvet scar cream",
-      "impressions": 561,
-      "clicks": 7,
-      "spend": 22.53,
-      "sales": 0.0,
-      "purchases": 0,
-      "daily": [
-        {
-          "date": "2026-11-05",
-          "impressions": 58,
-          "clicks": 1,
-          "spend": 4.2,
-          "sales": 0.0,
-          "cpc": 4.2
-        },
-        {
-          "date": "2026-11-08",
-          "impressions": 92,
-          "clicks": 1,
-          "spend": 2.8,
-          "sales": 0.0,
-          "cpc": 2.8
-        },
-        {
-          "date": "2026-11-11",
-          "impressions": 149,
-          "clicks": 1,
-          "spend": 2.93,
-          "sales": 0.0,
-          "cpc": 2.93
-        },
-        {
-          "date": "2026-11-20",
-          "impressions": 214,
-          "clicks": 2,
-          "spend": 6.0,
-          "sales": 0.0,
-          "cpc": 3.0
-        },
-        {
-          "date": "2026-11-21",
-          "impressions": 33,
-          "clicks": 1,
-          "spend": 3.3,
-          "sales": 0.0,
-          "cpc": 3.3
-        },
-        {
-          "date": "2026-11-22",
-          "impressions": 15,
-          "clicks": 1,
-          "spend": 3.3,
-          "sales": 0.0,
-          "cpc": 3.3
-        }
-      ],
-      "acos": null,
-      "cvr": 0.0,
-      "ctr": 0.0125,
-      "cpc": 3.2186
-    },
-    {
-      "query": "skin nuva scar cream",
-      "impressions": 970,
-      "clicks": 12,
-      "spend": 22.42,
-      "sales": 60.0,
-      "purchases": 1,
-      "daily": [
-        {
-          "date": "2026-11-07",
-          "impressions": 66,
-          "clicks": 1,
-          "spend": 4.86,
-          "sales": 0.0,
-          "cpc": 4.86
-        },
-        {
-          "date": "2026-11-09",
-          "impressions": 6,
-          "clicks": 1,
-          "spend": 1.25,
-          "sales": 60.0,
-          "cpc": 1.25
-        },
-        {
-          "date": "2026-11-11",
-          "impressions": 14,
-          "clicks": 2,
-          "spend": 2.28,
-          "sales": 0.0,
-          "cpc": 1.14
-        },
-        {
-          "date": "2026-11-12",
-          "impressions": 7,
-          "clicks": 1,
-          "spend": 3.2,
-          "sales": 0.0,
-          "cpc": 3.2
-        },
-        {
-          "date": "2026-11-13",
-          "impressions": 293,
-          "clicks": 2,
-          "spend": 6.14,
-          "sales": 0.0,
-          "cpc": 3.07
-        },
-        {
-          "date": "2026-11-14",
-          "impressions": 57,
-          "clicks": 1,
-          "spend": 0.02,
-          "sales": 0.0,
-          "cpc": 0.02
-        },
-        {
-          "date": "2026-11-16",
-          "impressions": 198,
-          "clicks": 1,
-          "spend": 0.02,
-          "sales": 0.0,
-          "cpc": 0.02
-        },
-        {
-          "date": "2026-11-18",
-          "impressions": 95,
-          "clicks": 2,
-          "spend": 3.81,
-          "sales": 0.0,
-          "cpc": 1.905
-        },
-        {
-          "date": "2026-11-22",
-          "impressions": 234,
-          "clicks": 1,
-          "spend": 0.84,
-          "sales": 0.0,
-          "cpc": 0.84
-        }
-      ],
-      "acos": 37.37,
-      "cvr": 0.0833,
-      "ctr": 0.0124,
-      "cpc": 1.8683
     },
     {
       "query": "skinuva scar+ spf 30",
@@ -8895,6 +9099,76 @@
       "cpc": 2.0
     },
     {
+      "query": "skinuva silicone scar gel",
+      "impressions": 587,
+      "clicks": 10,
+      "spend": 21.59,
+      "sales": 156.0,
+      "purchases": 2,
+      "daily": [
+        {
+          "date": "2026-11-15",
+          "impressions": 222,
+          "clicks": 1,
+          "spend": 1.14,
+          "sales": 0.0,
+          "cpc": 1.14
+        },
+        {
+          "date": "2026-11-21",
+          "impressions": 164,
+          "clicks": 2,
+          "spend": 2.2,
+          "sales": 0.0,
+          "cpc": 1.1
+        },
+        {
+          "date": "2026-11-23",
+          "impressions": 8,
+          "clicks": 1,
+          "spend": 4.11,
+          "sales": 0.0,
+          "cpc": 4.11
+        },
+        {
+          "date": "2026-11-25",
+          "impressions": 39,
+          "clicks": 1,
+          "spend": 3.72,
+          "sales": 84.0,
+          "cpc": 3.72
+        },
+        {
+          "date": "2026-11-28",
+          "impressions": 14,
+          "clicks": 1,
+          "spend": 3.06,
+          "sales": 72.0,
+          "cpc": 3.06
+        },
+        {
+          "date": "2026-11-30",
+          "impressions": 134,
+          "clicks": 1,
+          "spend": 1.74,
+          "sales": 0.0,
+          "cpc": 1.74
+        },
+        {
+          "date": "2026-12-01",
+          "impressions": 6,
+          "clicks": 3,
+          "spend": 5.62,
+          "sales": 0.0,
+          "cpc": 1.8733
+        }
+      ],
+      "acos": 13.84,
+      "cvr": 0.2,
+      "ctr": 0.017,
+      "cpc": 2.159
+    },
+    {
       "query": "arnica bromelain",
       "impressions": 160,
       "clicks": 6,
@@ -8939,60 +9213,6 @@
       "cvr": 0.1667,
       "ctr": 0.0375,
       "cpc": 3.5183
-    },
-    {
-      "query": "silicone scar tape for surgical scars",
-      "impressions": 2990,
-      "clicks": 7,
-      "spend": 20.6,
-      "sales": 60.0,
-      "purchases": 1,
-      "daily": [
-        {
-          "date": "2026-11-01",
-          "impressions": 470,
-          "clicks": 1,
-          "spend": 2.6,
-          "sales": 0.0,
-          "cpc": 2.6
-        },
-        {
-          "date": "2026-11-23",
-          "impressions": 650,
-          "clicks": 2,
-          "spend": 6.0,
-          "sales": 60.0,
-          "cpc": 3.0
-        },
-        {
-          "date": "2026-11-24",
-          "impressions": 733,
-          "clicks": 1,
-          "spend": 3.0,
-          "sales": 0.0,
-          "cpc": 3.0
-        },
-        {
-          "date": "2026-11-25",
-          "impressions": 537,
-          "clicks": 2,
-          "spend": 6.0,
-          "sales": 0.0,
-          "cpc": 3.0
-        },
-        {
-          "date": "2026-11-27",
-          "impressions": 600,
-          "clicks": 1,
-          "spend": 3.0,
-          "sales": 0.0,
-          "cpc": 3.0
-        }
-      ],
-      "acos": 34.33,
-      "cvr": 0.1429,
-      "ctr": 0.0023,
-      "cpc": 2.9429
     },
     {
       "query": "arnica and bromelain",
@@ -9142,7 +9362,7 @@
     },
     {
       "query": "b0dhlsbxn5",
-      "impressions": 1427,
+      "impressions": 1412,
       "clicks": 22,
       "spend": 19.26,
       "sales": 0.0,
@@ -9254,7 +9474,7 @@
         },
         {
           "date": "2026-11-30",
-          "impressions": 122,
+          "impressions": 107,
           "clicks": 1,
           "spend": 0.85,
           "sales": 0.0,
@@ -9263,12 +9483,12 @@
       ],
       "acos": null,
       "cvr": 0.0,
-      "ctr": 0.0154,
+      "ctr": 0.0156,
       "cpc": 0.8755
     },
     {
       "query": "scar cream for face",
-      "impressions": 121,
+      "impressions": 122,
       "clicks": 5,
       "spend": 19.19,
       "sales": 0.0,
@@ -9300,7 +9520,7 @@
         },
         {
           "date": "2026-12-01",
-          "impressions": 25,
+          "impressions": 26,
           "clicks": 1,
           "spend": 4.25,
           "sales": 0.0,
@@ -9309,7 +9529,7 @@
       ],
       "acos": null,
       "cvr": 0.0,
-      "ctr": 0.0413,
+      "ctr": 0.041,
       "cpc": 3.838
     },
     {
@@ -9505,68 +9725,6 @@
       "cpc": 4.165
     },
     {
-      "query": "skinuva silicone scar gel",
-      "impressions": 453,
-      "clicks": 7,
-      "spend": 15.97,
-      "sales": 156.0,
-      "purchases": 2,
-      "daily": [
-        {
-          "date": "2026-11-15",
-          "impressions": 222,
-          "clicks": 1,
-          "spend": 1.14,
-          "sales": 0.0,
-          "cpc": 1.14
-        },
-        {
-          "date": "2026-11-21",
-          "impressions": 164,
-          "clicks": 2,
-          "spend": 2.2,
-          "sales": 0.0,
-          "cpc": 1.1
-        },
-        {
-          "date": "2026-11-23",
-          "impressions": 8,
-          "clicks": 1,
-          "spend": 4.11,
-          "sales": 0.0,
-          "cpc": 4.11
-        },
-        {
-          "date": "2026-11-25",
-          "impressions": 39,
-          "clicks": 1,
-          "spend": 3.72,
-          "sales": 84.0,
-          "cpc": 3.72
-        },
-        {
-          "date": "2026-11-28",
-          "impressions": 14,
-          "clicks": 1,
-          "spend": 3.06,
-          "sales": 72.0,
-          "cpc": 3.06
-        },
-        {
-          "date": "2026-11-30",
-          "impressions": 6,
-          "clicks": 1,
-          "spend": 1.74,
-          "sales": 0.0,
-          "cpc": 1.74
-        }
-      ],
-      "acos": 10.24,
-      "cvr": 0.2857,
-      "ctr": 0.0155,
-      "cpc": 2.2814
-    },
-    {
       "query": "skinova scar cream",
       "impressions": 3316,
       "clicks": 15,
@@ -9630,7 +9788,7 @@
     },
     {
       "query": "burn scar cream",
-      "impressions": 2832,
+      "impressions": 2904,
       "clicks": 5,
       "spend": 15.84,
       "sales": 0.0,
@@ -9670,7 +9828,7 @@
         },
         {
           "date": "2026-12-01",
-          "impressions": 234,
+          "impressions": 306,
           "clicks": 1,
           "spend": 3.7,
           "sales": 0.0,
@@ -9679,7 +9837,7 @@
       ],
       "acos": null,
       "cvr": 0.0,
-      "ctr": 0.0018,
+      "ctr": 0.0017,
       "cpc": 3.168
     },
     {
@@ -9789,6 +9947,98 @@
       "cpc": 3.008
     },
     {
+      "query": "scar cream for wounds",
+      "impressions": 103,
+      "clicks": 4,
+      "spend": 15.04,
+      "sales": 0.0,
+      "purchases": 0,
+      "daily": [
+        {
+          "date": "2026-11-21",
+          "impressions": 21,
+          "clicks": 1,
+          "spend": 3.15,
+          "sales": 0.0,
+          "cpc": 3.15
+        },
+        {
+          "date": "2026-11-28",
+          "impressions": 10,
+          "clicks": 1,
+          "spend": 4.13,
+          "sales": 0.0,
+          "cpc": 4.13
+        },
+        {
+          "date": "2026-11-30",
+          "impressions": 40,
+          "clicks": 1,
+          "spend": 3.88,
+          "sales": 0.0,
+          "cpc": 3.88
+        },
+        {
+          "date": "2026-12-01",
+          "impressions": 32,
+          "clicks": 1,
+          "spend": 3.88,
+          "sales": 0.0,
+          "cpc": 3.88
+        }
+      ],
+      "acos": null,
+      "cvr": 0.0,
+      "ctr": 0.0388,
+      "cpc": 3.76
+    },
+    {
+      "query": "si joint pain relief",
+      "impressions": 304,
+      "clicks": 4,
+      "spend": 14.72,
+      "sales": 0.0,
+      "purchases": 0,
+      "daily": [
+        {
+          "date": "2026-11-10",
+          "impressions": 98,
+          "clicks": 1,
+          "spend": 2.63,
+          "sales": 0.0,
+          "cpc": 2.63
+        },
+        {
+          "date": "2026-11-21",
+          "impressions": 106,
+          "clicks": 1,
+          "spend": 4.03,
+          "sales": 0.0,
+          "cpc": 4.03
+        },
+        {
+          "date": "2026-11-22",
+          "impressions": 41,
+          "clicks": 1,
+          "spend": 4.03,
+          "sales": 0.0,
+          "cpc": 4.03
+        },
+        {
+          "date": "2026-12-01",
+          "impressions": 59,
+          "clicks": 1,
+          "spend": 4.03,
+          "sales": 0.0,
+          "cpc": 4.03
+        }
+      ],
+      "acos": null,
+      "cvr": 0.0,
+      "ctr": 0.0132,
+      "cpc": 3.68
+    },
+    {
       "query": "face cream for dark marks",
       "impressions": 63,
       "clicks": 4,
@@ -9858,7 +10108,7 @@
     },
     {
       "query": "scar cream for body",
-      "impressions": 70,
+      "impressions": 44,
       "clicks": 3,
       "spend": 14.59,
       "sales": 189.0,
@@ -9882,7 +10132,7 @@
         },
         {
           "date": "2026-12-01",
-          "impressions": 33,
+          "impressions": 7,
           "clicks": 1,
           "spend": 3.88,
           "sales": 0.0,
@@ -9891,7 +10141,7 @@
       ],
       "acos": 7.72,
       "cvr": 0.3333,
-      "ctr": 0.0429,
+      "ctr": 0.0682,
       "cpc": 4.8633
     },
     {
@@ -10336,7 +10586,7 @@
     },
     {
       "query": "scar cream for stitches",
-      "impressions": 659,
+      "impressions": 750,
       "clicks": 4,
       "spend": 13.33,
       "sales": 0.0,
@@ -10368,7 +10618,7 @@
         },
         {
           "date": "2026-12-01",
-          "impressions": 189,
+          "impressions": 280,
           "clicks": 1,
           "spend": 3.7,
           "sales": 0.0,
@@ -10377,7 +10627,7 @@
       ],
       "acos": null,
       "cvr": 0.0,
-      "ctr": 0.0061,
+      "ctr": 0.0053,
       "cpc": 3.3325
     },
     {
@@ -10705,44 +10955,6 @@
       "cpc": 5.72
     },
     {
-      "query": "scar cream for wounds",
-      "impressions": 71,
-      "clicks": 3,
-      "spend": 11.16,
-      "sales": 0.0,
-      "purchases": 0,
-      "daily": [
-        {
-          "date": "2026-11-21",
-          "impressions": 21,
-          "clicks": 1,
-          "spend": 3.15,
-          "sales": 0.0,
-          "cpc": 3.15
-        },
-        {
-          "date": "2026-11-28",
-          "impressions": 10,
-          "clicks": 1,
-          "spend": 4.13,
-          "sales": 0.0,
-          "cpc": 4.13
-        },
-        {
-          "date": "2026-11-30",
-          "impressions": 40,
-          "clicks": 1,
-          "spend": 3.88,
-          "sales": 0.0,
-          "cpc": 3.88
-        }
-      ],
-      "acos": null,
-      "cvr": 0.0,
-      "ctr": 0.0423,
-      "cpc": 3.72
-    },
-    {
       "query": "b0dvwjhr77",
       "impressions": 73,
       "clicks": 4,
@@ -10888,7 +11100,7 @@
     },
     {
       "query": "mederma generic scar cream",
-      "impressions": 953,
+      "impressions": 995,
       "clicks": 3,
       "spend": 10.83,
       "sales": 0.0,
@@ -10904,7 +11116,7 @@
         },
         {
           "date": "2026-12-01",
-          "impressions": 299,
+          "impressions": 341,
           "clicks": 1,
           "spend": 3.43,
           "sales": 0.0,
@@ -10913,7 +11125,7 @@
       ],
       "acos": null,
       "cvr": 0.0,
-      "ctr": 0.0031,
+      "ctr": 0.003,
       "cpc": 3.61
     },
     {
@@ -10983,44 +11195,6 @@
       "cvr": 0.0,
       "ctr": 0.1111,
       "cpc": 5.355
-    },
-    {
-      "query": "si joint pain relief",
-      "impressions": 245,
-      "clicks": 3,
-      "spend": 10.69,
-      "sales": 0.0,
-      "purchases": 0,
-      "daily": [
-        {
-          "date": "2026-11-10",
-          "impressions": 98,
-          "clicks": 1,
-          "spend": 2.63,
-          "sales": 0.0,
-          "cpc": 2.63
-        },
-        {
-          "date": "2026-11-21",
-          "impressions": 106,
-          "clicks": 1,
-          "spend": 4.03,
-          "sales": 0.0,
-          "cpc": 4.03
-        },
-        {
-          "date": "2026-11-22",
-          "impressions": 41,
-          "clicks": 1,
-          "spend": 4.03,
-          "sales": 0.0,
-          "cpc": 4.03
-        }
-      ],
-      "acos": null,
-      "cvr": 0.0,
-      "ctr": 0.0122,
-      "cpc": 3.5633
     },
     {
       "query": "bromelain cream",
@@ -11191,40 +11365,10 @@
       "cpc": 3.4167
     },
     {
-      "query": "cream for burns",
-      "impressions": 24,
-      "clicks": 2,
-      "spend": 9.94,
-      "sales": 0.0,
-      "purchases": 0,
-      "daily": [
-        {
-          "date": "2026-11-06",
-          "impressions": 23,
-          "clicks": 1,
-          "spend": 6.52,
-          "sales": 0.0,
-          "cpc": 6.52
-        },
-        {
-          "date": "2026-11-14",
-          "impressions": 1,
-          "clicks": 1,
-          "spend": 3.42,
-          "sales": 0.0,
-          "cpc": 3.42
-        }
-      ],
-      "acos": null,
-      "cvr": 0.0,
-      "ctr": 0.0833,
-      "cpc": 4.97
-    },
-    {
       "query": "skinuva scar cream for face",
-      "impressions": 480,
-      "clicks": 17,
-      "spend": 9.94,
+      "impressions": 481,
+      "clicks": 18,
+      "spend": 10.19,
       "sales": 0.0,
       "purchases": 0,
       "daily": [
@@ -11299,12 +11443,50 @@
           "spend": 0.31,
           "sales": 0.0,
           "cpc": 0.155
+        },
+        {
+          "date": "2026-12-01",
+          "impressions": 1,
+          "clicks": 1,
+          "spend": 0.26,
+          "sales": 0.0,
+          "cpc": 0.26
         }
       ],
       "acos": null,
       "cvr": 0.0,
-      "ctr": 0.0354,
-      "cpc": 0.5847
+      "ctr": 0.0374,
+      "cpc": 0.5661
+    },
+    {
+      "query": "cream for burns",
+      "impressions": 24,
+      "clicks": 2,
+      "spend": 9.94,
+      "sales": 0.0,
+      "purchases": 0,
+      "daily": [
+        {
+          "date": "2026-11-06",
+          "impressions": 23,
+          "clicks": 1,
+          "spend": 6.52,
+          "sales": 0.0,
+          "cpc": 6.52
+        },
+        {
+          "date": "2026-11-14",
+          "impressions": 1,
+          "clicks": 1,
+          "spend": 3.42,
+          "sales": 0.0,
+          "cpc": 3.42
+        }
+      ],
+      "acos": null,
+      "cvr": 0.0,
+      "ctr": 0.0833,
+      "cpc": 4.97
     },
     {
       "query": "korean scar removal cream",
@@ -11715,60 +11897,6 @@
       "cpc": 4.385
     },
     {
-      "query": "skinuva scar cream for eyelids",
-      "impressions": 5027,
-      "clicks": 28,
-      "spend": 8.71,
-      "sales": 210.0,
-      "purchases": 2,
-      "daily": [
-        {
-          "date": "2026-11-21",
-          "impressions": 236,
-          "clicks": 2,
-          "spend": 1.89,
-          "sales": 0.0,
-          "cpc": 0.945
-        },
-        {
-          "date": "2026-11-22",
-          "impressions": 471,
-          "clicks": 3,
-          "spend": 2.47,
-          "sales": 130.0,
-          "cpc": 0.8233
-        },
-        {
-          "date": "2026-11-23",
-          "impressions": 282,
-          "clicks": 2,
-          "spend": 1.51,
-          "sales": 0.0,
-          "cpc": 0.755
-        },
-        {
-          "date": "2026-11-27",
-          "impressions": 4032,
-          "clicks": 16,
-          "spend": 0.32,
-          "sales": 0.0,
-          "cpc": 0.02
-        },
-        {
-          "date": "2026-12-01",
-          "impressions": 6,
-          "clicks": 5,
-          "spend": 2.52,
-          "sales": 80.0,
-          "cpc": 0.504
-        }
-      ],
-      "acos": 4.15,
-      "cvr": 0.0714,
-      "ctr": 0.0056,
-      "cpc": 0.3111
-    },
-    {
       "query": "kitoscell gel para cicatrices",
       "impressions": 26,
       "clicks": 2,
@@ -11800,7 +11928,7 @@
     },
     {
       "query": "bioderma pigmentbio sensitive areas",
-      "impressions": 70,
+      "impressions": 76,
       "clicks": 3,
       "spend": 8.6,
       "sales": 0.0,
@@ -11824,7 +11952,7 @@
         },
         {
           "date": "2026-12-01",
-          "impressions": 14,
+          "impressions": 20,
           "clicks": 1,
           "spend": 2.77,
           "sales": 0.0,
@@ -11833,7 +11961,7 @@
       ],
       "acos": null,
       "cvr": 0.0,
-      "ctr": 0.0429,
+      "ctr": 0.0395,
       "cpc": 2.8667
     },
     {
@@ -11969,6 +12097,36 @@
       "cvr": 0.5,
       "ctr": 0.0351,
       "cpc": 1.995
+    },
+    {
+      "query": "top scar creams",
+      "impressions": 11,
+      "clicks": 2,
+      "spend": 7.98,
+      "sales": 0.0,
+      "purchases": 0,
+      "daily": [
+        {
+          "date": "2026-11-30",
+          "impressions": 8,
+          "clicks": 1,
+          "spend": 3.88,
+          "sales": 0.0,
+          "cpc": 3.88
+        },
+        {
+          "date": "2026-12-01",
+          "impressions": 3,
+          "clicks": 1,
+          "spend": 4.1,
+          "sales": 0.0,
+          "cpc": 4.1
+        }
+      ],
+      "acos": null,
+      "cvr": 0.0,
+      "ctr": 0.1818,
+      "cpc": 3.99
     },
     {
       "query": "biocorneum scar gel",
@@ -12563,6 +12721,44 @@
       "cpc": 0.9163
     },
     {
+      "query": "scar cream skinuva",
+      "impressions": 135,
+      "clicks": 3,
+      "spend": 7.32,
+      "sales": 0.0,
+      "purchases": 0,
+      "daily": [
+        {
+          "date": "2026-11-06",
+          "impressions": 68,
+          "clicks": 1,
+          "spend": 1.16,
+          "sales": 0.0,
+          "cpc": 1.16
+        },
+        {
+          "date": "2026-11-07",
+          "impressions": 66,
+          "clicks": 1,
+          "spend": 2.84,
+          "sales": 0.0,
+          "cpc": 2.84
+        },
+        {
+          "date": "2026-12-01",
+          "impressions": 1,
+          "clicks": 1,
+          "spend": 3.32,
+          "sales": 0.0,
+          "cpc": 3.32
+        }
+      ],
+      "acos": null,
+      "cvr": 0.0,
+      "ctr": 0.0222,
+      "cpc": 2.44
+    },
+    {
       "query": "deep acne scar treatment for face",
       "impressions": 4,
       "clicks": 1,
@@ -13034,7 +13230,7 @@
     },
     {
       "query": "abera scar cream",
-      "impressions": 311,
+      "impressions": 391,
       "clicks": 2,
       "spend": 6.57,
       "sales": 0.0,
@@ -13050,7 +13246,7 @@
         },
         {
           "date": "2026-12-01",
-          "impressions": 178,
+          "impressions": 258,
           "clicks": 1,
           "spend": 3.7,
           "sales": 0.0,
@@ -13059,7 +13255,7 @@
       ],
       "acos": null,
       "cvr": 0.0,
-      "ctr": 0.0064,
+      "ctr": 0.0051,
       "cpc": 3.285
     },
     {
@@ -13277,6 +13473,36 @@
       "cvr": 0.0,
       "ctr": 0.25,
       "cpc": 3.185
+    },
+    {
+      "query": "b078l3rqdm",
+      "impressions": 68,
+      "clicks": 3,
+      "spend": 6.3,
+      "sales": 80.0,
+      "purchases": 1,
+      "daily": [
+        {
+          "date": "2026-11-16",
+          "impressions": 32,
+          "clicks": 2,
+          "spend": 4.2,
+          "sales": 0.0,
+          "cpc": 2.1
+        },
+        {
+          "date": "2026-12-01",
+          "impressions": 36,
+          "clicks": 1,
+          "spend": 2.1,
+          "sales": 80.0,
+          "cpc": 2.1
+        }
+      ],
+      "acos": 7.88,
+      "cvr": 0.3333,
+      "ctr": 0.0441,
+      "cpc": 2.1
     },
     {
       "query": "fsa hsa approved scar treatment",
@@ -13531,6 +13757,28 @@
       "cpc": 3.0
     },
     {
+      "query": "silicone for scars",
+      "impressions": 15,
+      "clicks": 2,
+      "spend": 6.0,
+      "sales": 0.0,
+      "purchases": 0,
+      "daily": [
+        {
+          "date": "2026-12-01",
+          "impressions": 15,
+          "clicks": 2,
+          "spend": 6.0,
+          "sales": 0.0,
+          "cpc": 3.0
+        }
+      ],
+      "acos": null,
+      "cvr": 0.0,
+      "ctr": 0.1333,
+      "cpc": 3.0
+    },
+    {
       "query": "silicone scar gel spf 30",
       "impressions": 4,
       "clicks": 2,
@@ -13649,223 +13897,111 @@
       "cvr": 0.25,
       "ctr": 0.0074,
       "cpc": 1.475
-    },
-    {
-      "query": "b0h2f695r2",
-      "impressions": 60,
-      "clicks": 3,
-      "spend": 5.87,
-      "sales": 0.0,
-      "purchases": 0,
-      "daily": [
-        {
-          "date": "2026-11-13",
-          "impressions": 35,
-          "clicks": 1,
-          "spend": 1.64,
-          "sales": 0.0,
-          "cpc": 1.64
-        },
-        {
-          "date": "2026-11-17",
-          "impressions": 13,
-          "clicks": 1,
-          "spend": 2.59,
-          "sales": 0.0,
-          "cpc": 2.59
-        },
-        {
-          "date": "2026-11-18",
-          "impressions": 12,
-          "clicks": 1,
-          "spend": 1.64,
-          "sales": 0.0,
-          "cpc": 1.64
-        }
-      ],
-      "acos": null,
-      "cvr": 0.0,
-      "ctr": 0.05,
-      "cpc": 1.9567
-    },
-    {
-      "query": "acne scar removal cream for face",
-      "impressions": 16,
-      "clicks": 1,
-      "spend": 5.84,
-      "sales": 0.0,
-      "purchases": 0,
-      "daily": [
-        {
-          "date": "2026-11-22",
-          "impressions": 16,
-          "clicks": 1,
-          "spend": 5.84,
-          "sales": 0.0,
-          "cpc": 5.84
-        }
-      ],
-      "acos": null,
-      "cvr": 0.0,
-      "ctr": 0.0625,
-      "cpc": 5.84
-    },
-    {
-      "query": "strawberry hyperpigmentation cream",
-      "impressions": 163,
-      "clicks": 3,
-      "spend": 5.82,
-      "sales": 0.0,
-      "purchases": 0,
-      "daily": [
-        {
-          "date": "2026-11-14",
-          "impressions": 31,
-          "clicks": 1,
-          "spend": 2.64,
-          "sales": 0.0,
-          "cpc": 2.64
-        },
-        {
-          "date": "2026-11-17",
-          "impressions": 132,
-          "clicks": 2,
-          "spend": 3.18,
-          "sales": 0.0,
-          "cpc": 1.59
-        }
-      ],
-      "acos": null,
-      "cvr": 0.0,
-      "ctr": 0.0184,
-      "cpc": 1.94
-    },
-    {
-      "query": "skinuva scar spf 30",
-      "impressions": 3,
-      "clicks": 1,
-      "spend": 5.73,
-      "sales": 0.0,
-      "purchases": 0,
-      "daily": [
-        {
-          "date": "2026-11-03",
-          "impressions": 3,
-          "clicks": 1,
-          "spend": 5.73,
-          "sales": 0.0,
-          "cpc": 5.73
-        }
-      ],
-      "acos": null,
-      "cvr": 0.0,
-      "ctr": 0.3333,
-      "cpc": 5.73
     }
   ],
   "asins": [
     {
       "asin": "B09FQJMLPZ",
       "sku": "SVA0004",
-      "impressions": 211375,
-      "clicks": 1434,
-      "spend": 3589.68,
-      "sales": 16193.72,
-      "purchases": 236,
-      "acos": 22.17,
-      "ctr": 0.0068,
-      "cpc": 2.5033,
-      "cvr": 0.1646,
+      "impressions": 215917,
+      "clicks": 1496,
+      "spend": 3758.37,
+      "sales": 16313.72,
+      "purchases": 238,
+      "acos": 23.04,
+      "ctr": 0.0069,
+      "cpc": 2.5123,
+      "cvr": 0.1591,
       "title": "Skinuva\u00ae Scar Cream for New & Old Scars (0.5 oz) | Helps Fade the Appearance of Scars, Face & Body Treatment for Surgery, Burns & Other Skin Trauma, For Small Scars"
     },
     {
       "asin": "B07RCJDFN4",
       "sku": "SVA0001-stickerless",
-      "impressions": 395416,
-      "clicks": 1169,
-      "spend": 3506.5,
-      "sales": 12555.6,
-      "purchases": 153,
-      "acos": 27.93,
-      "ctr": 0.003,
-      "cpc": 2.9996,
-      "cvr": 0.1309,
+      "impressions": 407621,
+      "clicks": 1196,
+      "spend": 3587.36,
+      "sales": 12865.6,
+      "purchases": 156,
+      "acos": 27.88,
+      "ctr": 0.0029,
+      "cpc": 2.9995,
+      "cvr": 0.1304,
       "title": "Skinuva\u00ae Scar Cream for New & Old Scars (1 oz) | Helps Fade the Appearance of Scars, Face & Body Treatment for Surgery, Burns & Other Skin Trauma, For Medium Scars"
     },
     {
       "asin": "B07RCYZWNH",
       "sku": "SVA0002",
-      "impressions": 226953,
-      "clicks": 467,
-      "spend": 1493.15,
-      "sales": 4761.0,
-      "purchases": 46,
-      "acos": 31.36,
-      "ctr": 0.0021,
-      "cpc": 3.1973,
-      "cvr": 0.0985,
+      "impressions": 229771,
+      "clicks": 471,
+      "spend": 1507.58,
+      "sales": 4866.0,
+      "purchases": 47,
+      "acos": 30.98,
+      "ctr": 0.002,
+      "cpc": 3.2008,
+      "cvr": 0.0998,
       "title": "Skinuva\u00ae Scar Cream for New & Old Scars (1.7 oz) | Helps Fade the Appearance of Scars, Face & Body Treatment for Surgery, Burns & Other Skin Trauma, For Large Scars"
     },
     {
       "asin": "B0B23BB6CB",
       "sku": "SVA0005",
-      "impressions": 157742,
-      "clicks": 363,
-      "spend": 1057.5,
+      "impressions": 158684,
+      "clicks": 364,
+      "spend": 1063.68,
       "sales": 3800.59,
       "purchases": 73,
-      "acos": 27.82,
+      "acos": 27.99,
       "ctr": 0.0023,
-      "cpc": 2.9132,
-      "cvr": 0.2011,
+      "cpc": 2.9222,
+      "cvr": 0.2005,
       "title": "Skinuva\u00ae Bruise Tablets (14 Capsules) | Arnica, Bromelain & Zinc, Pre & Post Surgery Pills for Bruising & Swelling, 7-Day Treatment, Vegan & Gluten-Free"
     },
     {
       "asin": "B0DXVVVVPR",
       "sku": "SVA0010-SF",
-      "impressions": 78265,
-      "clicks": 261,
-      "spend": 813.23,
+      "impressions": 79892,
+      "clicks": 263,
+      "spend": 820.09,
       "sales": 1903.0,
       "purchases": 16,
-      "acos": 42.73,
+      "acos": 43.09,
       "ctr": 0.0033,
-      "cpc": 3.1158,
-      "cvr": 0.0613,
+      "cpc": 3.1182,
+      "cvr": 0.0608,
       "title": "Skinuva\u00ae Stretch Mark Cream (2.5 oz) | Helps Improve the Appearance of Stretch Marks, with Hyaluronic Acid & Vitamin C, Large Scars & Skin Grafts, Pregnancy Safe"
     },
     {
       "asin": "B0BRNWSQ8H",
       "sku": "SVA0006-SF",
-      "impressions": 110002,
-      "clicks": 228,
-      "spend": 774.36,
+      "impressions": 111389,
+      "clicks": 230,
+      "spend": 780.36,
       "sales": 3978.0,
       "purchases": 43,
-      "acos": 19.47,
+      "acos": 19.62,
       "ctr": 0.0021,
-      "cpc": 3.3963,
-      "cvr": 0.1886,
+      "cpc": 3.3929,
+      "cvr": 0.187,
       "title": "Skinuva\u00ae Scar+ Cream SPF 30 for New & Old Scars (1 oz) | Helps Fade the Appearance of Scars, Face & Body Treatment for Surgery, Burns & Other Skin Trauma, Sun Protection, Medium Scar"
     },
     {
       "asin": "B0BRNVTD7T",
       "sku": "SVA0007",
-      "impressions": 103379,
-      "clicks": 185,
-      "spend": 664.34,
+      "impressions": 104703,
+      "clicks": 187,
+      "spend": 672.84,
       "sales": 2197.1,
       "purchases": 30,
-      "acos": 30.24,
+      "acos": 30.62,
       "ctr": 0.0018,
-      "cpc": 3.591,
-      "cvr": 0.1622,
+      "cpc": 3.5981,
+      "cvr": 0.1604,
       "title": "Skinuva\u00ae Scar+ Cream SPF 30 for New & Old Scars (0.5 oz) | Helps Fade the Appearance of Scars, Face & Body Treatment for Surgery, Burns & Other Skin Trauma, Sun Protection, Small Scars"
     },
     {
       "asin": "B0861CGWLF",
       "sku": "SVA0003-stickerless",
-      "impressions": 50276,
+      "impressions": 50949,
       "clicks": 203,
       "spend": 642.21,
       "sales": 867.94,
@@ -13879,7 +14015,7 @@
     {
       "asin": "B0DHYLCML2",
       "sku": "SVA0008",
-      "impressions": 18853,
+      "impressions": 18833,
       "clicks": 117,
       "spend": 490.02,
       "sales": 3595.45,
@@ -13889,6 +14025,20 @@
       "cpc": 4.1882,
       "cvr": 0.265,
       "title": "Skinuva\u00ae 24 Hour Care Kit, Scar Cream and Scar+ SPF 30 (1 oz each) | Helps Fade the Appearance of New & Old Scars, Treatment for Surgery, Burns & Other Skin Trauma, Day & Night Support"
+    },
+    {
+      "asin": "B0FRVVFPM5",
+      "sku": "SVA0012-SF",
+      "impressions": 27435,
+      "clicks": 92,
+      "spend": 357.7,
+      "sales": 910.0,
+      "purchases": 15,
+      "acos": 39.31,
+      "ctr": 0.0034,
+      "cpc": 3.888,
+      "cvr": 0.163,
+      "title": "Skinuva\u00ae Bruise Recovery Duo, Bromelain Supplement and Recovery Cream | Topical Bruise Cream (1 oz), Pre & Post Surgery Pills for Bruising & Swelling with Arnica, Bromelain & Zinc (7-Day Treatment)"
     },
     {
       "asin": "B0HC3R3DJM",
@@ -13905,37 +14055,23 @@
       "title": "Skinuva\u00ae Scar Cream for New & Old Scars (0.5 oz) | Helps Fade the Appearance of Scars, Face & Body Treatment for Surgery, Burns & Other Skin Trauma, For Small Scars"
     },
     {
-      "asin": "B0FRVVFPM5",
-      "sku": "SVA0012-SF",
-      "impressions": 27445,
-      "clicks": 89,
-      "spend": 343.65,
-      "sales": 910.0,
-      "purchases": 15,
-      "acos": 37.76,
-      "ctr": 0.0032,
-      "cpc": 3.8612,
-      "cvr": 0.1685,
-      "title": "Skinuva\u00ae Bruise Recovery Duo, Bromelain Supplement and Recovery Cream | Topical Bruise Cream (1 oz), Pre & Post Surgery Pills for Bruising & Swelling with Arnica, Bromelain & Zinc (7-Day Treatment)"
-    },
-    {
       "asin": "B0F45BTSB7",
       "sku": "SVA0011",
-      "impressions": 18865,
-      "clicks": 88,
-      "spend": 279.63,
+      "impressions": 19037,
+      "clicks": 89,
+      "spend": 286.06,
       "sales": 1300.0,
       "purchases": 17,
-      "acos": 21.51,
+      "acos": 22.0,
       "ctr": 0.0047,
-      "cpc": 3.1776,
-      "cvr": 0.1932,
+      "cpc": 3.2142,
+      "cvr": 0.191,
       "title": "Skinuva\u00ae Bruise Advanced Recovery Cream (1 oz) | Topical Bruise Cream, Made with Growth Factors, Arnica and Vitamin K, Helps Reduce the Appearance of Bruising, Non-Greasy"
     },
     {
       "asin": "B0HC8D1YWQ",
       "sku": "SVA0010-CA-SF",
-      "impressions": 18734,
+      "impressions": 18729,
       "clicks": 105,
       "spend": 230.13,
       "sales": 614.2,
@@ -13949,21 +14085,21 @@
     {
       "asin": "B0H3CRJL78",
       "sku": "SVA0003-CA-SF",
-      "impressions": 36952,
-      "clicks": 196,
-      "spend": 170.02,
+      "impressions": 36974,
+      "clicks": 197,
+      "spend": 170.94,
       "sales": 82.76,
       "purchases": 1,
-      "acos": 205.44,
+      "acos": 206.55,
       "ctr": 0.0053,
-      "cpc": 0.8674,
+      "cpc": 0.8677,
       "cvr": 0.0051,
       "title": "Skinuva\u00ae Brite Dark Spot Treatment Cream for Face & Body (1 oz) | Helps Fade the Appearance of Age Spots, Sun Damage & Hyperpigmentation, Vitamin C & Niacinamide"
     },
     {
       "asin": "B0DHYJLHW1",
       "sku": "SVA0009",
-      "impressions": 6098,
+      "impressions": 6088,
       "clicks": 43,
       "spend": 123.35,
       "sales": 795.0,
@@ -13977,21 +14113,21 @@
     {
       "asin": "B0H3CLS4XW",
       "sku": "SVA0001-CA-SF",
-      "impressions": 33553,
-      "clicks": 45,
-      "spend": 90.42,
+      "impressions": 33797,
+      "clicks": 46,
+      "spend": 90.67,
       "sales": 144.82,
       "purchases": 2,
-      "acos": 62.44,
-      "ctr": 0.0013,
-      "cpc": 2.0093,
-      "cvr": 0.0444,
+      "acos": 62.61,
+      "ctr": 0.0014,
+      "cpc": 1.9711,
+      "cvr": 0.0435,
       "title": "Skinuva\u00ae Scar Cream for New & Old Scars (1 oz) | Helps Fade the Appearance of Scars, Face & Body Treatment for Surgery, Burns & Other Skin Trauma, For Medium Scars"
     },
     {
       "asin": "B0D1W1WSFH",
       "sku": "SVA0003.2pk",
-      "impressions": 4998,
+      "impressions": 4980,
       "clicks": 18,
       "spend": 61.76,
       "sales": 0.0,
@@ -14005,7 +14141,7 @@
     {
       "asin": "B0HC3WHQDB",
       "sku": "SVA0002-CA",
-      "impressions": 29567,
+      "impressions": 29737,
       "clicks": 29,
       "spend": 59.23,
       "sales": 216.08,
@@ -14019,14 +14155,14 @@
     {
       "asin": "B0HC87D6MH",
       "sku": "SVA0003.2pk-CA-SF",
-      "impressions": 11946,
-      "clicks": 46,
-      "spend": 38.43,
+      "impressions": 12100,
+      "clicks": 48,
+      "spend": 39.99,
       "sales": 0.0,
       "purchases": 0,
       "acos": null,
-      "ctr": 0.0039,
-      "cpc": 0.8354,
+      "ctr": 0.004,
+      "cpc": 0.8331,
       "cvr": 0.0,
       "title": "Skinuva\u00ae Brite Dark Spot Treatment Cream (1 oz, 2 Pack) | Helps Fade the Appearance of Age Spots, Sun Damage & Hyperpigmentation, Vitamin C & Niacinamide, Multi-Pack"
     },
@@ -14046,7 +14182,7 @@
     {
       "asin": "B0BXBJM2ZG",
       "sku": "SVA0003+05+06",
-      "impressions": 1133,
+      "impressions": 1132,
       "clicks": 4,
       "spend": 6.78,
       "sales": 0.0,
@@ -14086,57 +14222,57 @@
   "placements": [
     {
       "placement": "Top of Search",
-      "impressions": 51543,
-      "clicks": 1631,
-      "spend": 5082.35,
-      "sales": 28952.16,
-      "purchases": 389,
-      "acos": 17.55,
-      "ctr": 0.0316,
-      "cpc": 3.1161,
-      "cvr": 0.2385,
-      "spendShare": 34.4
+      "impressions": 51926,
+      "clicks": 1646,
+      "spend": 5138.24,
+      "sales": 29092.16,
+      "purchases": 391,
+      "acos": 17.66,
+      "ctr": 0.0317,
+      "cpc": 3.1217,
+      "cvr": 0.2375,
+      "spendShare": 34.0
     },
     {
       "placement": "Rest of Search",
-      "impressions": 622182,
-      "clicks": 2458,
-      "spend": 5677.85,
-      "sales": 15459.4,
-      "purchases": 193,
-      "acos": 36.73,
+      "impressions": 631874,
+      "clicks": 2540,
+      "spend": 5898.25,
+      "sales": 15784.4,
+      "purchases": 196,
+      "acos": 37.37,
       "ctr": 0.004,
-      "cpc": 2.3099,
-      "cvr": 0.0785,
-      "spendShare": 38.4
+      "cpc": 2.3221,
+      "cvr": 0.0772,
+      "spendShare": 39.0
     },
     {
       "placement": "Product Pages",
-      "impressions": 923706,
-      "clicks": 1206,
-      "spend": 4031.94,
-      "sales": 9813.95,
-      "purchases": 113,
-      "acos": 41.08,
+      "impressions": 940972,
+      "clicks": 1219,
+      "spend": 4078.96,
+      "sales": 9883.95,
+      "purchases": 114,
+      "acos": 41.27,
       "ctr": 0.0013,
-      "cpc": 3.3432,
-      "cvr": 0.0937,
-      "spendShare": 27.3
+      "cpc": 3.3462,
+      "cvr": 0.0935,
+      "spendShare": 27.0
     }
   ],
   "searchTermInsights": {
     "top_performing": [
       {
         "query": "skinuva scar cream",
-        "spend": 2001.24,
+        "spend": 2004.69,
         "sales": 17047.48,
-        "acos": 11.74,
-        "impressions": 31664,
-        "clicks": 621,
-        "ctr": 0.0196,
-        "cpc": 3.2226,
+        "acos": 11.76,
+        "impressions": 31571,
+        "clicks": 622,
+        "ctr": 0.0197,
+        "cpc": 3.223,
         "purchases": 211,
-        "cvr": 0.3398,
+        "cvr": 0.3392,
         "daily": [
           {
             "date": "2026-11-01",
@@ -14372,7 +14508,7 @@
           },
           {
             "date": "2026-11-30",
-            "impressions": 2208,
+            "impressions": 2192,
             "clicks": 26,
             "spend": 105.88,
             "sales": 392.0,
@@ -14380,25 +14516,25 @@
           },
           {
             "date": "2026-12-01",
-            "impressions": 945,
-            "clicks": 15,
-            "spend": 52.47,
+            "impressions": 868,
+            "clicks": 16,
+            "spend": 55.92,
             "sales": 434.99,
-            "cpc": 3.498
+            "cpc": 3.495
           }
         ]
       },
       {
         "query": "skinuva",
-        "spend": 797.35,
+        "spend": 803.99,
         "sales": 5792.09,
-        "acos": 13.77,
-        "impressions": 25226,
-        "clicks": 331,
-        "ctr": 0.0131,
-        "cpc": 2.4089,
+        "acos": 13.88,
+        "impressions": 25613,
+        "clicks": 333,
+        "ctr": 0.013,
+        "cpc": 2.4144,
         "purchases": 69,
-        "cvr": 0.2085,
+        "cvr": 0.2072,
         "daily": [
           {
             "date": "2026-11-01",
@@ -14634,7 +14770,7 @@
           },
           {
             "date": "2026-11-30",
-            "impressions": 895,
+            "impressions": 1276,
             "clicks": 15,
             "spend": 46.33,
             "sales": 336.0,
@@ -14642,11 +14778,11 @@
           },
           {
             "date": "2026-12-01",
-            "impressions": 280,
-            "clicks": 22,
-            "spend": 80.35,
+            "impressions": 286,
+            "clicks": 24,
+            "spend": 86.99,
             "sales": 340.0,
-            "cpc": 3.6523
+            "cpc": 3.6246
           }
         ]
       },
@@ -14655,7 +14791,7 @@
         "spend": 380.51,
         "sales": 2676.99,
         "acos": 14.21,
-        "impressions": 5466,
+        "impressions": 5474,
         "clicks": 116,
         "ctr": 0.0212,
         "cpc": 3.2803,
@@ -14888,7 +15024,7 @@
           },
           {
             "date": "2026-12-01",
-            "impressions": 66,
+            "impressions": 74,
             "clicks": 2,
             "spend": 6.31,
             "sales": 60.0,
@@ -15091,9 +15227,9 @@
         "spend": 468.76,
         "sales": 2273.0,
         "acos": 20.62,
-        "impressions": 9040,
+        "impressions": 9242,
         "clicks": 115,
-        "ctr": 0.0127,
+        "ctr": 0.0124,
         "cpc": 4.0762,
         "purchases": 27,
         "cvr": 0.2348,
@@ -15316,7 +15452,7 @@
           },
           {
             "date": "2026-11-30",
-            "impressions": 299,
+            "impressions": 295,
             "clicks": 4,
             "spend": 18.86,
             "sales": 104.0,
@@ -15324,7 +15460,7 @@
           },
           {
             "date": "2026-12-01",
-            "impressions": 128,
+            "impressions": 334,
             "clicks": 1,
             "spend": 1.91,
             "sales": 0.0,
@@ -15334,15 +15470,15 @@
       },
       {
         "query": "skinuva bruise",
-        "spend": 251.82,
+        "spend": 262.55,
         "sales": 1606.0,
-        "acos": 15.68,
-        "impressions": 7610,
-        "clicks": 86,
-        "ctr": 0.0113,
-        "cpc": 2.9281,
+        "acos": 16.35,
+        "impressions": 7946,
+        "clicks": 88,
+        "ctr": 0.0111,
+        "cpc": 2.9835,
         "purchases": 21,
-        "cvr": 0.2442,
+        "cvr": 0.2386,
         "daily": [
           {
             "date": "2026-11-02",
@@ -15546,7 +15682,7 @@
           },
           {
             "date": "2026-11-30",
-            "impressions": 170,
+            "impressions": 347,
             "clicks": 7,
             "spend": 34.65,
             "sales": 92.0,
@@ -15554,25 +15690,287 @@
           },
           {
             "date": "2026-12-01",
-            "impressions": 12,
-            "clicks": 1,
-            "spend": 3.42,
+            "impressions": 171,
+            "clicks": 3,
+            "spend": 14.15,
             "sales": 0.0,
-            "cpc": 3.42
+            "cpc": 4.7167
+          }
+        ]
+      },
+      {
+        "query": "b00g17u5k6",
+        "spend": 499.93,
+        "sales": 1389.0,
+        "acos": 35.99,
+        "impressions": 37283,
+        "clicks": 148,
+        "ctr": 0.004,
+        "cpc": 3.3779,
+        "purchases": 17,
+        "cvr": 0.1149,
+        "daily": [
+          {
+            "date": "2026-11-01",
+            "impressions": 873,
+            "clicks": 3,
+            "spend": 8.39,
+            "sales": 0.0,
+            "cpc": 2.7967
+          },
+          {
+            "date": "2026-11-02",
+            "impressions": 757,
+            "clicks": 5,
+            "spend": 13.32,
+            "sales": 0.0,
+            "cpc": 2.664
+          },
+          {
+            "date": "2026-11-03",
+            "impressions": 825,
+            "clicks": 3,
+            "spend": 8.19,
+            "sales": 0.0,
+            "cpc": 2.73
+          },
+          {
+            "date": "2026-11-04",
+            "impressions": 653,
+            "clicks": 4,
+            "spend": 8.94,
+            "sales": 0.0,
+            "cpc": 2.235
+          },
+          {
+            "date": "2026-11-05",
+            "impressions": 674,
+            "clicks": 2,
+            "spend": 4.8,
+            "sales": 0.0,
+            "cpc": 2.4
+          },
+          {
+            "date": "2026-11-06",
+            "impressions": 673,
+            "clicks": 1,
+            "spend": 2.32,
+            "sales": 0.0,
+            "cpc": 2.32
+          },
+          {
+            "date": "2026-11-07",
+            "impressions": 529,
+            "clicks": 5,
+            "spend": 14.46,
+            "sales": 60.0,
+            "cpc": 2.892
+          },
+          {
+            "date": "2026-11-08",
+            "impressions": 714,
+            "clicks": 4,
+            "spend": 11.19,
+            "sales": 0.0,
+            "cpc": 2.7975
+          },
+          {
+            "date": "2026-11-09",
+            "impressions": 744,
+            "clicks": 6,
+            "spend": 15.71,
+            "sales": 130.0,
+            "cpc": 2.6183
+          },
+          {
+            "date": "2026-11-10",
+            "impressions": 960,
+            "clicks": 5,
+            "spend": 15.93,
+            "sales": 0.0,
+            "cpc": 3.186
+          },
+          {
+            "date": "2026-11-11",
+            "impressions": 1132,
+            "clicks": 4,
+            "spend": 12.76,
+            "sales": 0.0,
+            "cpc": 3.19
+          },
+          {
+            "date": "2026-11-12",
+            "impressions": 1555,
+            "clicks": 5,
+            "spend": 16.05,
+            "sales": 60.0,
+            "cpc": 3.21
+          },
+          {
+            "date": "2026-11-13",
+            "impressions": 1134,
+            "clicks": 1,
+            "spend": 3.0,
+            "sales": 0.0,
+            "cpc": 3.0
+          },
+          {
+            "date": "2026-11-14",
+            "impressions": 1193,
+            "clicks": 7,
+            "spend": 22.4,
+            "sales": 0.0,
+            "cpc": 3.2
+          },
+          {
+            "date": "2026-11-15",
+            "impressions": 1201,
+            "clicks": 8,
+            "spend": 26.4,
+            "sales": 170.0,
+            "cpc": 3.3
+          },
+          {
+            "date": "2026-11-16",
+            "impressions": 1477,
+            "clicks": 5,
+            "spend": 16.5,
+            "sales": 0.0,
+            "cpc": 3.3
+          },
+          {
+            "date": "2026-11-17",
+            "impressions": 1130,
+            "clicks": 5,
+            "spend": 16.5,
+            "sales": 60.0,
+            "cpc": 3.3
+          },
+          {
+            "date": "2026-11-18",
+            "impressions": 1184,
+            "clicks": 3,
+            "spend": 9.39,
+            "sales": 0.0,
+            "cpc": 3.13
+          },
+          {
+            "date": "2026-11-19",
+            "impressions": 921,
+            "clicks": 1,
+            "spend": 2.86,
+            "sales": 0.0,
+            "cpc": 2.86
+          },
+          {
+            "date": "2026-11-20",
+            "impressions": 797,
+            "clicks": 3,
+            "spend": 9.9,
+            "sales": 0.0,
+            "cpc": 3.3
+          },
+          {
+            "date": "2026-11-21",
+            "impressions": 771,
+            "clicks": 1,
+            "spend": 3.3,
+            "sales": 0.0,
+            "cpc": 3.3
+          },
+          {
+            "date": "2026-11-22",
+            "impressions": 701,
+            "clicks": 5,
+            "spend": 16.5,
+            "sales": 160.0,
+            "cpc": 3.3
+          },
+          {
+            "date": "2026-11-23",
+            "impressions": 1008,
+            "clicks": 3,
+            "spend": 10.35,
+            "sales": 0.0,
+            "cpc": 3.45
+          },
+          {
+            "date": "2026-11-24",
+            "impressions": 820,
+            "clicks": 5,
+            "spend": 18.15,
+            "sales": 80.0,
+            "cpc": 3.63
+          },
+          {
+            "date": "2026-11-25",
+            "impressions": 804,
+            "clicks": 5,
+            "spend": 19.35,
+            "sales": 60.0,
+            "cpc": 3.87
+          },
+          {
+            "date": "2026-11-26",
+            "impressions": 1382,
+            "clicks": 7,
+            "spend": 27.82,
+            "sales": 272.0,
+            "cpc": 3.9743
+          },
+          {
+            "date": "2026-11-27",
+            "impressions": 2334,
+            "clicks": 10,
+            "spend": 38.5,
+            "sales": 64.0,
+            "cpc": 3.85
+          },
+          {
+            "date": "2026-11-28",
+            "impressions": 3239,
+            "clicks": 7,
+            "spend": 27.55,
+            "sales": 64.0,
+            "cpc": 3.9357
+          },
+          {
+            "date": "2026-11-29",
+            "impressions": 1261,
+            "clicks": 10,
+            "spend": 39.96,
+            "sales": 104.0,
+            "cpc": 3.996
+          },
+          {
+            "date": "2026-11-30",
+            "impressions": 2320,
+            "clicks": 7,
+            "spend": 27.94,
+            "sales": 0.0,
+            "cpc": 3.9914
+          },
+          {
+            "date": "2026-12-01",
+            "impressions": 3517,
+            "clicks": 8,
+            "spend": 31.5,
+            "sales": 105.0,
+            "cpc": 3.9375
           }
         ]
       },
       {
         "query": "b0f45btsb7",
-        "spend": 285.92,
+        "spend": 297.48,
         "sales": 1356.99,
-        "acos": 21.07,
-        "impressions": 5487,
-        "clicks": 62,
-        "ctr": 0.0113,
-        "cpc": 4.6116,
+        "acos": 21.92,
+        "impressions": 5298,
+        "clicks": 64,
+        "ctr": 0.0121,
+        "cpc": 4.6481,
         "purchases": 19,
-        "cvr": 0.3065,
+        "cvr": 0.2969,
         "daily": [
           {
             "date": "2026-11-01",
@@ -15784,7 +16182,7 @@
           },
           {
             "date": "2026-11-30",
-            "impressions": 298,
+            "impressions": 287,
             "clicks": 3,
             "spend": 16.0,
             "sales": 0.0,
@@ -15792,287 +16190,25 @@
           },
           {
             "date": "2026-12-01",
-            "impressions": 541,
-            "clicks": 1,
-            "spend": 4.41,
+            "impressions": 363,
+            "clicks": 3,
+            "spend": 15.97,
             "sales": 40.0,
-            "cpc": 4.41
-          }
-        ]
-      },
-      {
-        "query": "b00g17u5k6",
-        "spend": 491.83,
-        "sales": 1284.0,
-        "acos": 38.3,
-        "impressions": 36212,
-        "clicks": 146,
-        "ctr": 0.004,
-        "cpc": 3.3687,
-        "purchases": 16,
-        "cvr": 0.1096,
-        "daily": [
-          {
-            "date": "2026-11-01",
-            "impressions": 873,
-            "clicks": 3,
-            "spend": 8.39,
-            "sales": 0.0,
-            "cpc": 2.7967
-          },
-          {
-            "date": "2026-11-02",
-            "impressions": 757,
-            "clicks": 5,
-            "spend": 13.32,
-            "sales": 0.0,
-            "cpc": 2.664
-          },
-          {
-            "date": "2026-11-03",
-            "impressions": 825,
-            "clicks": 3,
-            "spend": 8.19,
-            "sales": 0.0,
-            "cpc": 2.73
-          },
-          {
-            "date": "2026-11-04",
-            "impressions": 653,
-            "clicks": 4,
-            "spend": 8.94,
-            "sales": 0.0,
-            "cpc": 2.235
-          },
-          {
-            "date": "2026-11-05",
-            "impressions": 674,
-            "clicks": 2,
-            "spend": 4.8,
-            "sales": 0.0,
-            "cpc": 2.4
-          },
-          {
-            "date": "2026-11-06",
-            "impressions": 673,
-            "clicks": 1,
-            "spend": 2.32,
-            "sales": 0.0,
-            "cpc": 2.32
-          },
-          {
-            "date": "2026-11-07",
-            "impressions": 529,
-            "clicks": 5,
-            "spend": 14.46,
-            "sales": 60.0,
-            "cpc": 2.892
-          },
-          {
-            "date": "2026-11-08",
-            "impressions": 714,
-            "clicks": 4,
-            "spend": 11.19,
-            "sales": 0.0,
-            "cpc": 2.7975
-          },
-          {
-            "date": "2026-11-09",
-            "impressions": 744,
-            "clicks": 6,
-            "spend": 15.71,
-            "sales": 130.0,
-            "cpc": 2.6183
-          },
-          {
-            "date": "2026-11-10",
-            "impressions": 960,
-            "clicks": 5,
-            "spend": 15.93,
-            "sales": 0.0,
-            "cpc": 3.186
-          },
-          {
-            "date": "2026-11-11",
-            "impressions": 1132,
-            "clicks": 4,
-            "spend": 12.76,
-            "sales": 0.0,
-            "cpc": 3.19
-          },
-          {
-            "date": "2026-11-12",
-            "impressions": 1555,
-            "clicks": 5,
-            "spend": 16.05,
-            "sales": 60.0,
-            "cpc": 3.21
-          },
-          {
-            "date": "2026-11-13",
-            "impressions": 1134,
-            "clicks": 1,
-            "spend": 3.0,
-            "sales": 0.0,
-            "cpc": 3.0
-          },
-          {
-            "date": "2026-11-14",
-            "impressions": 1193,
-            "clicks": 7,
-            "spend": 22.4,
-            "sales": 0.0,
-            "cpc": 3.2
-          },
-          {
-            "date": "2026-11-15",
-            "impressions": 1201,
-            "clicks": 8,
-            "spend": 26.4,
-            "sales": 170.0,
-            "cpc": 3.3
-          },
-          {
-            "date": "2026-11-16",
-            "impressions": 1477,
-            "clicks": 5,
-            "spend": 16.5,
-            "sales": 0.0,
-            "cpc": 3.3
-          },
-          {
-            "date": "2026-11-17",
-            "impressions": 1130,
-            "clicks": 5,
-            "spend": 16.5,
-            "sales": 60.0,
-            "cpc": 3.3
-          },
-          {
-            "date": "2026-11-18",
-            "impressions": 1184,
-            "clicks": 3,
-            "spend": 9.39,
-            "sales": 0.0,
-            "cpc": 3.13
-          },
-          {
-            "date": "2026-11-19",
-            "impressions": 921,
-            "clicks": 1,
-            "spend": 2.86,
-            "sales": 0.0,
-            "cpc": 2.86
-          },
-          {
-            "date": "2026-11-20",
-            "impressions": 797,
-            "clicks": 3,
-            "spend": 9.9,
-            "sales": 0.0,
-            "cpc": 3.3
-          },
-          {
-            "date": "2026-11-21",
-            "impressions": 771,
-            "clicks": 1,
-            "spend": 3.3,
-            "sales": 0.0,
-            "cpc": 3.3
-          },
-          {
-            "date": "2026-11-22",
-            "impressions": 701,
-            "clicks": 5,
-            "spend": 16.5,
-            "sales": 160.0,
-            "cpc": 3.3
-          },
-          {
-            "date": "2026-11-23",
-            "impressions": 1009,
-            "clicks": 3,
-            "spend": 10.35,
-            "sales": 0.0,
-            "cpc": 3.45
-          },
-          {
-            "date": "2026-11-24",
-            "impressions": 820,
-            "clicks": 5,
-            "spend": 18.15,
-            "sales": 80.0,
-            "cpc": 3.63
-          },
-          {
-            "date": "2026-11-25",
-            "impressions": 804,
-            "clicks": 5,
-            "spend": 19.35,
-            "sales": 60.0,
-            "cpc": 3.87
-          },
-          {
-            "date": "2026-11-26",
-            "impressions": 1382,
-            "clicks": 7,
-            "spend": 27.82,
-            "sales": 272.0,
-            "cpc": 3.9743
-          },
-          {
-            "date": "2026-11-27",
-            "impressions": 2334,
-            "clicks": 10,
-            "spend": 38.5,
-            "sales": 64.0,
-            "cpc": 3.85
-          },
-          {
-            "date": "2026-11-28",
-            "impressions": 3239,
-            "clicks": 7,
-            "spend": 27.55,
-            "sales": 64.0,
-            "cpc": 3.9357
-          },
-          {
-            "date": "2026-11-29",
-            "impressions": 1260,
-            "clicks": 10,
-            "spend": 39.96,
-            "sales": 104.0,
-            "cpc": 3.996
-          },
-          {
-            "date": "2026-11-30",
-            "impressions": 2360,
-            "clicks": 7,
-            "spend": 27.94,
-            "sales": 0.0,
-            "cpc": 3.9914
-          },
-          {
-            "date": "2026-12-01",
-            "impressions": 2406,
-            "clicks": 6,
-            "spend": 23.4,
-            "sales": 0.0,
-            "cpc": 3.9
+            "cpc": 5.3233
           }
         ]
       },
       {
         "query": "b0d3fwrqcy",
-        "spend": 333.38,
-        "sales": 1256.0,
-        "acos": 26.54,
-        "impressions": 16512,
-        "clicks": 114,
-        "ctr": 0.0069,
-        "cpc": 2.9244,
-        "purchases": 18,
-        "cvr": 0.1579,
+        "spend": 338.74,
+        "sales": 1316.0,
+        "acos": 25.74,
+        "impressions": 16221,
+        "clicks": 116,
+        "ctr": 0.0072,
+        "cpc": 2.9202,
+        "purchases": 19,
+        "cvr": 0.1638,
         "daily": [
           {
             "date": "2026-11-01",
@@ -16260,7 +16396,7 @@
           },
           {
             "date": "2026-11-27",
-            "impressions": 1859,
+            "impressions": 1855,
             "clicks": 12,
             "spend": 40.26,
             "sales": 64.0,
@@ -16284,7 +16420,7 @@
           },
           {
             "date": "2026-11-30",
-            "impressions": 2364,
+            "impressions": 2341,
             "clicks": 9,
             "spend": 29.7,
             "sales": 0.0,
@@ -16292,11 +16428,11 @@
           },
           {
             "date": "2026-12-01",
-            "impressions": 2223,
-            "clicks": 5,
-            "spend": 16.5,
-            "sales": 0.0,
-            "cpc": 3.3
+            "impressions": 1959,
+            "clicks": 7,
+            "spend": 21.86,
+            "sales": 60.0,
+            "cpc": 3.1229
           }
         ]
       },
@@ -16620,13 +16756,13 @@
       },
       {
         "query": "arnica",
-        "spend": 136.57,
+        "spend": 148.44,
         "sales": 0.0,
         "acos": null,
-        "impressions": 5178,
-        "clicks": 26,
-        "ctr": 0.005,
-        "cpc": 5.2527,
+        "impressions": 5456,
+        "clicks": 28,
+        "ctr": 0.0051,
+        "cpc": 5.3014,
         "purchases": 0,
         "cvr": 0.0,
         "daily": [
@@ -16664,7 +16800,7 @@
           },
           {
             "date": "2026-11-20",
-            "impressions": 373,
+            "impressions": 372,
             "clicks": 2,
             "spend": 12.97,
             "sales": 0.0,
@@ -16736,185 +16872,11 @@
           },
           {
             "date": "2026-12-01",
-            "impressions": 2,
-            "clicks": 2,
-            "spend": 0.94,
-            "sales": 0.0,
-            "cpc": 0.47
-          }
-        ]
-      },
-      {
-        "query": "silicone scar tape",
-        "spend": 122.5,
-        "sales": 60.0,
-        "acos": 204.17,
-        "impressions": 35169,
-        "clicks": 44,
-        "ctr": 0.0013,
-        "cpc": 2.7841,
-        "purchases": 1,
-        "cvr": 0.0227,
-        "daily": [
-          {
-            "date": "2026-11-01",
-            "impressions": 1650,
-            "clicks": 1,
-            "spend": 2.6,
-            "sales": 60.0,
-            "cpc": 2.6
-          },
-          {
-            "date": "2026-11-02",
-            "impressions": 1733,
-            "clicks": 1,
-            "spend": 2.6,
-            "sales": 0.0,
-            "cpc": 2.6
-          },
-          {
-            "date": "2026-11-03",
-            "impressions": 25,
-            "clicks": 1,
-            "spend": 1.95,
-            "sales": 0.0,
-            "cpc": 1.95
-          },
-          {
-            "date": "2026-11-11",
-            "impressions": 375,
-            "clicks": 2,
-            "spend": 4.4,
-            "sales": 0.0,
-            "cpc": 2.2
-          },
-          {
-            "date": "2026-11-12",
-            "impressions": 999,
-            "clicks": 1,
-            "spend": 2.2,
-            "sales": 0.0,
-            "cpc": 2.2
-          },
-          {
-            "date": "2026-11-14",
-            "impressions": 988,
-            "clicks": 1,
-            "spend": 2.2,
-            "sales": 0.0,
-            "cpc": 2.2
-          },
-          {
-            "date": "2026-11-16",
-            "impressions": 1118,
-            "clicks": 1,
-            "spend": 2.2,
-            "sales": 0.0,
-            "cpc": 2.2
-          },
-          {
-            "date": "2026-11-17",
-            "impressions": 2915,
+            "impressions": 281,
             "clicks": 4,
-            "spend": 11.82,
+            "spend": 12.81,
             "sales": 0.0,
-            "cpc": 2.955
-          },
-          {
-            "date": "2026-11-18",
-            "impressions": 1245,
-            "clicks": 3,
-            "spend": 9.0,
-            "sales": 0.0,
-            "cpc": 3.0
-          },
-          {
-            "date": "2026-11-19",
-            "impressions": 316,
-            "clicks": 1,
-            "spend": 3.0,
-            "sales": 0.0,
-            "cpc": 3.0
-          },
-          {
-            "date": "2026-11-20",
-            "impressions": 810,
-            "clicks": 3,
-            "spend": 8.61,
-            "sales": 0.0,
-            "cpc": 2.87
-          },
-          {
-            "date": "2026-11-21",
-            "impressions": 2289,
-            "clicks": 3,
-            "spend": 8.28,
-            "sales": 0.0,
-            "cpc": 2.76
-          },
-          {
-            "date": "2026-11-22",
-            "impressions": 2620,
-            "clicks": 2,
-            "spend": 5.39,
-            "sales": 0.0,
-            "cpc": 2.695
-          },
-          {
-            "date": "2026-11-23",
-            "impressions": 2153,
-            "clicks": 2,
-            "spend": 6.0,
-            "sales": 0.0,
-            "cpc": 3.0
-          },
-          {
-            "date": "2026-11-24",
-            "impressions": 2267,
-            "clicks": 1,
-            "spend": 3.0,
-            "sales": 0.0,
-            "cpc": 3.0
-          },
-          {
-            "date": "2026-11-25",
-            "impressions": 2352,
-            "clicks": 3,
-            "spend": 8.8,
-            "sales": 0.0,
-            "cpc": 2.9333
-          },
-          {
-            "date": "2026-11-26",
-            "impressions": 2074,
-            "clicks": 3,
-            "spend": 8.25,
-            "sales": 0.0,
-            "cpc": 2.75
-          },
-          {
-            "date": "2026-11-27",
-            "impressions": 2876,
-            "clicks": 3,
-            "spend": 8.68,
-            "sales": 0.0,
-            "cpc": 2.8933
-          },
-          {
-            "date": "2026-11-29",
-            "impressions": 3869,
-            "clicks": 6,
-            "spend": 17.52,
-            "sales": 0.0,
-            "cpc": 2.92
-          },
-          {
-            "date": "2026-11-30",
-            "impressions": 2495,
-            "clicks": 2,
-            "spend": 6.0,
-            "sales": 0.0,
-            "cpc": 3.0
+            "cpc": 3.2025
           }
         ]
       },
@@ -17376,13 +17338,13 @@
       },
       {
         "query": "scar gel for surgical scars",
-        "spend": 49.54,
+        "spend": 51.72,
         "sales": 0.0,
         "acos": null,
-        "impressions": 3570,
-        "clicks": 21,
-        "ctr": 0.0059,
-        "cpc": 2.359,
+        "impressions": 3585,
+        "clicks": 22,
+        "ctr": 0.0061,
+        "cpc": 2.3509,
         "purchases": 0,
         "cvr": 0.0,
         "daily": [
@@ -17489,6 +17451,14 @@
             "spend": 3.6,
             "sales": 0.0,
             "cpc": 3.6
+          },
+          {
+            "date": "2026-12-01",
+            "impressions": 15,
+            "clicks": 1,
+            "spend": 2.18,
+            "sales": 0.0,
+            "cpc": 2.18
           }
         ]
       },
@@ -17639,7 +17609,7 @@
         "spend": 40.43,
         "sales": 0.0,
         "acos": null,
-        "impressions": 811,
+        "impressions": 810,
         "clicks": 15,
         "ctr": 0.0185,
         "cpc": 2.6953,
@@ -17728,11 +17698,145 @@
           },
           {
             "date": "2026-11-30",
-            "impressions": 49,
+            "impressions": 48,
             "clicks": 1,
             "spend": 2.88,
             "sales": 0.0,
             "cpc": 2.88
+          }
+        ]
+      },
+      {
+        "query": "skinuva bruise pills",
+        "spend": 39.75,
+        "sales": 0.0,
+        "acos": null,
+        "impressions": 1696,
+        "clicks": 17,
+        "ctr": 0.01,
+        "cpc": 2.3382,
+        "purchases": 0,
+        "cvr": 0.0,
+        "daily": [
+          {
+            "date": "2026-11-02",
+            "impressions": 38,
+            "clicks": 1,
+            "spend": 0.71,
+            "sales": 0.0,
+            "cpc": 0.71
+          },
+          {
+            "date": "2026-11-03",
+            "impressions": 3,
+            "clicks": 1,
+            "spend": 7.17,
+            "sales": 0.0,
+            "cpc": 7.17
+          },
+          {
+            "date": "2026-11-12",
+            "impressions": 155,
+            "clicks": 1,
+            "spend": 1.4,
+            "sales": 0.0,
+            "cpc": 1.4
+          },
+          {
+            "date": "2026-11-13",
+            "impressions": 171,
+            "clicks": 1,
+            "spend": 3.48,
+            "sales": 0.0,
+            "cpc": 3.48
+          },
+          {
+            "date": "2026-11-14",
+            "impressions": 175,
+            "clicks": 1,
+            "spend": 0.9,
+            "sales": 0.0,
+            "cpc": 0.9
+          },
+          {
+            "date": "2026-11-15",
+            "impressions": 193,
+            "clicks": 2,
+            "spend": 4.84,
+            "sales": 0.0,
+            "cpc": 2.42
+          },
+          {
+            "date": "2026-11-16",
+            "impressions": 36,
+            "clicks": 1,
+            "spend": 0.71,
+            "sales": 0.0,
+            "cpc": 0.71
+          },
+          {
+            "date": "2026-11-17",
+            "impressions": 169,
+            "clicks": 1,
+            "spend": 2.3,
+            "sales": 0.0,
+            "cpc": 2.3
+          },
+          {
+            "date": "2026-11-18",
+            "impressions": 162,
+            "clicks": 1,
+            "spend": 2.82,
+            "sales": 0.0,
+            "cpc": 2.82
+          },
+          {
+            "date": "2026-11-19",
+            "impressions": 145,
+            "clicks": 1,
+            "spend": 3.14,
+            "sales": 0.0,
+            "cpc": 3.14
+          },
+          {
+            "date": "2026-11-20",
+            "impressions": 129,
+            "clicks": 1,
+            "spend": 0.98,
+            "sales": 0.0,
+            "cpc": 0.98
+          },
+          {
+            "date": "2026-11-21",
+            "impressions": 4,
+            "clicks": 1,
+            "spend": 4.92,
+            "sales": 0.0,
+            "cpc": 4.92
+          },
+          {
+            "date": "2026-11-23",
+            "impressions": 210,
+            "clicks": 2,
+            "spend": 2.44,
+            "sales": 0.0,
+            "cpc": 1.22
+          },
+          {
+            "date": "2026-11-24",
+            "impressions": 105,
+            "clicks": 1,
+            "spend": 0.02,
+            "sales": 0.0,
+            "cpc": 0.02
+          },
+          {
+            "date": "2026-12-01",
+            "impressions": 1,
+            "clicks": 1,
+            "spend": 3.92,
+            "sales": 0.0,
+            "cpc": 3.92
           }
         ]
       }
@@ -18089,94 +18193,6 @@
         "cpc_change_pct": 213.5
       },
       {
-        "query": "surgery scar cream",
-        "spend": 24.01,
-        "sales": 204.0,
-        "acos": 11.77,
-        "impressions": 3293,
-        "clicks": 18,
-        "ctr": 0.0055,
-        "cpc": 1.3339,
-        "purchases": 2,
-        "cvr": 0.1111,
-        "daily": [
-          {
-            "date": "2026-11-03",
-            "impressions": 15,
-            "clicks": 1,
-            "spend": 3.8,
-            "sales": 0.0,
-            "cpc": 3.8
-          },
-          {
-            "date": "2026-11-09",
-            "impressions": 952,
-            "clicks": 5,
-            "spend": 6.78,
-            "sales": 0.0,
-            "cpc": 1.356
-          },
-          {
-            "date": "2026-11-11",
-            "impressions": 482,
-            "clicks": 2,
-            "spend": 1.96,
-            "sales": 0.0,
-            "cpc": 0.98
-          },
-          {
-            "date": "2026-11-12",
-            "impressions": 239,
-            "clicks": 1,
-            "spend": 0.98,
-            "sales": 0.0,
-            "cpc": 0.98
-          },
-          {
-            "date": "2026-11-17",
-            "impressions": 198,
-            "clicks": 1,
-            "spend": 1.24,
-            "sales": 0.0,
-            "cpc": 1.24
-          },
-          {
-            "date": "2026-11-18",
-            "impressions": 436,
-            "clicks": 3,
-            "spend": 2.75,
-            "sales": 204.0,
-            "cpc": 0.9167
-          },
-          {
-            "date": "2026-11-19",
-            "impressions": 404,
-            "clicks": 2,
-            "spend": 2.04,
-            "sales": 0.0,
-            "cpc": 1.02
-          },
-          {
-            "date": "2026-11-23",
-            "impressions": 560,
-            "clicks": 2,
-            "spend": 1.28,
-            "sales": 0.0,
-            "cpc": 0.64
-          },
-          {
-            "date": "2026-12-01",
-            "impressions": 7,
-            "clicks": 1,
-            "spend": 3.18,
-            "sales": 0.0,
-            "cpc": 3.18
-          }
-        ],
-        "latest_cpc": 3.18,
-        "cpc_change_pct": 138.4
-      },
-      {
         "query": "skinova scar cream",
         "spend": 15.89,
         "sales": 0.0,
@@ -18391,6 +18407,238 @@
         ],
         "latest_cpc": 2.74,
         "cpc_change_pct": 101.5
+      },
+      {
+        "query": "surgery scar cream",
+        "spend": 26.31,
+        "sales": 204.0,
+        "acos": 12.9,
+        "impressions": 3306,
+        "clicks": 19,
+        "ctr": 0.0057,
+        "cpc": 1.3847,
+        "purchases": 2,
+        "cvr": 0.1053,
+        "daily": [
+          {
+            "date": "2026-11-03",
+            "impressions": 15,
+            "clicks": 1,
+            "spend": 3.8,
+            "sales": 0.0,
+            "cpc": 3.8
+          },
+          {
+            "date": "2026-11-09",
+            "impressions": 952,
+            "clicks": 5,
+            "spend": 6.78,
+            "sales": 0.0,
+            "cpc": 1.356
+          },
+          {
+            "date": "2026-11-11",
+            "impressions": 482,
+            "clicks": 2,
+            "spend": 1.96,
+            "sales": 0.0,
+            "cpc": 0.98
+          },
+          {
+            "date": "2026-11-12",
+            "impressions": 239,
+            "clicks": 1,
+            "spend": 0.98,
+            "sales": 0.0,
+            "cpc": 0.98
+          },
+          {
+            "date": "2026-11-17",
+            "impressions": 198,
+            "clicks": 1,
+            "spend": 1.24,
+            "sales": 0.0,
+            "cpc": 1.24
+          },
+          {
+            "date": "2026-11-18",
+            "impressions": 436,
+            "clicks": 3,
+            "spend": 2.75,
+            "sales": 204.0,
+            "cpc": 0.9167
+          },
+          {
+            "date": "2026-11-19",
+            "impressions": 404,
+            "clicks": 2,
+            "spend": 2.04,
+            "sales": 0.0,
+            "cpc": 1.02
+          },
+          {
+            "date": "2026-11-23",
+            "impressions": 560,
+            "clicks": 2,
+            "spend": 1.28,
+            "sales": 0.0,
+            "cpc": 0.64
+          },
+          {
+            "date": "2026-12-01",
+            "impressions": 20,
+            "clicks": 2,
+            "spend": 5.48,
+            "sales": 0.0,
+            "cpc": 2.74
+          }
+        ],
+        "latest_cpc": 2.74,
+        "cpc_change_pct": 97.9
+      },
+      {
+        "query": "skinuva scar+",
+        "spend": 108.47,
+        "sales": 330.0,
+        "acos": 32.87,
+        "impressions": 8681,
+        "clicks": 82,
+        "ctr": 0.0094,
+        "cpc": 1.3228,
+        "purchases": 4,
+        "cvr": 0.0488,
+        "daily": [
+          {
+            "date": "2026-11-01",
+            "impressions": 764,
+            "clicks": 4,
+            "spend": 0.08,
+            "sales": 0.0,
+            "cpc": 0.02
+          },
+          {
+            "date": "2026-11-02",
+            "impressions": 308,
+            "clicks": 4,
+            "spend": 2.52,
+            "sales": 130.0,
+            "cpc": 0.63
+          },
+          {
+            "date": "2026-11-03",
+            "impressions": 53,
+            "clicks": 3,
+            "spend": 11.47,
+            "sales": 0.0,
+            "cpc": 3.8233
+          },
+          {
+            "date": "2026-11-05",
+            "impressions": 10,
+            "clicks": 1,
+            "spend": 0.16,
+            "sales": 70.0,
+            "cpc": 0.16
+          },
+          {
+            "date": "2026-11-08",
+            "impressions": 180,
+            "clicks": 3,
+            "spend": 4.08,
+            "sales": 0.0,
+            "cpc": 1.36
+          },
+          {
+            "date": "2026-11-11",
+            "impressions": 83,
+            "clicks": 2,
+            "spend": 1.67,
+            "sales": 60.0,
+            "cpc": 0.835
+          },
+          {
+            "date": "2026-11-12",
+            "impressions": 1133,
+            "clicks": 10,
+            "spend": 8.27,
+            "sales": 0.0,
+            "cpc": 0.827
+          },
+          {
+            "date": "2026-11-13",
+            "impressions": 363,
+            "clicks": 6,
+            "spend": 9.04,
+            "sales": 0.0,
+            "cpc": 1.5067
+          },
+          {
+            "date": "2026-11-14",
+            "impressions": 1012,
+            "clicks": 6,
+            "spend": 4.36,
+            "sales": 0.0,
+            "cpc": 0.7267
+          },
+          {
+            "date": "2026-11-15",
+            "impressions": 641,
+            "clicks": 3,
+            "spend": 3.22,
+            "sales": 0.0,
+            "cpc": 1.0733
+          },
+          {
+            "date": "2026-11-16",
+            "impressions": 1184,
+            "clicks": 10,
+            "spend": 6.82,
+            "sales": 70.0,
+            "cpc": 0.682
+          },
+          {
+            "date": "2026-11-17",
+            "impressions": 894,
+            "clicks": 7,
+            "spend": 16.1,
+            "sales": 0.0,
+            "cpc": 2.3
+          },
+          {
+            "date": "2026-11-18",
+            "impressions": 331,
+            "clicks": 4,
+            "spend": 11.28,
+            "sales": 0.0,
+            "cpc": 2.82
+          },
+          {
+            "date": "2026-11-19",
+            "impressions": 613,
+            "clicks": 6,
+            "spend": 13.38,
+            "sales": 0.0,
+            "cpc": 2.23
+          },
+          {
+            "date": "2026-11-20",
+            "impressions": 1103,
+            "clicks": 12,
+            "spend": 13.6,
+            "sales": 0.0,
+            "cpc": 1.1333
+          },
+          {
+            "date": "2026-12-01",
+            "impressions": 9,
+            "clicks": 1,
+            "spend": 2.42,
+            "sales": 0.0,
+            "cpc": 2.42
+          }
+        ],
+        "latest_cpc": 2.42,
+        "cpc_change_pct": 82.9
       },
       {
         "query": "keloid scar cream",
@@ -18617,212 +18865,60 @@
         "cpc_change_pct": 77.9
       },
       {
-        "query": "skinuva scar cream with spf 30",
-        "spend": 41.91,
-        "sales": 308.0,
-        "acos": 13.61,
-        "impressions": 916,
-        "clicks": 23,
-        "ctr": 0.0251,
-        "cpc": 1.8222,
-        "purchases": 3,
-        "cvr": 0.1304,
+        "query": "skinuva scar cream for eyelids",
+        "spend": 27.19,
+        "sales": 210.0,
+        "acos": 12.95,
+        "impressions": 5040,
+        "clicks": 41,
+        "ctr": 0.0081,
+        "cpc": 0.6632,
+        "purchases": 2,
+        "cvr": 0.0488,
         "daily": [
-          {
-            "date": "2026-11-03",
-            "impressions": 18,
-            "clicks": 1,
-            "spend": 0.96,
-            "sales": 0.0,
-            "cpc": 0.96
-          },
-          {
-            "date": "2026-11-05",
-            "impressions": 6,
-            "clicks": 1,
-            "spend": 0.45,
-            "sales": 90.0,
-            "cpc": 0.45
-          },
-          {
-            "date": "2026-11-09",
-            "impressions": 867,
-            "clicks": 17,
-            "spend": 19.82,
-            "sales": 0.0,
-            "cpc": 1.1659
-          },
-          {
-            "date": "2026-11-16",
-            "impressions": 3,
-            "clicks": 1,
-            "spend": 5.28,
-            "sales": 0.0,
-            "cpc": 5.28
-          },
-          {
-            "date": "2026-11-19",
-            "impressions": 10,
-            "clicks": 1,
-            "spend": 7.0,
-            "sales": 0.0,
-            "cpc": 7.0
-          },
-          {
-            "date": "2026-11-20",
-            "impressions": 8,
-            "clicks": 1,
-            "spend": 5.21,
-            "sales": 90.0,
-            "cpc": 5.21
-          },
-          {
-            "date": "2026-11-26",
-            "impressions": 4,
-            "clicks": 1,
-            "spend": 3.19,
-            "sales": 128.0,
-            "cpc": 3.19
-          }
-        ],
-        "latest_cpc": 3.19,
-        "cpc_change_pct": 75.1
-      },
-      {
-        "query": "skinuva bruise pills",
-        "spend": 39.75,
-        "sales": 0.0,
-        "acos": null,
-        "impressions": 1696,
-        "clicks": 17,
-        "ctr": 0.01,
-        "cpc": 2.3382,
-        "purchases": 0,
-        "cvr": 0.0,
-        "daily": [
-          {
-            "date": "2026-11-02",
-            "impressions": 38,
-            "clicks": 1,
-            "spend": 0.71,
-            "sales": 0.0,
-            "cpc": 0.71
-          },
-          {
-            "date": "2026-11-03",
-            "impressions": 3,
-            "clicks": 1,
-            "spend": 7.17,
-            "sales": 0.0,
-            "cpc": 7.17
-          },
-          {
-            "date": "2026-11-12",
-            "impressions": 155,
-            "clicks": 1,
-            "spend": 1.4,
-            "sales": 0.0,
-            "cpc": 1.4
-          },
-          {
-            "date": "2026-11-13",
-            "impressions": 171,
-            "clicks": 1,
-            "spend": 3.48,
-            "sales": 0.0,
-            "cpc": 3.48
-          },
-          {
-            "date": "2026-11-14",
-            "impressions": 175,
-            "clicks": 1,
-            "spend": 0.9,
-            "sales": 0.0,
-            "cpc": 0.9
-          },
-          {
-            "date": "2026-11-15",
-            "impressions": 193,
-            "clicks": 2,
-            "spend": 4.84,
-            "sales": 0.0,
-            "cpc": 2.42
-          },
-          {
-            "date": "2026-11-16",
-            "impressions": 36,
-            "clicks": 1,
-            "spend": 0.71,
-            "sales": 0.0,
-            "cpc": 0.71
-          },
-          {
-            "date": "2026-11-17",
-            "impressions": 169,
-            "clicks": 1,
-            "spend": 2.3,
-            "sales": 0.0,
-            "cpc": 2.3
-          },
-          {
-            "date": "2026-11-18",
-            "impressions": 162,
-            "clicks": 1,
-            "spend": 2.82,
-            "sales": 0.0,
-            "cpc": 2.82
-          },
-          {
-            "date": "2026-11-19",
-            "impressions": 145,
-            "clicks": 1,
-            "spend": 3.14,
-            "sales": 0.0,
-            "cpc": 3.14
-          },
-          {
-            "date": "2026-11-20",
-            "impressions": 129,
-            "clicks": 1,
-            "spend": 0.98,
-            "sales": 0.0,
-            "cpc": 0.98
-          },
           {
             "date": "2026-11-21",
-            "impressions": 4,
-            "clicks": 1,
-            "spend": 4.92,
+            "impressions": 236,
+            "clicks": 2,
+            "spend": 1.89,
             "sales": 0.0,
-            "cpc": 4.92
+            "cpc": 0.945
+          },
+          {
+            "date": "2026-11-22",
+            "impressions": 471,
+            "clicks": 3,
+            "spend": 2.47,
+            "sales": 130.0,
+            "cpc": 0.8233
           },
           {
             "date": "2026-11-23",
-            "impressions": 210,
+            "impressions": 282,
             "clicks": 2,
-            "spend": 2.44,
+            "spend": 1.51,
             "sales": 0.0,
-            "cpc": 1.22
+            "cpc": 0.755
           },
           {
-            "date": "2026-11-24",
-            "impressions": 105,
-            "clicks": 1,
-            "spend": 0.02,
+            "date": "2026-11-27",
+            "impressions": 4032,
+            "clicks": 16,
+            "spend": 0.32,
             "sales": 0.0,
             "cpc": 0.02
           },
           {
             "date": "2026-12-01",
-            "impressions": 1,
-            "clicks": 1,
-            "spend": 3.92,
-            "sales": 0.0,
-            "cpc": 3.92
+            "impressions": 19,
+            "clicks": 18,
+            "spend": 21.0,
+            "sales": 80.0,
+            "cpc": 1.1667
           }
         ],
-        "latest_cpc": 3.92,
-        "cpc_change_pct": 67.7
+        "latest_cpc": 1.1667,
+        "cpc_change_pct": 75.9
       }
     ]
   },
@@ -18832,77 +18928,77 @@
         "asin": "B09FQJMLPZ",
         "sku": "SVA0004",
         "title": "Skinuva\u00ae Scar Cream for New & Old Scars (0.5 oz) | Helps Fade the Appearance of Scars, Face & Body Treatment for Surgery, Burns & Other Skin Trauma, For Small Scars",
-        "impressions": 211375,
-        "clicks": 1434,
-        "spend": 3589.68,
-        "sales": 16193.72,
-        "purchases": 236,
-        "acos": 22.17,
-        "ctr": 0.0068,
-        "cpc": 2.5033,
-        "cvr": 0.1646
+        "impressions": 215917,
+        "clicks": 1496,
+        "spend": 3758.37,
+        "sales": 16313.72,
+        "purchases": 238,
+        "acos": 23.04,
+        "ctr": 0.0069,
+        "cpc": 2.5123,
+        "cvr": 0.1591
       },
       {
         "asin": "B07RCJDFN4",
         "sku": "SVA0001-stickerless",
         "title": "Skinuva\u00ae Scar Cream for New & Old Scars (1 oz) | Helps Fade the Appearance of Scars, Face & Body Treatment for Surgery, Burns & Other Skin Trauma, For Medium Scars",
-        "impressions": 395416,
-        "clicks": 1169,
-        "spend": 3506.5,
-        "sales": 12555.6,
-        "purchases": 153,
-        "acos": 27.93,
-        "ctr": 0.003,
-        "cpc": 2.9996,
-        "cvr": 0.1309
+        "impressions": 407621,
+        "clicks": 1196,
+        "spend": 3587.36,
+        "sales": 12865.6,
+        "purchases": 156,
+        "acos": 27.88,
+        "ctr": 0.0029,
+        "cpc": 2.9995,
+        "cvr": 0.1304
       },
       {
         "asin": "B07RCYZWNH",
         "sku": "SVA0002",
         "title": "Skinuva\u00ae Scar Cream for New & Old Scars (1.7 oz) | Helps Fade the Appearance of Scars, Face & Body Treatment for Surgery, Burns & Other Skin Trauma, For Large Scars",
-        "impressions": 226953,
-        "clicks": 467,
-        "spend": 1493.15,
-        "sales": 4761.0,
-        "purchases": 46,
-        "acos": 31.36,
-        "ctr": 0.0021,
-        "cpc": 3.1973,
-        "cvr": 0.0985
+        "impressions": 229771,
+        "clicks": 471,
+        "spend": 1507.58,
+        "sales": 4866.0,
+        "purchases": 47,
+        "acos": 30.98,
+        "ctr": 0.002,
+        "cpc": 3.2008,
+        "cvr": 0.0998
       },
       {
         "asin": "B0BRNWSQ8H",
         "sku": "SVA0006-SF",
         "title": "Skinuva\u00ae Scar+ Cream SPF 30 for New & Old Scars (1 oz) | Helps Fade the Appearance of Scars, Face & Body Treatment for Surgery, Burns & Other Skin Trauma, Sun Protection, Medium Scar",
-        "impressions": 110002,
-        "clicks": 228,
-        "spend": 774.36,
+        "impressions": 111389,
+        "clicks": 230,
+        "spend": 780.36,
         "sales": 3978.0,
         "purchases": 43,
-        "acos": 19.47,
+        "acos": 19.62,
         "ctr": 0.0021,
-        "cpc": 3.3963,
-        "cvr": 0.1886
+        "cpc": 3.3929,
+        "cvr": 0.187
       },
       {
         "asin": "B0B23BB6CB",
         "sku": "SVA0005",
         "title": "Skinuva\u00ae Bruise Tablets (14 Capsules) | Arnica, Bromelain & Zinc, Pre & Post Surgery Pills for Bruising & Swelling, 7-Day Treatment, Vegan & Gluten-Free",
-        "impressions": 157742,
-        "clicks": 363,
-        "spend": 1057.5,
+        "impressions": 158684,
+        "clicks": 364,
+        "spend": 1063.68,
         "sales": 3800.59,
         "purchases": 73,
-        "acos": 27.82,
+        "acos": 27.99,
         "ctr": 0.0023,
-        "cpc": 2.9132,
-        "cvr": 0.2011
+        "cpc": 2.9222,
+        "cvr": 0.2005
       },
       {
         "asin": "B0DHYLCML2",
         "sku": "SVA0008",
         "title": "Skinuva\u00ae 24 Hour Care Kit, Scar Cream and Scar+ SPF 30 (1 oz each) | Helps Fade the Appearance of New & Old Scars, Treatment for Surgery, Burns & Other Skin Trauma, Day & Night Support",
-        "impressions": 18853,
+        "impressions": 18833,
         "clicks": 117,
         "spend": 490.02,
         "sales": 3595.45,
@@ -18916,35 +19012,35 @@
         "asin": "B0BRNVTD7T",
         "sku": "SVA0007",
         "title": "Skinuva\u00ae Scar+ Cream SPF 30 for New & Old Scars (0.5 oz) | Helps Fade the Appearance of Scars, Face & Body Treatment for Surgery, Burns & Other Skin Trauma, Sun Protection, Small Scars",
-        "impressions": 103379,
-        "clicks": 185,
-        "spend": 664.34,
+        "impressions": 104703,
+        "clicks": 187,
+        "spend": 672.84,
         "sales": 2197.1,
         "purchases": 30,
-        "acos": 30.24,
+        "acos": 30.62,
         "ctr": 0.0018,
-        "cpc": 3.591,
-        "cvr": 0.1622
+        "cpc": 3.5981,
+        "cvr": 0.1604
       },
       {
         "asin": "B0F45BTSB7",
         "sku": "SVA0011",
         "title": "Skinuva\u00ae Bruise Advanced Recovery Cream (1 oz) | Topical Bruise Cream, Made with Growth Factors, Arnica and Vitamin K, Helps Reduce the Appearance of Bruising, Non-Greasy",
-        "impressions": 18865,
-        "clicks": 88,
-        "spend": 279.63,
+        "impressions": 19037,
+        "clicks": 89,
+        "spend": 286.06,
         "sales": 1300.0,
         "purchases": 17,
-        "acos": 21.51,
+        "acos": 22.0,
         "ctr": 0.0047,
-        "cpc": 3.1776,
-        "cvr": 0.1932
+        "cpc": 3.2142,
+        "cvr": 0.191
       },
       {
         "asin": "B0DHYJLHW1",
         "sku": "SVA0009",
         "title": "Skinuva\u00ae 24 Hour Care Kit, Scar Cream and Scar+ SPF 30 (0.5 oz each) | Helps Fade the Appearance of New & Old Scars, Treatment for Surgery, Burns & Other Skin Trauma, Day & Night Support",
-        "impressions": 6098,
+        "impressions": 6088,
         "clicks": 43,
         "spend": 123.35,
         "sales": 795.0,
@@ -18958,7 +19054,7 @@
         "asin": "B0HC3WHQDB",
         "sku": "SVA0002-CA",
         "title": "Skinuva\u00ae Scar Cream for New & Old Scars (1.7 oz) | Helps Fade the Appearance of Scars, Face & Body Treatment for Surgery, Burns & Other Skin Trauma, For Large Scars",
-        "impressions": 29567,
+        "impressions": 29737,
         "clicks": 29,
         "spend": 59.23,
         "sales": 216.08,
@@ -18988,21 +19084,21 @@
         "asin": "B0H3CRJL78",
         "sku": "SVA0003-CA-SF",
         "title": "Skinuva\u00ae Brite Dark Spot Treatment Cream for Face & Body (1 oz) | Helps Fade the Appearance of Age Spots, Sun Damage & Hyperpigmentation, Vitamin C & Niacinamide",
-        "impressions": 36952,
-        "clicks": 196,
-        "spend": 170.02,
+        "impressions": 36974,
+        "clicks": 197,
+        "spend": 170.94,
         "sales": 82.76,
         "purchases": 1,
-        "acos": 205.44,
+        "acos": 206.55,
         "ctr": 0.0053,
-        "cpc": 0.8674,
+        "cpc": 0.8677,
         "cvr": 0.0051
       },
       {
         "asin": "B0D1W1WSFH",
         "sku": "SVA0003.2pk",
         "title": "Skinuva\u00ae Brite Dark Spot Treatment Cream (1 oz, 2 Pack) | Helps Fade the Appearance of Age Spots, Sun Damage & Hyperpigmentation, Vitamin C & Niacinamide, Multi-Pack",
-        "impressions": 4998,
+        "impressions": 4980,
         "clicks": 18,
         "spend": 61.76,
         "sales": 0.0,
@@ -19016,14 +19112,14 @@
         "asin": "B0HC87D6MH",
         "sku": "SVA0003.2pk-CA-SF",
         "title": "Skinuva\u00ae Brite Dark Spot Treatment Cream (1 oz, 2 Pack) | Helps Fade the Appearance of Age Spots, Sun Damage & Hyperpigmentation, Vitamin C & Niacinamide, Multi-Pack",
-        "impressions": 11946,
-        "clicks": 46,
-        "spend": 38.43,
+        "impressions": 12100,
+        "clicks": 48,
+        "spend": 39.99,
         "sales": 0.0,
         "purchases": 0,
         "acos": null,
-        "ctr": 0.0039,
-        "cpc": 0.8354,
+        "ctr": 0.004,
+        "cpc": 0.8331,
         "cvr": 0.0
       },
       {
@@ -19044,7 +19140,7 @@
         "asin": "B0BXBJM2ZG",
         "sku": "SVA0003+05+06",
         "title": null,
-        "impressions": 1133,
+        "impressions": 1132,
         "clicks": 4,
         "spend": 6.78,
         "sales": 0.0,
@@ -19075,105 +19171,105 @@
         "asin": "B09FQJMLPZ",
         "sku": "SVA0004",
         "title": "Skinuva\u00ae Scar Cream for New & Old Scars (0.5 oz) | Helps Fade the Appearance of Scars, Face & Body Treatment for Surgery, Burns & Other Skin Trauma, For Small Scars",
-        "impressions": 211375,
-        "clicks": 1434,
-        "spend": 3589.68,
-        "sales": 16193.72,
-        "purchases": 236,
-        "acos": 22.17,
-        "ctr": 0.0068,
-        "cpc": 2.5033,
-        "cvr": 0.1646
+        "impressions": 215917,
+        "clicks": 1496,
+        "spend": 3758.37,
+        "sales": 16313.72,
+        "purchases": 238,
+        "acos": 23.04,
+        "ctr": 0.0069,
+        "cpc": 2.5123,
+        "cvr": 0.1591
       },
       {
         "asin": "B07RCJDFN4",
         "sku": "SVA0001-stickerless",
         "title": "Skinuva\u00ae Scar Cream for New & Old Scars (1 oz) | Helps Fade the Appearance of Scars, Face & Body Treatment for Surgery, Burns & Other Skin Trauma, For Medium Scars",
-        "impressions": 395416,
-        "clicks": 1169,
-        "spend": 3506.5,
-        "sales": 12555.6,
-        "purchases": 153,
-        "acos": 27.93,
-        "ctr": 0.003,
-        "cpc": 2.9996,
-        "cvr": 0.1309
+        "impressions": 407621,
+        "clicks": 1196,
+        "spend": 3587.36,
+        "sales": 12865.6,
+        "purchases": 156,
+        "acos": 27.88,
+        "ctr": 0.0029,
+        "cpc": 2.9995,
+        "cvr": 0.1304
       },
       {
         "asin": "B07RCYZWNH",
         "sku": "SVA0002",
         "title": "Skinuva\u00ae Scar Cream for New & Old Scars (1.7 oz) | Helps Fade the Appearance of Scars, Face & Body Treatment for Surgery, Burns & Other Skin Trauma, For Large Scars",
-        "impressions": 226953,
-        "clicks": 467,
-        "spend": 1493.15,
-        "sales": 4761.0,
-        "purchases": 46,
-        "acos": 31.36,
-        "ctr": 0.0021,
-        "cpc": 3.1973,
-        "cvr": 0.0985
+        "impressions": 229771,
+        "clicks": 471,
+        "spend": 1507.58,
+        "sales": 4866.0,
+        "purchases": 47,
+        "acos": 30.98,
+        "ctr": 0.002,
+        "cpc": 3.2008,
+        "cvr": 0.0998
       },
       {
         "asin": "B0B23BB6CB",
         "sku": "SVA0005",
         "title": "Skinuva\u00ae Bruise Tablets (14 Capsules) | Arnica, Bromelain & Zinc, Pre & Post Surgery Pills for Bruising & Swelling, 7-Day Treatment, Vegan & Gluten-Free",
-        "impressions": 157742,
-        "clicks": 363,
-        "spend": 1057.5,
+        "impressions": 158684,
+        "clicks": 364,
+        "spend": 1063.68,
         "sales": 3800.59,
         "purchases": 73,
-        "acos": 27.82,
+        "acos": 27.99,
         "ctr": 0.0023,
-        "cpc": 2.9132,
-        "cvr": 0.2011
+        "cpc": 2.9222,
+        "cvr": 0.2005
       },
       {
         "asin": "B0DXVVVVPR",
         "sku": "SVA0010-SF",
         "title": "Skinuva\u00ae Stretch Mark Cream (2.5 oz) | Helps Improve the Appearance of Stretch Marks, with Hyaluronic Acid & Vitamin C, Large Scars & Skin Grafts, Pregnancy Safe",
-        "impressions": 78265,
-        "clicks": 261,
-        "spend": 813.23,
+        "impressions": 79892,
+        "clicks": 263,
+        "spend": 820.09,
         "sales": 1903.0,
         "purchases": 16,
-        "acos": 42.73,
+        "acos": 43.09,
         "ctr": 0.0033,
-        "cpc": 3.1158,
-        "cvr": 0.0613
+        "cpc": 3.1182,
+        "cvr": 0.0608
       },
       {
         "asin": "B0BRNWSQ8H",
         "sku": "SVA0006-SF",
         "title": "Skinuva\u00ae Scar+ Cream SPF 30 for New & Old Scars (1 oz) | Helps Fade the Appearance of Scars, Face & Body Treatment for Surgery, Burns & Other Skin Trauma, Sun Protection, Medium Scar",
-        "impressions": 110002,
-        "clicks": 228,
-        "spend": 774.36,
+        "impressions": 111389,
+        "clicks": 230,
+        "spend": 780.36,
         "sales": 3978.0,
         "purchases": 43,
-        "acos": 19.47,
+        "acos": 19.62,
         "ctr": 0.0021,
-        "cpc": 3.3963,
-        "cvr": 0.1886
+        "cpc": 3.3929,
+        "cvr": 0.187
       },
       {
         "asin": "B0BRNVTD7T",
         "sku": "SVA0007",
         "title": "Skinuva\u00ae Scar+ Cream SPF 30 for New & Old Scars (0.5 oz) | Helps Fade the Appearance of Scars, Face & Body Treatment for Surgery, Burns & Other Skin Trauma, Sun Protection, Small Scars",
-        "impressions": 103379,
-        "clicks": 185,
-        "spend": 664.34,
+        "impressions": 104703,
+        "clicks": 187,
+        "spend": 672.84,
         "sales": 2197.1,
         "purchases": 30,
-        "acos": 30.24,
+        "acos": 30.62,
         "ctr": 0.0018,
-        "cpc": 3.591,
-        "cvr": 0.1622
+        "cpc": 3.5981,
+        "cvr": 0.1604
       },
       {
         "asin": "B0861CGWLF",
         "sku": "SVA0003-stickerless",
         "title": "Skinuva\u00ae Brite Dark Spot Treatment Cream for Face & Body (1 oz) | Helps Fade the Appearance of Age Spots, Sun Damage & Hyperpigmentation, Vitamin C & Niacinamide",
-        "impressions": 50276,
+        "impressions": 50949,
         "clicks": 203,
         "spend": 642.21,
         "sales": 867.94,
@@ -19187,7 +19283,7 @@
         "asin": "B0DHYLCML2",
         "sku": "SVA0008",
         "title": "Skinuva\u00ae 24 Hour Care Kit, Scar Cream and Scar+ SPF 30 (1 oz each) | Helps Fade the Appearance of New & Old Scars, Treatment for Surgery, Burns & Other Skin Trauma, Day & Night Support",
-        "impressions": 18853,
+        "impressions": 18833,
         "clicks": 117,
         "spend": 490.02,
         "sales": 3595.45,
@@ -19198,60 +19294,60 @@
         "cvr": 0.265
       },
       {
-        "asin": "B0HC3R3DJM",
-        "sku": "SVA0004-CA-SF",
-        "title": "Skinuva\u00ae Scar Cream for New & Old Scars (0.5 oz) | Helps Fade the Appearance of Scars, Face & Body Treatment for Surgery, Burns & Other Skin Trauma, For Small Scars",
-        "impressions": 49094,
-        "clicks": 199,
-        "spend": 353.14,
-        "sales": 310.25,
-        "purchases": 5,
-        "acos": 113.82,
-        "ctr": 0.0041,
-        "cpc": 1.7746,
-        "cvr": 0.0251
+        "asin": "B0FRVVFPM5",
+        "sku": "SVA0012-SF",
+        "title": "Skinuva\u00ae Bruise Recovery Duo, Bromelain Supplement and Recovery Cream | Topical Bruise Cream (1 oz), Pre & Post Surgery Pills for Bruising & Swelling with Arnica, Bromelain & Zinc (7-Day Treatment)",
+        "impressions": 27435,
+        "clicks": 92,
+        "spend": 357.7,
+        "sales": 910.0,
+        "purchases": 15,
+        "acos": 39.31,
+        "ctr": 0.0034,
+        "cpc": 3.888,
+        "cvr": 0.163
       }
     ]
   },
   "placementInsights": [
     {
       "placement": "Top of Search",
-      "impressions": 51543,
-      "clicks": 1631,
-      "spend": 5082.35,
-      "sales": 28952.16,
-      "purchases": 389,
-      "acos": 17.55,
-      "ctr": 0.0316,
-      "cpc": 3.1161,
-      "cvr": 0.2385,
-      "spendShare": 34.4
+      "impressions": 51926,
+      "clicks": 1646,
+      "spend": 5138.24,
+      "sales": 29092.16,
+      "purchases": 391,
+      "acos": 17.66,
+      "ctr": 0.0317,
+      "cpc": 3.1217,
+      "cvr": 0.2375,
+      "spendShare": 34.0
     },
     {
       "placement": "Rest of Search",
-      "impressions": 622182,
-      "clicks": 2458,
-      "spend": 5677.85,
-      "sales": 15459.4,
-      "purchases": 193,
-      "acos": 36.73,
+      "impressions": 631874,
+      "clicks": 2540,
+      "spend": 5898.25,
+      "sales": 15784.4,
+      "purchases": 196,
+      "acos": 37.37,
       "ctr": 0.004,
-      "cpc": 2.3099,
-      "cvr": 0.0785,
-      "spendShare": 38.4
+      "cpc": 2.3221,
+      "cvr": 0.0772,
+      "spendShare": 39.0
     },
     {
       "placement": "Product Pages",
-      "impressions": 923706,
-      "clicks": 1206,
-      "spend": 4031.94,
-      "sales": 9813.95,
-      "purchases": 113,
-      "acos": 41.08,
+      "impressions": 940972,
+      "clicks": 1219,
+      "spend": 4078.96,
+      "sales": 9883.95,
+      "purchases": 114,
+      "acos": 41.27,
       "ctr": 0.0013,
-      "cpc": 3.3432,
-      "cvr": 0.0937,
-      "spendShare": 27.3
+      "cpc": 3.3462,
+      "cvr": 0.0935,
+      "spendShare": 27.0
     }
   ]
 }
