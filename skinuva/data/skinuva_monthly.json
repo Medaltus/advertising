@@ -596,20 +596,20 @@
       "totalSales": 150158.53,
       "orders": 792,
       "clicks": 6243,
-      "impressions": 2251589,
+      "impressions": 2251586,
       "totalSalesSource": "sp-api-brand-filtered (retained: SP-API fetch failed)"
     },
     "google": {
       "spend": 8392.55,
       "adSales": 19897.91,
-      "conversions": 190,
+      "conversions": 191,
       "clicks": 3440,
       "impressions": 551629
     },
     "shopify": 45250.83,
     "walmart": 1372.0,
     "combinedTotalSales": 196781.36,
-    "fetched_at": "2026-12-08T18:03:30Z",
+    "fetched_at": "2026-12-09T00:05:31Z",
     "refunds": 5476.6,
     "refundsSource": "sp-api-finances",
     "netAmazonSales": 144681.93,
@@ -618,27 +618,27 @@
   "December 2026": {
     "amazon": {
       "spend": 5446.86,
-      "adSales": 13966.02,
+      "adSales": 13935.62,
       "totalSales": 20452.69,
-      "orders": 171,
+      "orders": 172,
       "clicks": 2094,
-      "impressions": 719112,
-      "totalSalesSource": "sp-api-brand-filtered (retained: SP-API fetch failed)"
+      "impressions": 724066,
+      "totalSalesSource": "sp-api-brand-filtered (retained: archive covers only 7/8 expected days (88%))"
     },
     "google": {
-      "spend": 3084.4,
-      "adSales": 4313.04,
-      "conversions": 40,
-      "clicks": 1136,
-      "impressions": 173531
+      "spend": 3145.59,
+      "adSales": 4502.04,
+      "conversions": 42,
+      "clicks": 1152,
+      "impressions": 176635
     },
     "shopify": 8442.68,
     "walmart": 0.0,
     "combinedTotalSales": 28895.37,
-    "fetched_at": "2026-12-08T18:03:30Z",
-    "refunds": 833.56,
+    "fetched_at": "2026-12-09T00:05:31Z",
+    "refunds": 1081.55,
     "refundsSource": "sp-api-finances",
-    "netAmazonSales": 19619.13,
-    "netCombinedTotalSales": 28061.81
+    "netAmazonSales": 19371.14,
+    "netCombinedTotalSales": 27813.82
   }
 }
