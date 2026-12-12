@@ -1,29 +1,19 @@
 {
-  "fetched_at": "2026-12-11T22:45:12Z",
+  "fetched_at": "2026-12-12T06:50:20Z",
   "lookback_days": 31,
   "currency": "USD",
   "summary": {
-    "impressions": 103913,
-    "clicks": 195,
-    "spend": 621.8,
-    "sales": 976.57,
-    "purchases": 19,
+    "impressions": 102531,
+    "clicks": 196,
+    "spend": 624.09,
+    "sales": 1016.56,
+    "purchases": 20,
     "ctr": 0.0019,
-    "cpc": 3.1887,
-    "acos": 63.67,
-    "roas": 1.57
+    "cpc": 3.1841,
+    "acos": 61.39,
+    "roas": 1.63
   },
   "timeline": [
-    {
-      "date": "2026-11-10",
-      "impressions": 5019,
-      "clicks": 5,
-      "spend": 16.57,
-      "sales": 0.0,
-      "purchases": 0,
-      "acos": null,
-      "roas": 0.0
-    },
     {
       "date": "2026-11-11",
       "impressions": 7869,
@@ -156,7 +146,7 @@
     },
     {
       "date": "2026-11-24",
-      "impressions": 1949,
+      "impressions": 1948,
       "clicks": 8,
       "spend": 26.0,
       "sales": 0.0,
@@ -186,7 +176,7 @@
     },
     {
       "date": "2026-11-27",
-      "impressions": 1568,
+      "impressions": 1564,
       "clicks": 11,
       "spend": 43.4,
       "sales": 255.89,
@@ -316,90 +306,100 @@
     },
     {
       "date": "2026-12-10",
-      "impressions": 3767,
+      "impressions": 3712,
       "clicks": 4,
       "spend": 6.24,
       "sales": 0.0,
       "purchases": 0,
       "acos": null,
       "roas": 0.0
+    },
+    {
+      "date": "2026-12-11",
+      "impressions": 3697,
+      "clicks": 6,
+      "spend": 18.86,
+      "sales": 39.99,
+      "purchases": 1,
+      "acos": 47.16,
+      "roas": 2.12
     }
   ],
   "campaigns": [
     {
       "id": 248619547347593,
       "name": "eraclea - SP - A - BambooExfoliant 1 - 4.26",
-      "impressions": 9478,
-      "clicks": 31,
-      "spend": 149.13,
+      "impressions": 9581,
+      "clicks": 30,
+      "spend": 143.7,
       "sales": 86.95,
       "purchases": 2,
-      "ctr": 0.0033,
-      "cpc": 4.8106,
-      "acos": 171.51,
-      "roas": 0.58
+      "ctr": 0.0031,
+      "cpc": 4.79,
+      "acos": 165.27,
+      "roas": 0.61
     },
     {
       "id": 245252659571477,
       "name": "eraclea - SP - A - Gel Cleanser 3 - 4.26",
-      "impressions": 16518,
-      "clicks": 33,
-      "spend": 141.66,
-      "sales": 39.99,
-      "purchases": 1,
+      "impressions": 16838,
+      "clicks": 34,
+      "spend": 143.13,
+      "sales": 79.98,
+      "purchases": 2,
       "ctr": 0.002,
-      "cpc": 4.2927,
-      "acos": 354.24,
-      "roas": 0.28
-    },
-    {
-      "id": 163136390316507,
-      "name": "eraclea - SP - A - All Products (minus HEROs 1/3/6) - 4.26",
-      "impressions": 39902,
-      "clicks": 64,
-      "spend": 117.98,
-      "sales": 183.94,
-      "purchases": 4,
-      "ctr": 0.0016,
-      "cpc": 1.8434,
-      "acos": 64.14,
-      "roas": 1.56
+      "cpc": 4.2097,
+      "acos": 178.96,
+      "roas": 0.56
     },
     {
       "id": 166091452533342,
       "name": "eraclea - SP - A - Pure Hydration 6 - 4.26",
-      "impressions": 26053,
-      "clicks": 30,
-      "spend": 110.58,
+      "impressions": 25599,
+      "clicks": 31,
+      "spend": 115.31,
       "sales": 80.75,
       "purchases": 1,
       "ctr": 0.0012,
-      "cpc": 3.686,
-      "acos": 136.94,
-      "roas": 0.73
+      "cpc": 3.7197,
+      "acos": 142.8,
+      "roas": 0.7
+    },
+    {
+      "id": 163136390316507,
+      "name": "eraclea - SP - A - All Products (minus HEROs 1/3/6) - 4.26",
+      "impressions": 38322,
+      "clicks": 62,
+      "spend": 112.32,
+      "sales": 183.94,
+      "purchases": 4,
+      "ctr": 0.0016,
+      "cpc": 1.8116,
+      "acos": 61.06,
+      "roas": 1.64
     },
     {
       "id": 309431604356282,
       "name": "eraclea - SP - M - Product Targeting",
-      "impressions": 7394,
-      "clicks": 28,
-      "spend": 74.9,
+      "impressions": 7553,
+      "clicks": 30,
+      "spend": 82.08,
       "sales": 544.99,
       "purchases": 10,
-      "ctr": 0.0038,
-      "cpc": 2.675,
-      "acos": 13.74,
-      "roas": 7.28
+      "ctr": 0.004,
+      "cpc": 2.736,
+      "acos": 15.06,
+      "roas": 6.64
     },
     {
       "id": 20573648193743,
       "name": "eraclea - SP - M - BambooExfoliant - 7.26",
-      "impressions": 1603,
+      "impressions": 1557,
       "clicks": 4,
       "spend": 21.53,
       "sales": 0.0,
       "purchases": 0,
-      "ctr": 0.0025,
+      "ctr": 0.0026,
       "cpc": 5.3825,
       "acos": null,
       "roas": 0.0
@@ -407,7 +407,7 @@
     {
       "id": 218044818354651,
       "name": "eraclea - SB - A - Homepage 12.26",
-      "impressions": 2238,
+      "impressions": 2375,
       "clicks": 3,
       "spend": 5.05,
       "sales": 0.0,
@@ -420,7 +420,7 @@
     {
       "id": 83906501217006,
       "name": "eraclea - SB - M - BambooExfoliant - 7.26",
-      "impressions": 727,
+      "impressions": 706,
       "clicks": 2,
       "spend": 0.97,
       "sales": 39.95,
@@ -476,40 +476,40 @@
       "name": "eraclea - SP - M - Product Targeting",
       "state": "enabled",
       "dailyBudget": 20.0,
-      "recentSpend": 2.42,
-      "pacingPct": 12.1
+      "recentSpend": 2.65,
+      "pacingPct": 13.2
     },
     {
       "id": 248619547347593,
       "name": "eraclea - SP - A - BambooExfoliant 1 - 4.26",
       "state": "enabled",
       "dailyBudget": 10.0,
-      "recentSpend": 4.81,
-      "pacingPct": 48.1
+      "recentSpend": 4.64,
+      "pacingPct": 46.4
     },
     {
       "id": 245252659571477,
       "name": "eraclea - SP - A - Gel Cleanser 3 - 4.26",
       "state": "enabled",
       "dailyBudget": 6.0,
-      "recentSpend": 4.57,
-      "pacingPct": 76.2
+      "recentSpend": 4.62,
+      "pacingPct": 77.0
     },
     {
       "id": 163136390316507,
       "name": "eraclea - SP - A - All Products (minus HEROs 1/3/6) - 4.26",
       "state": "enabled",
       "dailyBudget": 5.0,
-      "recentSpend": 3.81,
-      "pacingPct": 76.1
+      "recentSpend": 3.62,
+      "pacingPct": 72.5
     },
     {
       "id": 166091452533342,
       "name": "eraclea - SP - A - Pure Hydration 6 - 4.26",
       "state": "enabled",
       "dailyBudget": 5.0,
-      "recentSpend": 3.57,
-      "pacingPct": 71.3
+      "recentSpend": 3.72,
+      "pacingPct": 74.4
     },
     {
       "id": 22838149820093,
@@ -563,11 +563,11 @@
   "search_terms": [
     {
       "query": "eraclea",
-      "impressions": 303,
-      "clicks": 22,
-      "spend": 50.18,
-      "sales": 528.99,
-      "purchases": 9,
+      "impressions": 335,
+      "clicks": 23,
+      "spend": 52.88,
+      "sales": 512.99,
+      "purchases": 8,
       "daily": [
         {
           "date": "2026-11-13",
@@ -646,7 +646,7 @@
           "impressions": 8,
           "clicks": 1,
           "spend": 1.34,
-          "sales": 16.0,
+          "sales": 0.0,
           "cpc": 1.34
         },
         {
@@ -656,18 +656,26 @@
           "spend": 5.4,
           "sales": 176.0,
           "cpc": 2.7
+        },
+        {
+          "date": "2026-12-11",
+          "impressions": 32,
+          "clicks": 1,
+          "spend": 2.7,
+          "sales": 0.0,
+          "cpc": 2.7
         }
       ],
-      "acos": 9.49,
-      "cvr": 0.4091,
-      "ctr": 0.0726,
-      "cpc": 2.2809
+      "acos": 10.31,
+      "cvr": 0.3478,
+      "ctr": 0.0687,
+      "cpc": 2.2991
     },
     {
       "query": "b075mm23vz",
-      "impressions": 665,
-      "clicks": 3,
-      "spend": 14.13,
+      "impressions": 803,
+      "clicks": 4,
+      "spend": 18.61,
       "sales": 0.0,
       "purchases": 0,
       "daily": [
@@ -694,12 +702,20 @@
           "spend": 5.21,
           "sales": 0.0,
           "cpc": 5.21
+        },
+        {
+          "date": "2026-12-11",
+          "impressions": 138,
+          "clicks": 1,
+          "spend": 4.48,
+          "sales": 0.0,
+          "cpc": 4.48
         }
       ],
       "acos": null,
       "cvr": 0.0,
-      "ctr": 0.0045,
-      "cpc": 4.71
+      "ctr": 0.005,
+      "cpc": 4.6525
     },
     {
       "query": "eraclear",
@@ -1390,28 +1406,6 @@
       "cpc": 5.45
     },
     {
-      "query": "urban eco wash",
-      "impressions": 1,
-      "clicks": 1,
-      "spend": 5.43,
-      "sales": 0.0,
-      "purchases": 0,
-      "daily": [
-        {
-          "date": "2026-11-10",
-          "impressions": 1,
-          "clicks": 1,
-          "spend": 5.43,
-          "sales": 0.0,
-          "cpc": 5.43
-        }
-      ],
-      "acos": null,
-      "cvr": 0.0,
-      "ctr": 1.0,
-      "cpc": 5.43
-    },
-    {
       "query": "exfoliating accelerator zo",
       "impressions": 1,
       "clicks": 1,
@@ -1660,28 +1654,6 @@
       "cvr": 0.0,
       "ctr": 0.1429,
       "cpc": 4.8
-    },
-    {
-      "query": "syndet",
-      "impressions": 1,
-      "clicks": 1,
-      "spend": 4.77,
-      "sales": 0.0,
-      "purchases": 0,
-      "daily": [
-        {
-          "date": "2026-11-10",
-          "impressions": 1,
-          "clicks": 1,
-          "spend": 4.77,
-          "sales": 0.0,
-          "cpc": 4.77
-        }
-      ],
-      "acos": null,
-      "cvr": 0.0,
-      "ctr": 1.0,
-      "cpc": 4.77
     },
     {
       "query": "cn",
@@ -2542,28 +2514,6 @@
       "cpc": 3.12
     },
     {
-      "query": "jobon l\u00edquido con colageno para lavarse la cara piel seca",
-      "impressions": 1,
-      "clicks": 1,
-      "spend": 3.12,
-      "sales": 0.0,
-      "purchases": 0,
-      "daily": [
-        {
-          "date": "2026-11-10",
-          "impressions": 1,
-          "clicks": 1,
-          "spend": 3.12,
-          "sales": 0.0,
-          "cpc": 3.12
-        }
-      ],
-      "acos": null,
-      "cvr": 0.0,
-      "ctr": 1.0,
-      "cpc": 3.12
-    },
-    {
       "query": "massage cream for facials estheticians",
       "impressions": 1,
       "clicks": 1,
@@ -2760,6 +2710,28 @@
       "cvr": 0.0,
       "ctr": 1.0,
       "cpc": 2.78
+    },
+    {
+      "query": "eraclea purifying gel cleanser",
+      "impressions": 1,
+      "clicks": 1,
+      "spend": 2.7,
+      "sales": 39.99,
+      "purchases": 1,
+      "daily": [
+        {
+          "date": "2026-12-11",
+          "impressions": 1,
+          "clicks": 1,
+          "spend": 2.7,
+          "sales": 39.99,
+          "cpc": 2.7
+        }
+      ],
+      "acos": 6.75,
+      "cvr": 1.0,
+      "ctr": 1.0,
+      "cpc": 2.7
     },
     {
       "query": "b075vx4qvm",
@@ -3097,28 +3069,6 @@
       "acos": null,
       "cvr": 0.0,
       "ctr": 0.125,
-      "cpc": 1.98
-    },
-    {
-      "query": "gentle hydrating face cleanser",
-      "impressions": 1,
-      "clicks": 1,
-      "spend": 1.98,
-      "sales": 0.0,
-      "purchases": 0,
-      "daily": [
-        {
-          "date": "2026-11-10",
-          "impressions": 1,
-          "clicks": 1,
-          "spend": 1.98,
-          "sales": 0.0,
-          "cpc": 1.98
-        }
-      ],
-      "acos": null,
-      "cvr": 0.0,
-      "ctr": 1.0,
       "cpc": 1.98
     },
     {
@@ -3650,28 +3600,6 @@
       "cpc": 1.39
     },
     {
-      "query": "b0f7zcjgyq",
-      "impressions": 1,
-      "clicks": 1,
-      "spend": 1.27,
-      "sales": 0.0,
-      "purchases": 0,
-      "daily": [
-        {
-          "date": "2026-11-10",
-          "impressions": 1,
-          "clicks": 1,
-          "spend": 1.27,
-          "sales": 0.0,
-          "cpc": 1.27
-        }
-      ],
-      "acos": null,
-      "cvr": 0.0,
-      "ctr": 1.0,
-      "cpc": 1.27
-    },
-    {
       "query": "holy land",
       "impressions": 1,
       "clicks": 1,
@@ -3870,6 +3798,28 @@
       "cpc": 0.76
     },
     {
+      "query": "pb skin care",
+      "impressions": 1,
+      "clicks": 1,
+      "spend": 0.71,
+      "sales": 0.0,
+      "purchases": 0,
+      "daily": [
+        {
+          "date": "2026-12-11",
+          "impressions": 1,
+          "clicks": 1,
+          "spend": 0.71,
+          "sales": 0.0,
+          "cpc": 0.71
+        }
+      ],
+      "acos": null,
+      "cvr": 0.0,
+      "ctr": 1.0,
+      "cpc": 0.71
+    },
+    {
       "query": "\uba5c\ub77c\ud1a0\ub2dd\ud06c\ub9bc",
       "impressions": 5,
       "clicks": 1,
@@ -3918,83 +3868,83 @@
     {
       "asin": "B075MPPFKF",
       "sku": "ERA0001",
-      "impressions": 12479,
-      "clicks": 35,
-      "spend": 170.66,
+      "impressions": 12548,
+      "clicks": 34,
+      "spend": 165.23,
       "sales": 86.95,
       "purchases": 2,
-      "acos": 196.27,
-      "ctr": 0.0028,
-      "cpc": 4.876,
-      "cvr": 0.0571,
+      "acos": 190.03,
+      "ctr": 0.0027,
+      "cpc": 4.8597,
+      "cvr": 0.0588,
       "title": "eraclea Daily Bamboo Exfoliant Face Wash with Hyaluronic Acid (4 fl oz) | Bamboo Micro-Scrub Face Wash, Gentle Daily Exfoliant for Smoother, Clearer-Looking Skin for All Skin Types"
     },
     {
       "asin": "B075MM23VZ",
       "sku": "ERA0006",
-      "impressions": 30798,
-      "clicks": 38,
-      "spend": 143.5,
+      "impressions": 30421,
+      "clicks": 40,
+      "spend": 150.68,
       "sales": 80.75,
       "purchases": 1,
-      "acos": 177.71,
-      "ctr": 0.0012,
-      "cpc": 3.7763,
-      "cvr": 0.0263,
+      "acos": 186.6,
+      "ctr": 0.0013,
+      "cpc": 3.767,
+      "cvr": 0.025,
       "title": "eraclea Pure Hydration Face Serum with Hyaluronic Acid and Zinc (1 fl oz) | Calms Irritation & Redness, Lightweight & Moisturizing, Anti-Aging, Hydrating & Non-Greasy, For All Skin Types"
     },
     {
       "asin": "B075MLZ3S6",
       "sku": "ERA0003.1",
-      "impressions": 16651,
-      "clicks": 33,
-      "spend": 141.66,
-      "sales": 39.99,
-      "purchases": 1,
-      "acos": 354.24,
+      "impressions": 16944,
+      "clicks": 34,
+      "spend": 143.13,
+      "sales": 79.98,
+      "purchases": 2,
+      "acos": 178.96,
       "ctr": 0.002,
-      "cpc": 4.2927,
-      "cvr": 0.0303,
+      "cpc": 4.2097,
+      "cvr": 0.0588,
       "title": "eraclea Purifying Gel Cleanser with Hyaluronic Acid and Aloe (4 fl oz) | Daily Hydrating Face Wash, Removes Oil & Makeup with Aloe & Watermelon, Gentle for Dry & Sensitive Skin"
     },
     {
       "asin": "B075MM84DC",
       "sku": "ERA0002.1",
-      "impressions": 23999,
-      "clicks": 33,
-      "spend": 62.02,
+      "impressions": 23508,
+      "clicks": 31,
+      "spend": 56.92,
       "sales": 0.0,
       "purchases": 0,
       "acos": null,
-      "ctr": 0.0014,
-      "cpc": 1.8794,
+      "ctr": 0.0013,
+      "cpc": 1.8361,
       "cvr": 0.0,
       "title": "eraclea Purifying Cream Cleanser with Hyaluronic Acid (4 fl oz) | Daily Cream Face Wash, Removes Oil and Makeup with HylaFusion Hyaluronic Acid, Gentle for Dry Skin & Non-Greasy"
     },
     {
       "asin": "B075MLB8ZW",
       "sku": "ERA0005.1",
-      "impressions": 2191,
-      "clicks": 19,
-      "spend": 31.49,
+      "impressions": 1945,
+      "clicks": 18,
+      "spend": 30.22,
       "sales": 183.94,
       "purchases": 4,
-      "acos": 17.12,
-      "ctr": 0.0087,
-      "cpc": 1.6574,
-      "cvr": 0.2105,
+      "acos": 16.43,
+      "ctr": 0.0093,
+      "cpc": 1.6789,
+      "cvr": 0.2222,
       "title": "eraclea Intensive Hydrating Day Cream +PB, Hyaluronic Acid (1 fl oz) | Patented HylaFusion Complex, Physician-Developed Cream with Probiotics, Peptides & Ceramides for All Skin Types"
     },
     {
       "asin": "B075MKWFQM",
       "sku": "ERA0004",
-      "impressions": 3619,
+      "impressions": 3467,
       "clicks": 12,
       "spend": 23.73,
       "sales": 176.0,
       "purchases": 2,
       "acos": 13.48,
-      "ctr": 0.0033,
+      "ctr": 0.0035,
       "cpc": 1.9775,
       "cvr": 0.1667,
       "title": "eraclea Hydrating Day Lotion +PB with Hyaluronic Acid (1 fl oz) | Probiotic Moisturizer with Peptides, Aloe & Jojoba Oil, Anti-Aging Formula, Supports Skin Firmness for All Skin Types"
@@ -4002,13 +3952,13 @@
     {
       "asin": "B075MM3977",
       "sku": "ERA0012",
-      "impressions": 5459,
+      "impressions": 5060,
       "clicks": 7,
       "spend": 18.8,
       "sales": 88.0,
       "purchases": 1,
       "acos": 21.36,
-      "ctr": 0.0013,
+      "ctr": 0.0014,
       "cpc": 2.6857,
       "cvr": 0.1429,
       "title": "eraclea Soothe and Calm Facial Sculpting Lotion, Hyaluronic Acid (1 fl oz) | Hydrating Face and Neck Massage Lotion with Arnica, Niacinamide, & Seaweed, Reduces Puffiness, Calms Redness, All Skin Types"
@@ -4016,27 +3966,27 @@
     {
       "asin": "B097VZGTZK",
       "sku": "ERA0007.1",
-      "impressions": 66,
+      "impressions": 69,
       "clicks": 5,
       "spend": 12.58,
-      "sales": 96.0,
-      "purchases": 5,
-      "acos": 13.1,
-      "ctr": 0.0758,
+      "sales": 80.0,
+      "purchases": 4,
+      "acos": 15.72,
+      "ctr": 0.0725,
       "cpc": 2.516,
-      "cvr": 1.0,
+      "cvr": 0.8,
       "title": "eraclea Ever-Moist Lip Balm with Beeswax and Hyaluronic Acid (0.4 oz) | Shea Butter, Replenishes Dryness, Long-Lasting Hydration, Smooths Texture, Moisture Support for Chapped and Cracked Lips"
     },
     {
       "asin": "B075MKF9P3",
       "sku": "ERA0011",
-      "impressions": 1093,
+      "impressions": 1035,
       "clicks": 2,
       "spend": 4.18,
       "sales": 0.0,
       "purchases": 0,
       "acos": null,
-      "ctr": 0.0018,
+      "ctr": 0.0019,
       "cpc": 2.09,
       "cvr": 0.0,
       "title": "eraclea Neck and Chest Anti-Gravity Cream (1 fl oz) | Firming Peptides & Hyaluronic Acid, Helps Improve Elasticity, Anti-Aging Neck Cream with Vitamin B5 for All Skin Types"
@@ -4044,13 +3994,13 @@
     {
       "asin": "B075MMCXMF",
       "sku": "ERA0008.1",
-      "impressions": 1720,
+      "impressions": 1567,
       "clicks": 2,
       "spend": 3.19,
       "sales": 0.0,
       "purchases": 0,
       "acos": null,
-      "ctr": 0.0012,
+      "ctr": 0.0013,
       "cpc": 1.595,
       "cvr": 0.0,
       "title": "eraclea Hydrating Night Cream +Melatonin with Hyaluronic Acid (1 fl oz) | Overnight Moisturizer, Peptides & Squalane, Reduces Fine Lines & Firms Skin, Anti-Aging Formula, For All Skin Types"
@@ -4058,48 +4008,48 @@
     {
       "asin": "B0GTN6MLQV",
       "sku": "ERA0001+4",
-      "impressions": 624,
+      "impressions": 606,
       "clicks": 1,
       "spend": 1.8,
       "sales": 0.0,
       "purchases": 0,
       "acos": null,
-      "ctr": 0.0016,
+      "ctr": 0.0017,
       "cpc": 1.8,
       "cvr": 0.0
     },
     {
+      "asin": "B09Q2RY76K",
+      "sku": "ERA0019",
+      "impressions": 1636,
+      "clicks": 2,
+      "spend": 1.72,
+      "sales": 95.0,
+      "purchases": 1,
+      "acos": 1.81,
+      "ctr": 0.0012,
+      "cpc": 0.86,
+      "cvr": 0.5,
+      "title": "eraclea Vitamin A Retinol Booster with Hyaluronic Acid, Anti-Aging (1 oz) | Retinol & Hyaluronic Acid Serum Softens Skin, Refines Texture & Restores Firmness, for All Skin Types"
+    },
+    {
       "asin": "B09Q2SFYW4",
       "sku": "ERA0020",
-      "impressions": 475,
+      "impressions": 457,
       "clicks": 2,
       "spend": 1.16,
       "sales": 89.99,
       "purchases": 1,
       "acos": 1.29,
-      "ctr": 0.0042,
+      "ctr": 0.0044,
       "cpc": 0.58,
       "cvr": 0.5,
       "title": "eraclea Vitamin C 15% Advanced Booster with Hyaluronic Acid (1 oz) | Antioxidant Vitamin C Serum Helps Reduce the Appearance of Dark Spots, Evens Tone, Hydrating, for All Skin Types"
     },
     {
-      "asin": "B09Q2RY76K",
-      "sku": "ERA0019",
-      "impressions": 1704,
-      "clicks": 1,
-      "spend": 1.01,
-      "sales": 95.0,
-      "purchases": 1,
-      "acos": 1.06,
-      "ctr": 0.0006,
-      "cpc": 1.01,
-      "cvr": 1.0,
-      "title": "eraclea Vitamin A Retinol Booster with Hyaluronic Acid, Anti-Aging (1 oz) | Retinol & Hyaluronic Acid Serum Softens Skin, Refines Texture & Restores Firmness, for All Skin Types"
-    },
-    {
       "asin": "B0C382DN6J",
       "sku": "ERA0001+3.1",
-      "impressions": 54,
+      "impressions": 61,
       "clicks": 0,
       "spend": 0.0,
       "sales": 0.0,
@@ -4113,57 +4063,57 @@
   "placements": [
     {
       "placement": "Top of Search",
-      "impressions": 13711,
+      "impressions": 13655,
       "clicks": 95,
-      "spend": 413.02,
-      "sales": 376.74,
-      "purchases": 8,
-      "acos": 109.63,
-      "ctr": 0.0069,
-      "cpc": 4.3476,
-      "cvr": 0.0842,
-      "spendShare": 67.1
+      "spend": 408.64,
+      "sales": 416.73,
+      "purchases": 9,
+      "acos": 98.06,
+      "ctr": 0.007,
+      "cpc": 4.3015,
+      "cvr": 0.0947,
+      "spendShare": 66.6
     },
     {
       "placement": "Rest of Search",
-      "impressions": 31272,
-      "clicks": 70,
-      "spend": 155.15,
+      "impressions": 31331,
+      "clicks": 71,
+      "spend": 158.36,
       "sales": 543.88,
       "purchases": 9,
-      "acos": 28.53,
-      "ctr": 0.0022,
-      "cpc": 2.2164,
-      "cvr": 0.1286,
-      "spendShare": 25.2
+      "acos": 29.12,
+      "ctr": 0.0023,
+      "cpc": 2.2304,
+      "cvr": 0.1268,
+      "spendShare": 25.8
     },
     {
       "placement": "Product Pages",
-      "impressions": 55997,
-      "clicks": 25,
-      "spend": 47.61,
+      "impressions": 53690,
+      "clicks": 24,
+      "spend": 46.34,
       "sales": 0.0,
       "purchases": 0,
       "acos": null,
       "ctr": 0.0004,
-      "cpc": 1.9044,
+      "cpc": 1.9308,
       "cvr": 0.0,
-      "spendShare": 7.7
+      "spendShare": 7.6
     }
   ],
   "searchTermInsights": {
     "top_performing": [
       {
         "query": "eraclea",
-        "spend": 50.18,
-        "sales": 528.99,
-        "acos": 9.49,
-        "impressions": 303,
-        "clicks": 22,
-        "ctr": 0.0726,
-        "cpc": 2.2809,
-        "purchases": 9,
-        "cvr": 0.4091,
+        "spend": 52.88,
+        "sales": 512.99,
+        "acos": 10.31,
+        "impressions": 335,
+        "clicks": 23,
+        "ctr": 0.0687,
+        "cpc": 2.2991,
+        "purchases": 8,
+        "cvr": 0.3478,
         "daily": [
           {
             "date": "2026-11-13",
@@ -4242,7 +4192,7 @@
             "impressions": 8,
             "clicks": 1,
             "spend": 1.34,
-            "sales": 16.0,
+            "sales": 0.0,
             "cpc": 1.34
           },
           {
@@ -4251,6 +4201,14 @@
             "clicks": 2,
             "spend": 5.4,
             "sales": 176.0,
+            "cpc": 2.7
+          },
+          {
+            "date": "2026-12-11",
+            "impressions": 32,
+            "clicks": 1,
+            "spend": 2.7,
+            "sales": 0.0,
             "cpc": 2.7
           }
         ]
@@ -4403,13 +4361,13 @@
     "wasted_spend": [
       {
         "query": "b075mm23vz",
-        "spend": 14.13,
+        "spend": 18.61,
         "sales": 0.0,
         "acos": null,
-        "impressions": 665,
-        "clicks": 3,
-        "ctr": 0.0045,
-        "cpc": 4.71,
+        "impressions": 803,
+        "clicks": 4,
+        "ctr": 0.005,
+        "cpc": 4.6525,
         "purchases": 0,
         "cvr": 0.0,
         "daily": [
@@ -4436,6 +4394,14 @@
             "spend": 5.21,
             "sales": 0.0,
             "cpc": 5.21
+          },
+          {
+            "date": "2026-12-11",
+            "impressions": 138,
+            "clicks": 1,
+            "spend": 4.48,
+            "sales": 0.0,
+            "cpc": 4.48
           }
         ]
       },
@@ -4708,6 +4674,28 @@
         ]
       },
       {
+        "query": "eraclea purifying gel cleanser",
+        "spend": 2.7,
+        "sales": 39.99,
+        "acos": 6.75,
+        "impressions": 1,
+        "clicks": 1,
+        "ctr": 1.0,
+        "cpc": 2.7,
+        "purchases": 1,
+        "cvr": 1.0,
+        "daily": [
+          {
+            "date": "2026-12-11",
+            "impressions": 1,
+            "clicks": 1,
+            "spend": 2.7,
+            "sales": 39.99,
+            "cpc": 2.7
+          }
+        ]
+      },
+      {
         "query": "era clea",
         "spend": 1.85,
         "sales": 47.0,
@@ -4879,15 +4867,15 @@
       },
       {
         "query": "eraclea",
-        "spend": 50.18,
-        "sales": 528.99,
-        "acos": 9.49,
-        "impressions": 303,
-        "clicks": 22,
-        "ctr": 0.0726,
-        "cpc": 2.2809,
-        "purchases": 9,
-        "cvr": 0.4091,
+        "spend": 52.88,
+        "sales": 512.99,
+        "acos": 10.31,
+        "impressions": 335,
+        "clicks": 23,
+        "ctr": 0.0687,
+        "cpc": 2.2991,
+        "purchases": 8,
+        "cvr": 0.3478,
         "daily": [
           {
             "date": "2026-11-13",
@@ -4966,7 +4954,7 @@
             "impressions": 8,
             "clicks": 1,
             "spend": 1.34,
-            "sales": 16.0,
+            "sales": 0.0,
             "cpc": 1.34
           },
           {
@@ -4976,50 +4964,18 @@
             "spend": 5.4,
             "sales": 176.0,
             "cpc": 2.7
+          },
+          {
+            "date": "2026-12-11",
+            "impressions": 32,
+            "clicks": 1,
+            "spend": 2.7,
+            "sales": 0.0,
+            "cpc": 2.7
           }
         ],
         "latest_cpc": 2.7,
-        "cpc_change_pct": 18.4
-      },
-      {
-        "query": "b075mm23vz",
-        "spend": 14.13,
-        "sales": 0.0,
-        "acos": null,
-        "impressions": 665,
-        "clicks": 3,
-        "ctr": 0.0045,
-        "cpc": 4.71,
-        "purchases": 0,
-        "cvr": 0.0,
-        "daily": [
-          {
-            "date": "2026-11-12",
-            "impressions": 216,
-            "clicks": 1,
-            "spend": 3.99,
-            "sales": 0.0,
-            "cpc": 3.99
-          },
-          {
-            "date": "2026-11-22",
-            "impressions": 207,
-            "clicks": 1,
-            "spend": 4.93,
-            "sales": 0.0,
-            "cpc": 4.93
-          },
-          {
-            "date": "2026-12-08",
-            "impressions": 242,
-            "clicks": 1,
-            "spend": 5.21,
-            "sales": 0.0,
-            "cpc": 5.21
-          }
-        ],
-        "latest_cpc": 5.21,
-        "cpc_change_pct": 10.6
+        "cpc_change_pct": 17.4
       }
     ]
   },
@@ -5029,57 +4985,57 @@
         "asin": "B075MLB8ZW",
         "sku": "ERA0005.1",
         "title": "eraclea Intensive Hydrating Day Cream +PB, Hyaluronic Acid (1 fl oz) | Patented HylaFusion Complex, Physician-Developed Cream with Probiotics, Peptides & Ceramides for All Skin Types",
-        "impressions": 2191,
-        "clicks": 19,
-        "spend": 31.49,
+        "impressions": 1945,
+        "clicks": 18,
+        "spend": 30.22,
         "sales": 183.94,
         "purchases": 4,
-        "acos": 17.12,
-        "ctr": 0.0087,
-        "cpc": 1.6574,
-        "cvr": 0.2105
+        "acos": 16.43,
+        "ctr": 0.0093,
+        "cpc": 1.6789,
+        "cvr": 0.2222
       },
       {
         "asin": "B075MKWFQM",
         "sku": "ERA0004",
         "title": "eraclea Hydrating Day Lotion +PB with Hyaluronic Acid (1 fl oz) | Probiotic Moisturizer with Peptides, Aloe & Jojoba Oil, Anti-Aging Formula, Supports Skin Firmness for All Skin Types",
-        "impressions": 3619,
+        "impressions": 3467,
         "clicks": 12,
         "spend": 23.73,
         "sales": 176.0,
         "purchases": 2,
         "acos": 13.48,
-        "ctr": 0.0033,
+        "ctr": 0.0035,
         "cpc": 1.9775,
         "cvr": 0.1667
-      },
-      {
-        "asin": "B097VZGTZK",
-        "sku": "ERA0007.1",
-        "title": "eraclea Ever-Moist Lip Balm with Beeswax and Hyaluronic Acid (0.4 oz) | Shea Butter, Replenishes Dryness, Long-Lasting Hydration, Smooths Texture, Moisture Support for Chapped and Cracked Lips",
-        "impressions": 66,
-        "clicks": 5,
-        "spend": 12.58,
-        "sales": 96.0,
-        "purchases": 5,
-        "acos": 13.1,
-        "ctr": 0.0758,
-        "cpc": 2.516,
-        "cvr": 1.0
       },
       {
         "asin": "B075MM3977",
         "sku": "ERA0012",
         "title": "eraclea Soothe and Calm Facial Sculpting Lotion, Hyaluronic Acid (1 fl oz) | Hydrating Face and Neck Massage Lotion with Arnica, Niacinamide, & Seaweed, Reduces Puffiness, Calms Redness, All Skin Types",
-        "impressions": 5459,
+        "impressions": 5060,
         "clicks": 7,
         "spend": 18.8,
         "sales": 88.0,
         "purchases": 1,
         "acos": 21.36,
-        "ctr": 0.0013,
+        "ctr": 0.0014,
         "cpc": 2.6857,
         "cvr": 0.1429
+      },
+      {
+        "asin": "B097VZGTZK",
+        "sku": "ERA0007.1",
+        "title": "eraclea Ever-Moist Lip Balm with Beeswax and Hyaluronic Acid (0.4 oz) | Shea Butter, Replenishes Dryness, Long-Lasting Hydration, Smooths Texture, Moisture Support for Chapped and Cracked Lips",
+        "impressions": 69,
+        "clicks": 5,
+        "spend": 12.58,
+        "sales": 80.0,
+        "purchases": 4,
+        "acos": 15.72,
+        "ctr": 0.0725,
+        "cpc": 2.516,
+        "cvr": 0.8
       }
     ],
     "wasted_spend": [
@@ -5087,56 +5043,56 @@
         "asin": "B075MPPFKF",
         "sku": "ERA0001",
         "title": "eraclea Daily Bamboo Exfoliant Face Wash with Hyaluronic Acid (4 fl oz) | Bamboo Micro-Scrub Face Wash, Gentle Daily Exfoliant for Smoother, Clearer-Looking Skin for All Skin Types",
-        "impressions": 12479,
-        "clicks": 35,
-        "spend": 170.66,
+        "impressions": 12548,
+        "clicks": 34,
+        "spend": 165.23,
         "sales": 86.95,
         "purchases": 2,
-        "acos": 196.27,
-        "ctr": 0.0028,
-        "cpc": 4.876,
-        "cvr": 0.0571
+        "acos": 190.03,
+        "ctr": 0.0027,
+        "cpc": 4.8597,
+        "cvr": 0.0588
       },
       {
         "asin": "B075MM23VZ",
         "sku": "ERA0006",
         "title": "eraclea Pure Hydration Face Serum with Hyaluronic Acid and Zinc (1 fl oz) | Calms Irritation & Redness, Lightweight & Moisturizing, Anti-Aging, Hydrating & Non-Greasy, For All Skin Types",
-        "impressions": 30798,
-        "clicks": 38,
-        "spend": 143.5,
+        "impressions": 30421,
+        "clicks": 40,
+        "spend": 150.68,
         "sales": 80.75,
         "purchases": 1,
-        "acos": 177.71,
-        "ctr": 0.0012,
-        "cpc": 3.7763,
-        "cvr": 0.0263
+        "acos": 186.6,
+        "ctr": 0.0013,
+        "cpc": 3.767,
+        "cvr": 0.025
       },
       {
         "asin": "B075MLZ3S6",
         "sku": "ERA0003.1",
         "title": "eraclea Purifying Gel Cleanser with Hyaluronic Acid and Aloe (4 fl oz) | Daily Hydrating Face Wash, Removes Oil & Makeup with Aloe & Watermelon, Gentle for Dry & Sensitive Skin",
-        "impressions": 16651,
-        "clicks": 33,
-        "spend": 141.66,
-        "sales": 39.99,
-        "purchases": 1,
-        "acos": 354.24,
+        "impressions": 16944,
+        "clicks": 34,
+        "spend": 143.13,
+        "sales": 79.98,
+        "purchases": 2,
+        "acos": 178.96,
         "ctr": 0.002,
-        "cpc": 4.2927,
-        "cvr": 0.0303
+        "cpc": 4.2097,
+        "cvr": 0.0588
       },
       {
         "asin": "B075MM84DC",
         "sku": "ERA0002.1",
         "title": "eraclea Purifying Cream Cleanser with Hyaluronic Acid (4 fl oz) | Daily Cream Face Wash, Removes Oil and Makeup with HylaFusion Hyaluronic Acid, Gentle for Dry Skin & Non-Greasy",
-        "impressions": 23999,
-        "clicks": 33,
-        "spend": 62.02,
+        "impressions": 23508,
+        "clicks": 31,
+        "spend": 56.92,
         "sales": 0.0,
         "purchases": 0,
         "acos": null,
-        "ctr": 0.0014,
-        "cpc": 1.8794,
+        "ctr": 0.0013,
+        "cpc": 1.8361,
         "cvr": 0.0
       }
     ],
@@ -5145,41 +5101,41 @@
         "asin": "B097VZGTZK",
         "sku": "ERA0007.1",
         "title": "eraclea Ever-Moist Lip Balm with Beeswax and Hyaluronic Acid (0.4 oz) | Shea Butter, Replenishes Dryness, Long-Lasting Hydration, Smooths Texture, Moisture Support for Chapped and Cracked Lips",
-        "impressions": 66,
+        "impressions": 69,
         "clicks": 5,
         "spend": 12.58,
-        "sales": 96.0,
-        "purchases": 5,
-        "acos": 13.1,
-        "ctr": 0.0758,
+        "sales": 80.0,
+        "purchases": 4,
+        "acos": 15.72,
+        "ctr": 0.0725,
         "cpc": 2.516,
-        "cvr": 1.0
+        "cvr": 0.8
       },
       {
         "asin": "B09Q2RY76K",
         "sku": "ERA0019",
         "title": "eraclea Vitamin A Retinol Booster with Hyaluronic Acid, Anti-Aging (1 oz) | Retinol & Hyaluronic Acid Serum Softens Skin, Refines Texture & Restores Firmness, for All Skin Types",
-        "impressions": 1704,
-        "clicks": 1,
-        "spend": 1.01,
+        "impressions": 1636,
+        "clicks": 2,
+        "spend": 1.72,
         "sales": 95.0,
         "purchases": 1,
-        "acos": 1.06,
-        "ctr": 0.0006,
-        "cpc": 1.01,
-        "cvr": 1.0
+        "acos": 1.81,
+        "ctr": 0.0012,
+        "cpc": 0.86,
+        "cvr": 0.5
       },
       {
         "asin": "B09Q2SFYW4",
         "sku": "ERA0020",
         "title": "eraclea Vitamin C 15% Advanced Booster with Hyaluronic Acid (1 oz) | Antioxidant Vitamin C Serum Helps Reduce the Appearance of Dark Spots, Evens Tone, Hydrating, for All Skin Types",
-        "impressions": 475,
+        "impressions": 457,
         "clicks": 2,
         "spend": 1.16,
         "sales": 89.99,
         "purchases": 1,
         "acos": 1.29,
-        "ctr": 0.0042,
+        "ctr": 0.0044,
         "cpc": 0.58,
         "cvr": 0.5
       },
@@ -5187,27 +5143,27 @@
         "asin": "B075MLB8ZW",
         "sku": "ERA0005.1",
         "title": "eraclea Intensive Hydrating Day Cream +PB, Hyaluronic Acid (1 fl oz) | Patented HylaFusion Complex, Physician-Developed Cream with Probiotics, Peptides & Ceramides for All Skin Types",
-        "impressions": 2191,
-        "clicks": 19,
-        "spend": 31.49,
+        "impressions": 1945,
+        "clicks": 18,
+        "spend": 30.22,
         "sales": 183.94,
         "purchases": 4,
-        "acos": 17.12,
-        "ctr": 0.0087,
-        "cpc": 1.6574,
-        "cvr": 0.2105
+        "acos": 16.43,
+        "ctr": 0.0093,
+        "cpc": 1.6789,
+        "cvr": 0.2222
       },
       {
         "asin": "B075MKWFQM",
         "sku": "ERA0004",
         "title": "eraclea Hydrating Day Lotion +PB with Hyaluronic Acid (1 fl oz) | Probiotic Moisturizer with Peptides, Aloe & Jojoba Oil, Anti-Aging Formula, Supports Skin Firmness for All Skin Types",
-        "impressions": 3619,
+        "impressions": 3467,
         "clicks": 12,
         "spend": 23.73,
         "sales": 176.0,
         "purchases": 2,
         "acos": 13.48,
-        "ctr": 0.0033,
+        "ctr": 0.0035,
         "cpc": 1.9775,
         "cvr": 0.1667
       },
@@ -5215,13 +5171,13 @@
         "asin": "B075MM3977",
         "sku": "ERA0012",
         "title": "eraclea Soothe and Calm Facial Sculpting Lotion, Hyaluronic Acid (1 fl oz) | Hydrating Face and Neck Massage Lotion with Arnica, Niacinamide, & Seaweed, Reduces Puffiness, Calms Redness, All Skin Types",
-        "impressions": 5459,
+        "impressions": 5060,
         "clicks": 7,
         "spend": 18.8,
         "sales": 88.0,
         "purchases": 1,
         "acos": 21.36,
-        "ctr": 0.0013,
+        "ctr": 0.0014,
         "cpc": 2.6857,
         "cvr": 0.1429
       }
@@ -5231,83 +5187,83 @@
         "asin": "B075MPPFKF",
         "sku": "ERA0001",
         "title": "eraclea Daily Bamboo Exfoliant Face Wash with Hyaluronic Acid (4 fl oz) | Bamboo Micro-Scrub Face Wash, Gentle Daily Exfoliant for Smoother, Clearer-Looking Skin for All Skin Types",
-        "impressions": 12479,
-        "clicks": 35,
-        "spend": 170.66,
+        "impressions": 12548,
+        "clicks": 34,
+        "spend": 165.23,
         "sales": 86.95,
         "purchases": 2,
-        "acos": 196.27,
-        "ctr": 0.0028,
-        "cpc": 4.876,
-        "cvr": 0.0571
+        "acos": 190.03,
+        "ctr": 0.0027,
+        "cpc": 4.8597,
+        "cvr": 0.0588
       },
       {
         "asin": "B075MM23VZ",
         "sku": "ERA0006",
         "title": "eraclea Pure Hydration Face Serum with Hyaluronic Acid and Zinc (1 fl oz) | Calms Irritation & Redness, Lightweight & Moisturizing, Anti-Aging, Hydrating & Non-Greasy, For All Skin Types",
-        "impressions": 30798,
-        "clicks": 38,
-        "spend": 143.5,
+        "impressions": 30421,
+        "clicks": 40,
+        "spend": 150.68,
         "sales": 80.75,
         "purchases": 1,
-        "acos": 177.71,
-        "ctr": 0.0012,
-        "cpc": 3.7763,
-        "cvr": 0.0263
+        "acos": 186.6,
+        "ctr": 0.0013,
+        "cpc": 3.767,
+        "cvr": 0.025
       },
       {
         "asin": "B075MLZ3S6",
         "sku": "ERA0003.1",
         "title": "eraclea Purifying Gel Cleanser with Hyaluronic Acid and Aloe (4 fl oz) | Daily Hydrating Face Wash, Removes Oil & Makeup with Aloe & Watermelon, Gentle for Dry & Sensitive Skin",
-        "impressions": 16651,
-        "clicks": 33,
-        "spend": 141.66,
-        "sales": 39.99,
-        "purchases": 1,
-        "acos": 354.24,
+        "impressions": 16944,
+        "clicks": 34,
+        "spend": 143.13,
+        "sales": 79.98,
+        "purchases": 2,
+        "acos": 178.96,
         "ctr": 0.002,
-        "cpc": 4.2927,
-        "cvr": 0.0303
+        "cpc": 4.2097,
+        "cvr": 0.0588
       },
       {
         "asin": "B075MM84DC",
         "sku": "ERA0002.1",
         "title": "eraclea Purifying Cream Cleanser with Hyaluronic Acid (4 fl oz) | Daily Cream Face Wash, Removes Oil and Makeup with HylaFusion Hyaluronic Acid, Gentle for Dry Skin & Non-Greasy",
-        "impressions": 23999,
-        "clicks": 33,
-        "spend": 62.02,
+        "impressions": 23508,
+        "clicks": 31,
+        "spend": 56.92,
         "sales": 0.0,
         "purchases": 0,
         "acos": null,
-        "ctr": 0.0014,
-        "cpc": 1.8794,
+        "ctr": 0.0013,
+        "cpc": 1.8361,
         "cvr": 0.0
       },
       {
         "asin": "B075MLB8ZW",
         "sku": "ERA0005.1",
         "title": "eraclea Intensive Hydrating Day Cream +PB, Hyaluronic Acid (1 fl oz) | Patented HylaFusion Complex, Physician-Developed Cream with Probiotics, Peptides & Ceramides for All Skin Types",
-        "impressions": 2191,
-        "clicks": 19,
-        "spend": 31.49,
+        "impressions": 1945,
+        "clicks": 18,
+        "spend": 30.22,
         "sales": 183.94,
         "purchases": 4,
-        "acos": 17.12,
-        "ctr": 0.0087,
-        "cpc": 1.6574,
-        "cvr": 0.2105
+        "acos": 16.43,
+        "ctr": 0.0093,
+        "cpc": 1.6789,
+        "cvr": 0.2222
       },
       {
         "asin": "B075MKWFQM",
         "sku": "ERA0004",
         "title": "eraclea Hydrating Day Lotion +PB with Hyaluronic Acid (1 fl oz) | Probiotic Moisturizer with Peptides, Aloe & Jojoba Oil, Anti-Aging Formula, Supports Skin Firmness for All Skin Types",
-        "impressions": 3619,
+        "impressions": 3467,
         "clicks": 12,
         "spend": 23.73,
         "sales": 176.0,
         "purchases": 2,
         "acos": 13.48,
-        "ctr": 0.0033,
+        "ctr": 0.0035,
         "cpc": 1.9775,
         "cvr": 0.1667
       },
@@ -5315,13 +5271,13 @@
         "asin": "B075MM3977",
         "sku": "ERA0012",
         "title": "eraclea Soothe and Calm Facial Sculpting Lotion, Hyaluronic Acid (1 fl oz) | Hydrating Face and Neck Massage Lotion with Arnica, Niacinamide, & Seaweed, Reduces Puffiness, Calms Redness, All Skin Types",
-        "impressions": 5459,
+        "impressions": 5060,
         "clicks": 7,
         "spend": 18.8,
         "sales": 88.0,
         "purchases": 1,
         "acos": 21.36,
-        "ctr": 0.0013,
+        "ctr": 0.0014,
         "cpc": 2.6857,
         "cvr": 0.1429
       },
@@ -5329,27 +5285,27 @@
         "asin": "B097VZGTZK",
         "sku": "ERA0007.1",
         "title": "eraclea Ever-Moist Lip Balm with Beeswax and Hyaluronic Acid (0.4 oz) | Shea Butter, Replenishes Dryness, Long-Lasting Hydration, Smooths Texture, Moisture Support for Chapped and Cracked Lips",
-        "impressions": 66,
+        "impressions": 69,
         "clicks": 5,
         "spend": 12.58,
-        "sales": 96.0,
-        "purchases": 5,
-        "acos": 13.1,
-        "ctr": 0.0758,
+        "sales": 80.0,
+        "purchases": 4,
+        "acos": 15.72,
+        "ctr": 0.0725,
         "cpc": 2.516,
-        "cvr": 1.0
+        "cvr": 0.8
       },
       {
         "asin": "B075MKF9P3",
         "sku": "ERA0011",
         "title": "eraclea Neck and Chest Anti-Gravity Cream (1 fl oz) | Firming Peptides & Hyaluronic Acid, Helps Improve Elasticity, Anti-Aging Neck Cream with Vitamin B5 for All Skin Types",
-        "impressions": 1093,
+        "impressions": 1035,
         "clicks": 2,
         "spend": 4.18,
         "sales": 0.0,
         "purchases": 0,
         "acos": null,
-        "ctr": 0.0018,
+        "ctr": 0.0019,
         "cpc": 2.09,
         "cvr": 0.0
       },
@@ -5357,13 +5313,13 @@
         "asin": "B075MMCXMF",
         "sku": "ERA0008.1",
         "title": "eraclea Hydrating Night Cream +Melatonin with Hyaluronic Acid (1 fl oz) | Overnight Moisturizer, Peptides & Squalane, Reduces Fine Lines & Firms Skin, Anti-Aging Formula, For All Skin Types",
-        "impressions": 1720,
+        "impressions": 1567,
         "clicks": 2,
         "spend": 3.19,
         "sales": 0.0,
         "purchases": 0,
         "acos": null,
-        "ctr": 0.0012,
+        "ctr": 0.0013,
         "cpc": 1.595,
         "cvr": 0.0
       }
@@ -5372,42 +5328,42 @@
   "placementInsights": [
     {
       "placement": "Top of Search",
-      "impressions": 13711,
+      "impressions": 13655,
       "clicks": 95,
-      "spend": 413.02,
-      "sales": 376.74,
-      "purchases": 8,
-      "acos": 109.63,
-      "ctr": 0.0069,
-      "cpc": 4.3476,
-      "cvr": 0.0842,
-      "spendShare": 67.1
+      "spend": 408.64,
+      "sales": 416.73,
+      "purchases": 9,
+      "acos": 98.06,
+      "ctr": 0.007,
+      "cpc": 4.3015,
+      "cvr": 0.0947,
+      "spendShare": 66.6
     },
     {
       "placement": "Rest of Search",
-      "impressions": 31272,
-      "clicks": 70,
-      "spend": 155.15,
+      "impressions": 31331,
+      "clicks": 71,
+      "spend": 158.36,
       "sales": 543.88,
       "purchases": 9,
-      "acos": 28.53,
-      "ctr": 0.0022,
-      "cpc": 2.2164,
-      "cvr": 0.1286,
-      "spendShare": 25.2
+      "acos": 29.12,
+      "ctr": 0.0023,
+      "cpc": 2.2304,
+      "cvr": 0.1268,
+      "spendShare": 25.8
     },
     {
       "placement": "Product Pages",
-      "impressions": 55997,
-      "clicks": 25,
-      "spend": 47.61,
+      "impressions": 53690,
+      "clicks": 24,
+      "spend": 46.34,
       "sales": 0.0,
       "purchases": 0,
       "acos": null,
       "ctr": 0.0004,
-      "cpc": 1.9044,
+      "cpc": 1.9308,
       "cvr": 0.0,
-      "spendShare": 7.7
+      "spendShare": 7.6
     }
   ]
 }
