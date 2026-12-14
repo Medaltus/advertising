@@ -1,29 +1,19 @@
 {
-  "fetched_at": "2026-12-13T21:10:06Z",
+  "fetched_at": "2026-12-14T05:20:36Z",
   "lookback_days": 31,
   "currency": "USD",
   "summary": {
-    "impressions": 697881,
-    "clicks": 4663,
-    "spend": 11917.88,
-    "sales": 26079.91,
-    "conversions": 249,
+    "impressions": 705626,
+    "clicks": 4748,
+    "spend": 12153.11,
+    "sales": 26766.76,
+    "conversions": 256,
     "ctr": 0.0067,
-    "cpc": 2.5558,
-    "acos": 45.7,
-    "roas": 2.19
+    "cpc": 2.5596,
+    "acos": 45.4,
+    "roas": 2.2
   },
   "timeline": [
-    {
-      "date": "2026-11-12",
-      "impressions": 7662,
-      "clicks": 49,
-      "spend": 88.2,
-      "sales": 0.0,
-      "conversions": 0.0,
-      "acos": null,
-      "roas": 0.0
-    },
     {
       "date": "2026-11-13",
       "impressions": 7384,
@@ -99,9 +89,9 @@
       "impressions": 25705,
       "clicks": 174,
       "spend": 417.95,
-      "sales": 317.51,
+      "sales": 318.18,
       "conversions": 3.0,
-      "acos": 131.63,
+      "acos": 131.36,
       "roas": 0.76
     },
     {
@@ -239,9 +229,9 @@
       "impressions": 25195,
       "clicks": 154,
       "spend": 460.08,
-      "sales": 819.54,
+      "sales": 820.21,
       "conversions": 5.3,
-      "acos": 56.14,
+      "acos": 56.09,
       "roas": 1.78
     },
     {
@@ -279,9 +269,9 @@
       "impressions": 17220,
       "clicks": 150,
       "spend": 298.62,
-      "sales": 630.19,
+      "sales": 630.86,
       "conversions": 7.0,
-      "acos": 47.39,
+      "acos": 47.34,
       "roas": 2.11
     },
     {
@@ -323,6 +313,16 @@
       "conversions": 6.5,
       "acos": 47.41,
       "roas": 2.11
+    },
+    {
+      "date": "2026-12-13",
+      "impressions": 15407,
+      "clicks": 134,
+      "spend": 323.43,
+      "sales": 684.84,
+      "conversions": 7.0,
+      "acos": 47.23,
+      "roas": 2.12
     }
   ],
   "daily_history": [
@@ -731,8 +731,8 @@
       "impressions": 25705,
       "clicks": 174,
       "spend": 417.95,
-      "sales": 317.51,
-      "conversions": 3.0
+      "sales": 318.18,
+      "conversions": 3.01
     },
     {
       "date": "2026-11-21",
@@ -843,8 +843,8 @@
       "impressions": 25195,
       "clicks": 154,
       "spend": 460.08,
-      "sales": 819.54,
-      "conversions": 5.31
+      "sales": 820.21,
+      "conversions": 5.32
     },
     {
       "date": "2026-12-05",
@@ -875,8 +875,8 @@
       "impressions": 17220,
       "clicks": 150,
       "spend": 298.62,
-      "sales": 630.19,
-      "conversions": 6.97
+      "sales": 630.86,
+      "conversions": 6.98
     },
     {
       "date": "2026-12-09",
@@ -909,38 +909,46 @@
       "spend": 415.91,
       "sales": 877.19,
       "conversions": 6.51
+    },
+    {
+      "date": "2026-12-13",
+      "impressions": 15407,
+      "clicks": 134,
+      "spend": 323.43,
+      "sales": 684.84,
+      "conversions": 6.97
     }
   ],
   "history_range": {
     "since": "2026-10-01",
-    "until": "2026-12-12"
+    "until": "2026-12-13"
   },
   "campaigns": [
     {
       "id": "18209518057",
       "name": "PMax: Skinuva Smart Shopping",
       "type": "PERFORMANCE_MAX",
-      "impressions": 530524,
-      "clicks": 1954,
-      "spend": 5601.32,
-      "sales": 8673.81,
-      "conversions": 96.75221099999999,
-      "cpc": 2.8666,
-      "acos": 64.58,
-      "roas": 1.55
+      "impressions": 541983,
+      "clicks": 1989,
+      "spend": 5675.06,
+      "sales": 8733.82,
+      "conversions": 97.75221099999999,
+      "cpc": 2.8532,
+      "acos": 64.98,
+      "roas": 1.54
     },
     {
       "id": "11862717746",
       "name": "Search Campaign-Skinuva Website Traffic",
       "type": "SEARCH",
-      "impressions": 46697,
-      "clicks": 1647,
-      "spend": 4203.35,
-      "sales": 11233.15,
-      "conversions": 96.0,
-      "cpc": 2.5521,
-      "acos": 37.42,
-      "roas": 2.67
+      "impressions": 48009,
+      "clicks": 1689,
+      "spend": 4309.99,
+      "sales": 11754.99,
+      "conversions": 101.0,
+      "cpc": 2.5518,
+      "acos": 36.67,
+      "roas": 2.73
     },
     {
       "id": "24018309787",
@@ -959,14 +967,14 @@
       "id": "21401554549",
       "name": "Skinuva Stretch Mark Search Campaign",
       "type": "SEARCH",
-      "impressions": 4347,
-      "clicks": 206,
-      "spend": 798.58,
-      "sales": 3190.5,
-      "conversions": 25.333334,
-      "cpc": 3.8766,
-      "acos": 25.03,
-      "roas": 4.0
+      "impressions": 4890,
+      "clicks": 228,
+      "spend": 873.03,
+      "sales": 3295.5,
+      "conversions": 26.333334,
+      "cpc": 3.8291,
+      "acos": 26.49,
+      "roas": 3.77
     },
     {
       "id": "24085322763",
@@ -985,40 +993,40 @@
       "id": "23944321916",
       "name": "PMax: Skinuva Smart Shopping CANADA",
       "type": "PERFORMANCE_MAX",
-      "impressions": 74922,
-      "clicks": 565,
-      "spend": 710.58,
+      "impressions": 75652,
+      "clicks": 577,
+      "spend": 725.16,
       "sales": 1525.38,
       "conversions": 13.0,
-      "cpc": 1.2577,
-      "acos": 46.58,
-      "roas": 2.15
+      "cpc": 1.2568,
+      "acos": 47.54,
+      "roas": 2.1
     },
     {
       "id": "23939195988",
       "name": "PMax: Skinuva Smart Shopping EUROPE",
       "type": "PERFORMANCE_MAX",
-      "impressions": 79531,
-      "clicks": 534,
-      "spend": 571.9,
+      "impressions": 80116,
+      "clicks": 535,
+      "spend": 572.45,
       "sales": 1539.55,
       "conversions": 12.0,
-      "cpc": 1.071,
-      "acos": 37.15,
+      "cpc": 1.07,
+      "acos": 37.18,
       "roas": 2.69
     },
     {
       "id": "24022316578",
       "name": "PMax: Skinuva Smart Shopping UK",
       "type": "PERFORMANCE_MAX",
-      "impressions": 50730,
-      "clicks": 257,
-      "spend": 368.65,
+      "impressions": 50977,
+      "clicks": 259,
+      "spend": 373.56,
       "sales": 723.06,
       "conversions": 7.0,
-      "cpc": 1.4344,
-      "acos": 50.98,
-      "roas": 1.96
+      "cpc": 1.4423,
+      "acos": 51.66,
+      "roas": 1.94
     },
     {
       "id": "24364995013",
@@ -1037,27 +1045,27 @@
       "id": "21466459569",
       "name": "Skinuva Bruise Topical Leads",
       "type": "SEARCH",
-      "impressions": 3574,
-      "clicks": 101,
-      "spend": 207.36,
+      "impressions": 3874,
+      "clicks": 112,
+      "spend": 229.39,
       "sales": 842.61,
       "conversions": 7.682007,
-      "cpc": 2.0531,
-      "acos": 24.61,
-      "roas": 4.06
+      "cpc": 2.0481,
+      "acos": 27.22,
+      "roas": 3.67
     },
     {
       "id": "21719229797",
       "name": "Skinuva Brite Search Campaign",
       "type": "SEARCH",
-      "impressions": 1798,
-      "clicks": 84,
-      "spend": 140.83,
+      "impressions": 1936,
+      "clicks": 90,
+      "spend": 160.56,
       "sales": 330.6,
       "conversions": 5.232448,
-      "cpc": 1.6765,
-      "acos": 42.6,
-      "roas": 2.35
+      "cpc": 1.784,
+      "acos": 48.57,
+      "roas": 2.06
     },
     {
       "id": "24009005685",
@@ -1089,116 +1097,17 @@
       "id": "21714470857",
       "name": "Skinuva Bruise Search Campaign",
       "type": "SEARCH",
-      "impressions": 220,
-      "clicks": 20,
-      "spend": 48.59,
+      "impressions": 313,
+      "clicks": 23,
+      "spend": 55.39,
       "sales": 0.0,
       "conversions": 0.0,
-      "cpc": 2.4295,
+      "cpc": 2.4083,
       "acos": null,
       "roas": 0.0
     }
   ],
   "campaigns_daily": [
-    {
-      "date": "2026-11-12",
-      "id": "21401554549",
-      "name": "Skinuva Stretch Mark Search Campaign",
-      "type": "SEARCH",
-      "impressions": 6,
-      "clicks": 0,
-      "spend": 0.0,
-      "sales": 0.0,
-      "conversions": 0.0
-    },
-    {
-      "date": "2026-11-12",
-      "id": "21719229797",
-      "name": "Skinuva Brite Search Campaign",
-      "type": "SEARCH",
-      "impressions": 3,
-      "clicks": 2,
-      "spend": 0.59,
-      "sales": 0.0,
-      "conversions": 0.0
-    },
-    {
-      "date": "2026-11-12",
-      "id": "23939195988",
-      "name": "PMax: Skinuva Smart Shopping EUROPE",
-      "type": "PERFORMANCE_MAX",
-      "impressions": 2165,
-      "clicks": 12,
-      "spend": 6.53,
-      "sales": 0.0,
-      "conversions": 0.0
-    },
-    {
-      "date": "2026-11-12",
-      "id": "23944321916",
-      "name": "PMax: Skinuva Smart Shopping CANADA",
-      "type": "PERFORMANCE_MAX",
-      "impressions": 1167,
-      "clicks": 9,
-      "spend": 9.89,
-      "sales": 0.0,
-      "conversions": 0.0
-    },
-    {
-      "date": "2026-11-12",
-      "id": "24009005685",
-      "name": "Skinuva Bruise Topical Leads - Non-Branded",
-      "type": "SEARCH",
-      "impressions": 84,
-      "clicks": 5,
-      "spend": 12.35,
-      "sales": 0.0,
-      "conversions": 0.0
-    },
-    {
-      "date": "2026-11-12",
-      "id": "24022316578",
-      "name": "PMax: Skinuva Smart Shopping UK",
-      "type": "PERFORMANCE_MAX",
-      "impressions": 1222,
-      "clicks": 3,
-      "spend": 7.93,
-      "sales": 0.0,
-      "conversions": 0.0
-    },
-    {
-      "date": "2026-11-12",
-      "id": "24085322763",
-      "name": "Skinuva Scar/Scar+ - Search Campaign - Sales Objective - Non-Branded KW - BROAD HARVESTING v3 US",
-      "type": "SEARCH",
-      "impressions": 409,
-      "clicks": 5,
-      "spend": 20.06,
-      "sales": 0.0,
-      "conversions": 0.0
-    },
-    {
-      "date": "2026-11-12",
-      "id": "24364995013",
-      "name": "PMax: Skinuva - Branded US",
-      "type": "PERFORMANCE_MAX",
-      "impressions": 801,
-      "clicks": 6,
-      "spend": 7.56,
-      "sales": 0.0,
-      "conversions": 0.0
-    },
-    {
-      "date": "2026-11-12",
-      "id": "24462356083",
-      "name": "PMax: Skinuva - Non-Branded US #2",
-      "type": "PERFORMANCE_MAX",
-      "impressions": 1805,
-      "clicks": 7,
-      "spend": 23.29,
-      "sales": 0.0,
-      "conversions": 0.0
-    },
     {
       "date": "2026-11-13",
       "id": "21401554549",
@@ -1922,8 +1831,8 @@
       "impressions": 19974,
       "clicks": 80,
       "spend": 237.2,
-      "sales": 210.0,
-      "conversions": 2.0
+      "sales": 210.67,
+      "conversions": 2.01
     },
     {
       "date": "2026-11-20",
@@ -3220,8 +3129,8 @@
       "impressions": 20293,
       "clicks": 63,
       "spend": 182.48,
-      "sales": 180.39,
-      "conversions": 2.39
+      "sales": 181.06,
+      "conversions": 2.4
     },
     {
       "date": "2026-12-04",
@@ -3616,8 +3525,8 @@
       "impressions": 12704,
       "clicks": 57,
       "spend": 81.45,
-      "sales": 117.4,
-      "conversions": 0.97
+      "sales": 118.07,
+      "conversions": 0.98
     },
     {
       "date": "2026-12-08",
@@ -4091,6 +4000,105 @@
       "spend": 4.86,
       "sales": 0.0,
       "conversions": 0.0
+    },
+    {
+      "date": "2026-12-13",
+      "id": "11862717746",
+      "name": "Search Campaign-Skinuva Website Traffic",
+      "type": "SEARCH",
+      "impressions": 1312,
+      "clicks": 42,
+      "spend": 106.64,
+      "sales": 521.84,
+      "conversions": 5.0
+    },
+    {
+      "date": "2026-12-13",
+      "id": "18209518057",
+      "name": "PMax: Skinuva Smart Shopping",
+      "type": "PERFORMANCE_MAX",
+      "impressions": 11459,
+      "clicks": 35,
+      "spend": 73.74,
+      "sales": 58.0,
+      "conversions": 0.97
+    },
+    {
+      "date": "2026-12-13",
+      "id": "21401554549",
+      "name": "Skinuva Stretch Mark Search Campaign",
+      "type": "SEARCH",
+      "impressions": 543,
+      "clicks": 22,
+      "spend": 74.45,
+      "sales": 105.0,
+      "conversions": 1.0
+    },
+    {
+      "date": "2026-12-13",
+      "id": "21466459569",
+      "name": "Skinuva Bruise Topical Leads",
+      "type": "SEARCH",
+      "impressions": 300,
+      "clicks": 11,
+      "spend": 22.03,
+      "sales": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "date": "2026-12-13",
+      "id": "21714470857",
+      "name": "Skinuva Bruise Search Campaign",
+      "type": "SEARCH",
+      "impressions": 93,
+      "clicks": 3,
+      "spend": 6.8,
+      "sales": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "date": "2026-12-13",
+      "id": "21719229797",
+      "name": "Skinuva Brite Search Campaign",
+      "type": "SEARCH",
+      "impressions": 138,
+      "clicks": 6,
+      "spend": 19.73,
+      "sales": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "date": "2026-12-13",
+      "id": "23939195988",
+      "name": "PMax: Skinuva Smart Shopping EUROPE",
+      "type": "PERFORMANCE_MAX",
+      "impressions": 585,
+      "clicks": 1,
+      "spend": 0.55,
+      "sales": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "date": "2026-12-13",
+      "id": "23944321916",
+      "name": "PMax: Skinuva Smart Shopping CANADA",
+      "type": "PERFORMANCE_MAX",
+      "impressions": 730,
+      "clicks": 12,
+      "spend": 14.58,
+      "sales": 0.0,
+      "conversions": 0.0
+    },
+    {
+      "date": "2026-12-13",
+      "id": "24022316578",
+      "name": "PMax: Skinuva Smart Shopping UK",
+      "type": "PERFORMANCE_MAX",
+      "impressions": 247,
+      "clicks": 2,
+      "spend": 4.91,
+      "sales": 0.0,
+      "conversions": 0.0
     }
   ],
   "pacing": [
@@ -4099,24 +4107,24 @@
       "name": "PMax: Skinuva Smart Shopping",
       "state": "enabled",
       "dailyBudget": 215.0,
-      "recentSpend": 180.69,
-      "pacingPct": 84.0
+      "recentSpend": 183.07,
+      "pacingPct": 85.1
     },
     {
       "id": "11862717746",
       "name": "Search Campaign-Skinuva Website Traffic",
       "state": "enabled",
       "dailyBudget": 150.0,
-      "recentSpend": 135.59,
-      "pacingPct": 90.4
+      "recentSpend": 139.03,
+      "pacingPct": 92.7
     },
     {
       "id": "21401554549",
       "name": "Skinuva Stretch Mark Search Campaign",
       "state": "enabled",
       "dailyBudget": 75.0,
-      "recentSpend": 25.76,
-      "pacingPct": 34.3
+      "recentSpend": 28.16,
+      "pacingPct": 37.5
     },
     {
       "id": "24018309787",
@@ -4147,24 +4155,24 @@
       "name": "Skinuva Bruise Topical Leads",
       "state": "enabled",
       "dailyBudget": 20.0,
-      "recentSpend": 6.69,
-      "pacingPct": 33.4
+      "recentSpend": 7.4,
+      "pacingPct": 37.0
     },
     {
       "id": "23939195988",
       "name": "PMax: Skinuva Smart Shopping EUROPE",
       "state": "enabled",
       "dailyBudget": 10.0,
-      "recentSpend": 18.45,
-      "pacingPct": 184.5
+      "recentSpend": 18.47,
+      "pacingPct": 184.7
     },
     {
       "id": "23944321916",
       "name": "PMax: Skinuva Smart Shopping CANADA",
       "state": "enabled",
       "dailyBudget": 10.0,
-      "recentSpend": 22.92,
-      "pacingPct": 229.2
+      "recentSpend": 23.39,
+      "pacingPct": 233.9
     },
     {
       "id": "24009005685",
@@ -4179,16 +4187,16 @@
       "name": "Skinuva Brite Search Campaign",
       "state": "enabled",
       "dailyBudget": 10.0,
-      "recentSpend": 4.54,
-      "pacingPct": 45.4
+      "recentSpend": 5.18,
+      "pacingPct": 51.8
     },
     {
       "id": "21714470857",
       "name": "Skinuva Bruise Search Campaign",
       "state": "enabled",
       "dailyBudget": 10.0,
-      "recentSpend": 1.57,
-      "pacingPct": 15.7
+      "recentSpend": 1.79,
+      "pacingPct": 17.9
     },
     {
       "id": "24364995013",
@@ -4203,364 +4211,364 @@
       "name": "PMax: Skinuva Smart Shopping UK",
       "state": "enabled",
       "dailyBudget": 5.0,
-      "recentSpend": 11.89,
-      "pacingPct": 237.8
+      "recentSpend": 12.05,
+      "pacingPct": 241.0
     }
   ],
   "geo_by_state": [
     {
       "state": "California",
-      "impressions": 129252,
-      "clicks": 764,
-      "spend": 2570.21,
-      "conversions": 58.9
+      "impressions": 131189,
+      "clicks": 775,
+      "spend": 2608.57,
+      "conversions": 60.9
     },
     {
       "state": "Florida",
-      "impressions": 92059,
-      "clicks": 635,
-      "spend": 1915.23,
-      "conversions": 42.0
+      "impressions": 93418,
+      "clicks": 647,
+      "spend": 1941.28,
+      "conversions": 43.0
     },
     {
       "state": "New York",
-      "impressions": 71049,
-      "clicks": 371,
-      "spend": 1199.96,
+      "impressions": 72205,
+      "clicks": 376,
+      "spend": 1214.59,
       "conversions": 30.0
     },
     {
       "state": "Texas",
-      "impressions": 74758,
-      "clicks": 414,
-      "spend": 1052.24,
+      "impressions": 75864,
+      "clicks": 421,
+      "spend": 1065.36,
       "conversions": 19.0
     },
     {
       "state": "New Jersey",
-      "impressions": 31055,
-      "clicks": 188,
-      "spend": 542.71,
+      "impressions": 31547,
+      "clicks": 191,
+      "spend": 556.69,
       "conversions": 20.0
     },
     {
       "state": "Illinois",
-      "impressions": 30638,
-      "clicks": 163,
-      "spend": 470.78,
+      "impressions": 31020,
+      "clicks": 168,
+      "spend": 497.12,
       "conversions": 12.3
     },
     {
       "state": "Massachusetts",
-      "impressions": 20688,
+      "impressions": 20929,
       "clicks": 115,
       "spend": 412.39,
       "conversions": 4.0
     },
     {
       "state": "Pennsylvania",
-      "impressions": 24153,
-      "clicks": 128,
-      "spend": 368.41,
-      "conversions": 5.0
+      "impressions": 24521,
+      "clicks": 132,
+      "spend": 383.84,
+      "conversions": 6.0
     },
     {
       "state": "North Carolina",
-      "impressions": 24148,
-      "clicks": 130,
-      "spend": 311.15,
+      "impressions": 24494,
+      "clicks": 133,
+      "spend": 325.23,
       "conversions": 9.0
     },
     {
       "state": "Virginia",
-      "impressions": 22280,
-      "clicks": 114,
-      "spend": 298.82,
-      "conversions": 3.0
+      "impressions": 22577,
+      "clicks": 115,
+      "spend": 301.02,
+      "conversions": 4.0
     },
     {
       "state": "Arizona",
-      "impressions": 18192,
+      "impressions": 18421,
       "clicks": 96,
       "spend": 271.07,
       "conversions": 1.0
     },
     {
       "state": "Tennessee",
-      "impressions": 16014,
-      "clicks": 88,
-      "spend": 263.6,
+      "impressions": 16219,
+      "clicks": 89,
+      "spend": 268.43,
       "conversions": 10.0
     },
     {
-      "state": "Connecticut",
-      "impressions": 11278,
-      "clicks": 82,
-      "spend": 255.2,
-      "conversions": 6.0
-    },
-    {
       "state": "Ohio",
-      "impressions": 18068,
-      "clicks": 92,
-      "spend": 250.77,
+      "impressions": 18487,
+      "clicks": 96,
+      "spend": 259.04,
       "conversions": 3.0
     },
     {
+      "state": "Connecticut",
+      "impressions": 11513,
+      "clicks": 82,
+      "spend": 255.21,
+      "conversions": 6.0
+    },
+    {
       "state": "Colorado",
-      "impressions": 18523,
+      "impressions": 18900,
       "clicks": 77,
       "spend": 230.66,
       "conversions": 4.0
     },
     {
       "state": "Georgia",
-      "impressions": 26006,
-      "clicks": 97,
-      "spend": 195.36,
+      "impressions": 26431,
+      "clicks": 101,
+      "spend": 208.46,
       "conversions": 5.0
     },
     {
       "state": "Michigan",
-      "impressions": 16403,
-      "clicks": 66,
-      "spend": 189.07,
+      "impressions": 16640,
+      "clicks": 69,
+      "spend": 195.68,
       "conversions": 5.0
     },
     {
       "state": "Maryland",
-      "impressions": 14711,
-      "clicks": 70,
-      "spend": 187.89,
+      "impressions": 14957,
+      "clicks": 73,
+      "spend": 190.53,
       "conversions": 4.0
     },
     {
       "state": "Washington",
-      "impressions": 19781,
+      "impressions": 20003,
       "clicks": 91,
-      "spend": 178.08,
+      "spend": 178.09,
       "conversions": 5.1
     },
     {
+      "state": "Louisiana",
+      "impressions": 9036,
+      "clicks": 63,
+      "spend": 158.35,
+      "conversions": 5.0
+    },
+    {
       "state": "Minnesota",
-      "impressions": 12192,
+      "impressions": 12385,
       "clicks": 56,
       "spend": 157.88,
       "conversions": 5.0
     },
     {
-      "state": "Louisiana",
-      "impressions": 8910,
-      "clicks": 62,
-      "spend": 156.61,
-      "conversions": 5.0
-    },
-    {
       "state": "Indiana",
-      "impressions": 9875,
-      "clicks": 52,
-      "spend": 144.84,
+      "impressions": 10046,
+      "clicks": 56,
+      "spend": 153.36,
       "conversions": 3.0
     },
     {
       "state": "South Carolina",
-      "impressions": 10883,
-      "clicks": 68,
-      "spend": 144.49,
+      "impressions": 11108,
+      "clicks": 70,
+      "spend": 152.02,
       "conversions": 5.0
     },
     {
       "state": "Kentucky",
-      "impressions": 7087,
+      "impressions": 7180,
       "clicks": 40,
       "spend": 132.53,
       "conversions": 5.0
     },
     {
       "state": "Nevada",
-      "impressions": 9121,
+      "impressions": 9253,
       "clicks": 40,
-      "spend": 132.0,
+      "spend": 132.01,
       "conversions": 1.0
     },
     {
       "state": "Delaware",
-      "impressions": 2276,
+      "impressions": 2304,
       "clicks": 18,
       "spend": 128.85,
       "conversions": 1.0
     },
     {
       "state": "Oklahoma",
-      "impressions": 6913,
-      "clicks": 42,
-      "spend": 109.27,
+      "impressions": 7002,
+      "clicks": 43,
+      "spend": 113.04,
       "conversions": 3.0
     },
     {
       "state": "Idaho",
-      "impressions": 3774,
+      "impressions": 3888,
       "clicks": 31,
       "spend": 104.77,
       "conversions": 6.0
     },
     {
+      "state": "New Mexico",
+      "impressions": 4111,
+      "clicks": 35,
+      "spend": 97.09,
+      "conversions": 2.0
+    },
+    {
       "state": "Utah",
-      "impressions": 6616,
+      "impressions": 6716,
       "clicks": 41,
       "spend": 95.55,
       "conversions": 4.0
     },
     {
+      "state": "Oregon",
+      "impressions": 8755,
+      "clicks": 37,
+      "spend": 95.05,
+      "conversions": 2.0
+    },
+    {
       "state": "Alabama",
-      "impressions": 8835,
+      "impressions": 8929,
       "clicks": 35,
       "spend": 93.9,
       "conversions": 1.0
     },
     {
-      "state": "New Mexico",
-      "impressions": 4069,
+      "state": "Wisconsin",
+      "impressions": 9633,
       "clicks": 33,
-      "spend": 90.63,
-      "conversions": 2.0
+      "spend": 91.51,
+      "conversions": 1.0
     },
     {
       "state": "Arkansas",
-      "impressions": 5281,
+      "impressions": 5331,
       "clicks": 30,
       "spend": 89.53,
       "conversions": 4.0
     },
     {
-      "state": "Wisconsin",
-      "impressions": 9484,
-      "clicks": 32,
-      "spend": 87.85,
-      "conversions": 1.0
-    },
-    {
-      "state": "Oregon",
-      "impressions": 8640,
-      "clicks": 34,
-      "spend": 79.98,
-      "conversions": 2.0
-    },
-    {
       "state": "Hawaii",
-      "impressions": 5190,
-      "clicks": 23,
-      "spend": 63.89,
+      "impressions": 5281,
+      "clicks": 24,
+      "spend": 69.32,
       "conversions": 5.0
     },
     {
+      "state": "Iowa",
+      "impressions": 5023,
+      "clicks": 29,
+      "spend": 64.1,
+      "conversions": 0.7
+    },
+    {
       "state": "Vermont",
-      "impressions": 1213,
+      "impressions": 1232,
       "clicks": 16,
       "spend": 61.93,
       "conversions": 1.0
     },
     {
-      "state": "Iowa",
-      "impressions": 4949,
-      "clicks": 28,
-      "spend": 61.77,
-      "conversions": 0.7
-    },
-    {
       "state": "Rhode Island",
-      "impressions": 2468,
+      "impressions": 2539,
       "clicks": 13,
       "spend": 54.78,
       "conversions": 0.0
     },
     {
       "state": "Missouri",
-      "impressions": 9303,
+      "impressions": 9449,
       "clicks": 27,
-      "spend": 49.99,
+      "spend": 50.0,
       "conversions": 0.0
     },
     {
       "state": "North Dakota",
-      "impressions": 1434,
+      "impressions": 1437,
       "clicks": 8,
       "spend": 44.44,
       "conversions": 0.0
     },
     {
       "state": "New Hampshire",
-      "impressions": 2967,
+      "impressions": 3018,
       "clicks": 16,
       "spend": 39.73,
       "conversions": 1.0
     },
     {
       "state": "Montana",
-      "impressions": 2670,
+      "impressions": 2691,
       "clicks": 12,
       "spend": 37.83,
       "conversions": 1.0
     },
     {
       "state": "Alaska",
-      "impressions": 1576,
+      "impressions": 1581,
       "clicks": 8,
       "spend": 36.71,
       "conversions": 0.0
     },
     {
       "state": "West Virginia",
-      "impressions": 2187,
+      "impressions": 2215,
       "clicks": 11,
       "spend": 32.44,
       "conversions": 1.0
     },
     {
+      "state": "Mississippi",
+      "impressions": 4314,
+      "clicks": 17,
+      "spend": 31.12,
+      "conversions": 0.0
+    },
+    {
       "state": "Maine",
-      "impressions": 2386,
-      "clicks": 12,
-      "spend": 29.02,
+      "impressions": 2413,
+      "clicks": 13,
+      "spend": 29.94,
       "conversions": 1.0
     },
     {
-      "state": "Mississippi",
-      "impressions": 4216,
-      "clicks": 15,
-      "spend": 27.07,
+      "state": "Kansas",
+      "impressions": 4554,
+      "clicks": 19,
+      "spend": 25.3,
       "conversions": 0.0
     },
     {
       "state": "Nebraska",
-      "impressions": 3508,
+      "impressions": 3575,
       "clicks": 16,
       "spend": 23.71,
       "conversions": 0.0
     },
     {
-      "state": "Kansas",
-      "impressions": 4456,
-      "clicks": 16,
-      "spend": 22.87,
-      "conversions": 0.0
-    },
-    {
       "state": "District of Columbia",
-      "impressions": 3239,
-      "clicks": 6,
-      "spend": 20.94,
+      "impressions": 3333,
+      "clicks": 7,
+      "spend": 21.24,
       "conversions": 0.0
     },
     {
       "state": "South Dakota",
-      "impressions": 1536,
+      "impressions": 1556,
       "clicks": 5,
       "spend": 4.5,
       "conversions": 0.0
     },
     {
       "state": "Wyoming",
-      "impressions": 1081,
+      "impressions": 1096,
       "clicks": 1,
       "spend": 4.29,
       "conversions": 0.0
