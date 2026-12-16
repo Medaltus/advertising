@@ -99,6 +99,24 @@ def get_sp_access_token(cfg, refresh_token_key="sp_refresh_token"):
         headers={"Content-Type": "application/x-www-form-urlencoded"},
         timeout=20,
     )
+    # Amazon says WHY it refused, and this used to discard it: the run showed a bare
+    # "401 Unauthorized for url: .../auth/o2/token" and nothing else. The body
+    # distinguishes two failures that need opposite fixes, and guessing between them
+    # cost a full day on 2026-12-16:
+    #   invalid_client  -> the client_secret is wrong for this client_id (re-paste it)
+    #   invalid_grant   -> the refresh_token does not belong to this client_id
+    #                      (re-authorize the app; a new secret will NOT help)
+    # client_id is printed because it is an identifier, not a secret — it travels in
+    # the clear on every request. The secret and the refresh token are never printed,
+    # only their lengths, which is enough to catch a truncated or mis-pasted value.
+    if not resp.ok:
+        print(f"  ✗ LWA token exchange refused: HTTP {resp.status_code}")
+        print(f"    Amazon's reason: {resp.text[:300]}")
+        print(f"    client_id       : {client_id}")
+        print(f"    account         : {refresh_token_key}")
+        print(f"    secret length   : {len(client_secret or '')} chars")
+        print(f"    refresh_token   : {len(cfg.get(refresh_token_key) or '')} chars, "
+              f"starts {str(cfg.get(refresh_token_key))[:5]!r}")
     resp.raise_for_status()
     return resp.json()["access_token"]
 
