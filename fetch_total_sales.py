@@ -816,19 +816,36 @@ def fetch_total_sales(cfg, lookback_days=30):
     # ── Account 2: HighOnLove (if credentials present) ────────────────────────
     if cfg.get("hol_sp_refresh_token") and cfg.get("hol_seller_id"):
         print(f"\n  Fetching HighOnLove Seller Central sales…")
-        # HighOnLove is a single-brand account — all ASINs map directly to it
-        hol_daily, hol_brands = _fetch_one_account(
-            cfg, "hol_sp_refresh_token", start_str, end_str,
-            default_brand="HighOnLove",
-        )
-        # Merge daily totals
-        for date, amount in hol_daily.items():
-            daily_sales[date] = round(daily_sales.get(date, 0) + amount, 2)
-        # Merge brand totals
-        for brand, amount in hol_brands.items():
-            brand_sales[brand] = round(brand_sales.get(brand, 0) + amount, 2)
-        hol_total = round(sum(hol_daily.values()), 2)
-        print(f"  ✓ HighOnLove added: ${hol_total:,.2f} total sales")
+        # A SECONDARY account must never be able to discard the primary one.
+        # On 2026-12-16 the Medaltus account fetched perfectly — $242,205.07 across
+        # 14 brands — and then HighOnLove's separate authorization 403'd, the
+        # exception propagated, and the caller logged "Total sales fetch failed
+        # (TACOS will be unavailable)". A thirteen-brand portfolio's revenue was
+        # thrown away because one single-brand sub-account could not authenticate.
+        # HighOnLove's own figure is simply missing for the period instead, which is
+        # the honest outcome and visible in the brand table.
+        try:
+            # HighOnLove is a single-brand account — all ASINs map directly to it
+            hol_daily, hol_brands = _fetch_one_account(
+                cfg, "hol_sp_refresh_token", start_str, end_str,
+                default_brand="HighOnLove",
+            )
+            # Merge daily totals
+            for date, amount in hol_daily.items():
+                daily_sales[date] = round(daily_sales.get(date, 0) + amount, 2)
+            # Merge brand totals
+            for brand, amount in hol_brands.items():
+                brand_sales[brand] = round(brand_sales.get(brand, 0) + amount, 2)
+            hol_total = round(sum(hol_daily.values()), 2)
+            print(f"  ✓ HighOnLove added: ${hol_total:,.2f} total sales")
+        except Exception as exc:
+            print(f"  ⚠  HighOnLove account failed: {exc}")
+            print(f"  ↩  Keeping the primary account's figures — HighOnLove revenue "
+                  f"will be missing for this period, every other brand is unaffected.")
+            record_integrity_failure(
+                f"HighOnLove Seller Central fetch failed ({str(exc)[:120]}) — its "
+                f"revenue is absent from totals; the HOL account's own authorization "
+                f"needs renewing")
     elif cfg.get("hol_sp_refresh_token") and not cfg.get("hol_seller_id"):
         print(f"  ℹ  hol_sp_refresh_token found but hol_seller_id missing — skipping HOL account")
 
