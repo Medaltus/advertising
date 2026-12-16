@@ -142,6 +142,55 @@ def check_parseable():
     return problems
 
 
+def check_revenue_integrity(now):
+    """
+    Two things that cannot be true of real data, checked on EVERY month including the
+    current one. check_plausibility() deliberately skips the current month and reads an
+    'amazon' sub-key that api_supplement.json does not have, so neither of these was
+    being caught.
+
+    Found 2026-12-16: December's revenue fetch had been failing since early in the
+    month. The fallback path recycled the stored figure while ad spend kept refreshing
+    from the Ads API, so the file changed every run and every freshness check passed.
+    Revenue sat at exactly $32,202.69 for sixteen refreshes, ad sales climbed past it,
+    and the dashboard showed 47.1% TACOS against a true figure nearer 12%. Budget
+    decisions were being made off it.
+    """
+    problems = []
+    p = Path('data/api_supplement.json')
+    if not p.exists():
+        return problems
+    try:
+        data = json.loads(p.read_text())
+    except Exception:
+        return problems   # check_parseable already reports this
+
+    for mk, e in data.items():
+        if not isinstance(e, dict):
+            continue
+        spend = e.get('spend') or 0
+        ads   = e.get('adSales') or 0
+        ts    = e.get('totalSales')
+
+        # 1. Ad sales can never exceed total sales. Ad sales are a SUBSET of revenue.
+        #    1% tolerance for rounding and for Amazon restating one side before the other.
+        if isinstance(ts, (int, float)) and ts > 0 and ads > ts * 1.01:
+            problems.append(
+                f'Medaltus supplement {mk}: ad sales ${ads:,.2f} exceed total sales '
+                f'${ts:,.2f} — impossible; revenue is under-collected, and any TACOS '
+                f'from it is wrong')
+
+        # 2. Revenue that has not been re-measured while spend keeps moving.
+        if e.get('totalSalesStale') and _is_current_or_future(mk, now):
+            asof = e.get('totalSalesAsOf') or 'unknown'
+            problems.append(
+                f'Medaltus supplement {mk}: revenue is a RECYCLED value last measured '
+                f'{asof} — the SP-API fetch is failing. Spend is still updating, so '
+                f'TACOS is being computed against stale revenue and will drift upward')
+
+    return problems
+
+
 def check_plausibility(now):
     """
     Returns a list of human-readable problems. Empty means every value looks possible.
@@ -520,7 +569,7 @@ def main():
     # The whole reason this section exists: a wrong-but-fresh number used to pass.
     # Parseability first: an unparseable file makes every other check meaningless, and
     # it is the failure mode that actually reached production.
-    implausible = check_parseable() + check_plausibility(now)
+    implausible = check_parseable() + check_plausibility(now) + check_revenue_integrity(now)
     print()
     if implausible:
         print(f"  {len(implausible)} implausible value(s):")

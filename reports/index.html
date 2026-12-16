@@ -1938,6 +1938,13 @@ function render() {
   // Works for the portfolio and for a single brand, because generate_supplement.py
   // writes `refunds`/`netTotalSales` at both levels. Null refunds means UNKNOWN, not
   // zero — in that case the card falls back to gross rather than implying no returns.
+  // Revenue sanity gate. Ad sales are a SUBSET of total sales, so ad sales exceeding
+  // revenue means revenue is under-collected and every figure derived from it is wrong.
+  // December 2026 shipped 47.1% TACOS for two weeks this way — the revenue fetch had
+  // been failing and recycling a stale figure while spend kept climbing. A number that
+  // confident is worse than no number, because budgets get set from it.
+  const _revBroken = (bdata.totalSales != null && bdata.totalSales > 0
+                      && (bdata.adSales || 0) > bdata.totalSales * 1.01);
   const _refKpi  = bdata.refunds != null ? bdata.refunds : null;
   const _pRefKpi = (prevBdata && prevBdata.refunds != null) ? prevBdata.refunds : null;
   const _netTotKpi = (bdata.totalSales != null && _refKpi != null)
@@ -1972,7 +1979,10 @@ function render() {
     // shown is the revenue TACOS is actually computed against.
     // Falls back to gross when refunds are unknown — same rule as TACOS, since null
     // refunds means UNMEASURED, not zero returns.
-    (_netTotKpi != null
+    (_revBroken
+      ? { l: 'Total Sales', v: '—',
+          sub: 'under-collected — ad sales exceed revenue', warn: true }
+    : _netTotKpi != null
       ? { l: 'Total Sales', v: fmt(_netTotKpi),
           pf: _pNetTotKpi != null ? fmt(_pNetTotKpi) : null,
           mm: (!ip && _pNetTotKpi != null) ? momPct(_netTotKpi, _pNetTotKpi) : null,
@@ -1989,7 +1999,10 @@ function render() {
     // net figure — but ff/ffm/fmm are supplied explicitly, because the k:'tacos'
     // branch is what normally builds the forecast block, and dropping it would leave
     // this one card visibly stripped of the forecast every other card has.
-    (_netTacosKpi != null
+    (_revBroken
+      ? { l: 'TACOS', v: '—',
+          sub: 'revenue incomplete — TACOS not reliable', warn: true }
+    : _netTacosKpi != null
       ? { l: 'TACOS', v: pct(_netTacosKpi),
           pf: _pNetTacosKpi != null ? pct(_pNetTacosKpi) : null,
           mm: (!ip && _pNetTacosKpi != null) ? momPct(_netTacosKpi, _pNetTacosKpi) : null,

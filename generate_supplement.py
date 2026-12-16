@@ -30,7 +30,7 @@ import unicodedata   # accent-stripping for branded search-term detection
 REFETCH_COLLAPSE_FLOOR = 0.5
 from pathlib import Path
 from collections import defaultdict
-from datetime import datetime, date, timedelta
+from datetime import datetime, date, timedelta, timezone
 
 MONTH_NAMES = [
     'January', 'February', 'March', 'April', 'May', 'June',
@@ -534,6 +534,12 @@ def enrich_with_sp_sales(supplement: dict, cfg: dict, existing: dict = None) -> 
                       f"${prev_entry['totalSales']:,.2f} (SP-API fetch failed — not overwriting with null)")
                 entry['totalSales'] = prev_entry.get('totalSales')
                 entry['tacos']      = prev_entry.get('tacos')
+                # Carry the ORIGINAL measurement time forward, and say plainly that
+                # this figure is recycled. Without these two fields the fallback is
+                # indistinguishable from a successful fetch that returned the same
+                # number, which is exactly how this went unnoticed for two weeks.
+                entry['totalSalesAsOf'] = prev_entry.get('totalSalesAsOf')
+                entry['totalSalesStale'] = True
                 for b in entry['brands']:
                     pb = prev_brands.get(b['name'])
                     if pb:
@@ -584,6 +590,15 @@ def enrich_with_sp_sales(supplement: dict, cfg: dict, existing: dict = None) -> 
         t_total = sum(b['totalSales'] or 0 for b in entry['brands'])
         entry['totalSales'] = round(t_total, 2) if t_total else None
         entry['tacos']      = acos_pct(entry['spend'], entry['totalSales'])
+
+        # Record WHEN this month's revenue was actually measured. Ad spend refreshes
+        # from a different API, so a failing revenue fetch does not stop the file
+        # changing — it just recycles the old revenue under a new spend. December 2026
+        # sat at exactly $32,202.69 for sixteen consecutive refreshes while spend went
+        # from $7.4K to $15.2K, and TACOS drifted from 16.6% to 47.1% with nothing
+        # anywhere reporting a problem. This stamp is what makes that detectable.
+        entry['totalSalesAsOf'] = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+        entry.pop('totalSalesStale', None)
 
         apply_refunds_to_entry(entry, mk)
 
