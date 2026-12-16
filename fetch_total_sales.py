@@ -261,6 +261,21 @@ def submit_sales_report(cfg, token, start_date, end_date, marketplace_id):
             return m.group(1)
     if not resp.ok:
         print(f"  Report submission error {resp.status_code}: {resp.text[:300]}")
+        # Name the application. Amazon's 403 says "the LWA secret token you provided
+        # has expired" without saying WHICH credential it means, and this account has
+        # several registered apps whose display names do not match what they are used
+        # for — the Ads pipeline turned out to authenticate as a third app that is not
+        # even listed in the SP-API console. Without the client_id in the log, fixing
+        # this is guesswork: in December 2026 both console apps showed healthy rotation
+        # deadlines of 2027-05-10 while revenue fetches 403'd for two weeks.
+        # client_id is an identifier, not a secret — it is sent in the clear on every
+        # request. The secret is never printed.
+        try:
+            _cid = cfg.get('sp_client_id') or '(no sp_client_id in config)'
+            print(f"  client_id in use: {_cid}")
+            print(f"  (compare against the app IDs in the SP-API Developer Console)")
+        except Exception:
+            pass
         resp.raise_for_status()
     report_id = resp.json()["reportId"]
     print(f"  ✓ Submitted Sales & Traffic report (reportId={report_id})")
