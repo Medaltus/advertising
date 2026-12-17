@@ -957,12 +957,27 @@ def fetch_brand_sales_for_period(cfg, start_str, end_str, include_extra_marketpl
 
     if cfg.get("hol_sp_refresh_token") and cfg.get("hol_seller_id"):
         print(f"  Fetching HighOnLove sales {start_str} → {end_str}…")
-        _, hol_brands = _fetch_one_account(
-            cfg, "hol_sp_refresh_token", start_str, end_str,
-            default_brand="HighOnLove",
-        )
-        for brand, amount in hol_brands.items():
-            brand_sales[brand] = round(brand_sales.get(brand, 0) + amount, 2)
+        # Same rule as fetch_total_sales(): a secondary account cannot be allowed to
+        # discard the primary. This is the SECOND place HighOnLove is fetched, and
+        # missing it on 2026-12-17 meant the guard added to the other one changed
+        # nothing — generate_supplement.py calls THIS function, so December revenue
+        # stayed frozen at $32,202.69 for another day while the US account was
+        # returning $242,205.07 perfectly well.
+        try:
+            _, hol_brands = _fetch_one_account(
+                cfg, "hol_sp_refresh_token", start_str, end_str,
+                default_brand="HighOnLove",
+            )
+            for brand, amount in hol_brands.items():
+                brand_sales[brand] = round(brand_sales.get(brand, 0) + amount, 2)
+        except Exception as exc:
+            print(f"  ⚠  HighOnLove failed for {start_str}..{end_str}: {exc}")
+            print(f"  ↩  Keeping every other brand — HighOnLove revenue is absent "
+                  f"for this period only.")
+            record_integrity_failure(
+                f"HighOnLove brand-sales fetch failed for {start_str}..{end_str} "
+                f"({str(exc)[:100]}) — its revenue is missing from this period; the "
+                f"HOL account's authorization needs renewing")
 
     if include_extra_marketplaces:
         _add_extra_marketplaces(cfg, start_str, end_str, brand_sales)
