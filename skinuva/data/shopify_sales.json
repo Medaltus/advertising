@@ -119,16 +119,16 @@
       "since": "2026-11-01",
       "until": "2026-11-30"
     },
-    "fetched_at": "2026-12-17T19:14:42Z",
+    "fetched_at": "2026-12-18T13:12:49Z",
     "source": "shopifyql-total_sales-by-sales_channel"
   },
   "December 2026": {
-    "total": 23519.37,
+    "total": 25452.78,
     "byChannel": {
-      "Online Store": 21825.6,
+      "Online Store": 23328.82,
       "Draft Orders": 15239.08,
-      "Seal Subscriptions": 1002.13,
-      "Shop": 524.35,
+      "Seal Subscriptions": 1368.34,
+      "Shop": 588.33,
       "TikTok": 167.29
     },
     "excludedChannels": [
@@ -137,9 +137,9 @@
     "excludedTotal": 15239.08,
     "range": {
       "since": "2026-12-01",
-      "until": "2026-12-16"
+      "until": "2026-12-17"
     },
-    "fetched_at": "2026-12-17T19:14:42Z",
+    "fetched_at": "2026-12-18T13:12:49Z",
     "source": "shopifyql-total_sales-by-sales_channel"
   }
 }
