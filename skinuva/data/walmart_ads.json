@@ -370,54 +370,54 @@
   "November 2026": {
     "byBrand": {
       "Cloud Cafe": {
-        "spend": 258.33,
-        "adSales": 90,
-        "orders": 7,
-        "clicks": 358,
-        "impressions": 49625
+        "spend": 275.23,
+        "adSales": 102,
+        "orders": 8,
+        "clicks": 378,
+        "impressions": 53130
       },
       "Skinuva": {
-        "spend": 105.3,
-        "adSales": 0,
-        "orders": 0,
-        "clicks": 41,
-        "impressions": 37444
+        "spend": 119.77,
+        "adSales": 56,
+        "orders": 1,
+        "clicks": 47,
+        "impressions": 45214
       },
       "Just Bjorn": {
         "spend": 115.37,
         "adSales": 25,
         "orders": 1,
         "clicks": 52,
-        "impressions": 17537
+        "impressions": 18189
       }
     },
     "campaigns": {
       "Cloud Cafe": [
         {
           "name": "Cloud Cafe - SP - M - 8.26",
-          "spend": 258.33,
-          "adSales": 90,
-          "orders": 7,
-          "clicks": 358,
-          "impressions": 49625
+          "spend": 275.23,
+          "adSales": 102,
+          "orders": 8,
+          "clicks": 378,
+          "impressions": 53130
         }
       ],
       "Skinuva": [
         {
           "name": "Skinuva - SB - M - video 3.26 v1",
-          "spend": 17.76,
+          "spend": 21.54,
           "adSales": 0,
           "orders": 0,
-          "clicks": 7,
-          "impressions": 3667
+          "clicks": 9,
+          "impressions": 3709
         },
         {
           "name": "Skinuva - SP - Manual - Scar v1 - Non-Branded",
-          "spend": 87.54,
-          "adSales": 0,
-          "orders": 0,
-          "clicks": 34,
-          "impressions": 33777
+          "spend": 98.23,
+          "adSales": 56,
+          "orders": 1,
+          "clicks": 38,
+          "impressions": 41505
         }
       ],
       "Just Bjorn": [
@@ -427,7 +427,7 @@
           "adSales": 25,
           "orders": 1,
           "clicks": 52,
-          "impressions": 17537
+          "impressions": 18189
         }
       ]
     },
@@ -436,8 +436,80 @@
       "until": "2026-11-30"
     },
     "profileId": "224591",
-    "fetched_at": "2026-12-01T13:02:56Z",
+    "fetched_at": "2026-12-18T18:45:23Z",
     "source": "helium10-walmart"
   },
-  "last_checked_at": "2026-12-01T15:10:50Z"
+  "last_checked_at": "2026-12-18T18:45:23Z",
+  "December 2026": {
+    "byBrand": {
+      "Cloud Cafe": {
+        "spend": 165.34,
+        "adSales": 98,
+        "orders": 6,
+        "clicks": 156,
+        "impressions": 27532
+      },
+      "Skinuva": {
+        "spend": 177.08,
+        "adSales": 160,
+        "orders": 2,
+        "clicks": 68,
+        "impressions": 114604
+      },
+      "Just Bjorn": {
+        "spend": 23.33,
+        "adSales": 25,
+        "orders": 1,
+        "clicks": 12,
+        "impressions": 7906
+      }
+    },
+    "campaigns": {
+      "Cloud Cafe": [
+        {
+          "name": "Cloud Cafe - SP - M - 8.26",
+          "spend": 165.34,
+          "adSales": 98,
+          "orders": 6,
+          "clicks": 156,
+          "impressions": 27532
+        }
+      ],
+      "Skinuva": [
+        {
+          "name": "Skinuva - SB - M - video 3.26 v1",
+          "spend": 10.77,
+          "adSales": 0,
+          "orders": 0,
+          "clicks": 5,
+          "impressions": 1660
+        },
+        {
+          "name": "Skinuva - SP - Manual - Scar v1 - Non-Branded",
+          "spend": 166.31,
+          "adSales": 160,
+          "orders": 2,
+          "clicks": 63,
+          "impressions": 112944
+        }
+      ],
+      "Just Bjorn": [
+        {
+          "name": "just bjorn - SP - M - travel",
+          "spend": 23.33,
+          "adSales": 25,
+          "orders": 1,
+          "clicks": 12,
+          "impressions": 7906
+        }
+      ]
+    },
+    "range": {
+      "since": "2026-12-01",
+      "until": "2026-12-17"
+    },
+    "profileId": "224591",
+    "fetched_at": "2026-12-18T18:45:23Z",
+    "source": "helium10-walmart"
+  }
 }
