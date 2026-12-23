@@ -1,7 +1,1999 @@
 {
   "source": "meta-marketing-api",
   "account_id": "act_158641324835379",
-  "note": "Placeholder until META_ACCESS_TOKEN is set. Empty months means the dashboard keeps using the Google Sheet's Meta row.",
-  "months": {},
-  "daily": {}
+  "api_version": "v25.0",
+  "attribution": "Meta-attributed purchase value (account default window) \u2014 not Shopify revenue",
+  "last_checked_at": "2026-12-23T20:01:17Z",
+  "range": {
+    "since": "2026-01-01",
+    "until": "2026-12-22"
+  },
+  "months": {
+    "March 2026": {
+      "spend": 28.23,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 780,
+      "clicks": 31,
+      "campaigns": [
+        {
+          "name": "Scar_Static_A/B_3.26",
+          "spend": 28.23,
+          "adSales": 0.0,
+          "orders": 0.0,
+          "impressions": 780,
+          "clicks": 31
+        }
+      ],
+      "fetched_at": "2026-12-23T20:01:17Z"
+    },
+    "April 2026": {
+      "spend": 205.92,
+      "adSales": 71.42,
+      "orders": 1.0,
+      "impressions": 13066,
+      "clicks": 249,
+      "campaigns": [
+        {
+          "name": "Scar_Static_A/B_3.26",
+          "spend": 146.4,
+          "adSales": 71.42,
+          "orders": 1.0,
+          "impressions": 5251,
+          "clicks": 99
+        },
+        {
+          "name": "Skinuva - Dallas Blitz - 2026",
+          "spend": 59.52,
+          "adSales": 0.0,
+          "orders": 0.0,
+          "impressions": 7815,
+          "clicks": 150
+        }
+      ],
+      "fetched_at": "2026-12-23T20:01:17Z"
+    },
+    "May 2026": {
+      "spend": 219.24,
+      "adSales": 6.66,
+      "orders": 0.0,
+      "impressions": 10487,
+      "clicks": 161,
+      "campaigns": [
+        {
+          "name": "Scar_Static_A/B_3.26",
+          "spend": 141.93,
+          "adSales": 6.66,
+          "orders": 0.0,
+          "impressions": 3481,
+          "clicks": 78
+        },
+        {
+          "name": "Skinuva - Dallas Blitz - 2026",
+          "spend": 47.77,
+          "adSales": 0.0,
+          "orders": 0.0,
+          "impressions": 6478,
+          "clicks": 74
+        },
+        {
+          "name": "Scar.Scar+_Video.Static_5.26",
+          "spend": 29.54,
+          "adSales": 0.0,
+          "orders": 0.0,
+          "impressions": 528,
+          "clicks": 9
+        }
+      ],
+      "fetched_at": "2026-12-23T20:01:17Z"
+    },
+    "June 2026": {
+      "spend": 405.62,
+      "adSales": 1958.7,
+      "orders": 2.0,
+      "impressions": 9625,
+      "clicks": 173,
+      "campaigns": [
+        {
+          "name": "Scar.Scar+_Video.Static_5.26",
+          "spend": 230.65,
+          "adSales": 0.0,
+          "orders": 0.0,
+          "impressions": 5824,
+          "clicks": 100
+        },
+        {
+          "name": "Skinuva - Scar - Instagram - Video Content 6.26",
+          "spend": 174.97,
+          "adSales": 1958.7,
+          "orders": 2.0,
+          "impressions": 3801,
+          "clicks": 73
+        }
+      ],
+      "fetched_at": "2026-12-23T20:01:17Z"
+    },
+    "July 2026": {
+      "spend": 379.85,
+      "adSales": 300.0,
+      "orders": 4.0,
+      "impressions": 11196,
+      "clicks": 227,
+      "campaigns": [
+        {
+          "name": "Skinuva - Scar - Instagram - Video Content 6.26",
+          "spend": 295.36,
+          "adSales": 300.0,
+          "orders": 4.0,
+          "impressions": 8921,
+          "clicks": 185
+        },
+        {
+          "name": "Scar.Scar+_Video.Static_5.26",
+          "spend": 59.67,
+          "adSales": 0.0,
+          "orders": 0.0,
+          "impressions": 1902,
+          "clicks": 39
+        },
+        {
+          "name": "Skinuva - Scar - FB + IG - Video Content 7.26 - 35+ Females",
+          "spend": 12.75,
+          "adSales": 0.0,
+          "orders": 0.0,
+          "impressions": 182,
+          "clicks": 3
+        },
+        {
+          "name": "Skinuva - Scar - FB + IG - Video Content 7.26 - 45-65 Males",
+          "spend": 12.07,
+          "adSales": 0.0,
+          "orders": 0.0,
+          "impressions": 191,
+          "clicks": 0
+        }
+      ],
+      "fetched_at": "2026-12-23T20:01:17Z"
+    },
+    "August 2026": {
+      "spend": 440.85,
+      "adSales": 486.43,
+      "orders": 6.0,
+      "impressions": 14924,
+      "clicks": 201,
+      "campaigns": [
+        {
+          "name": "Skinuva - Scar - FB + IG - Video Content 7.26 - 35+ Females",
+          "spend": 221.82,
+          "adSales": 253.1,
+          "orders": 3.0,
+          "impressions": 7343,
+          "clicks": 95
+        },
+        {
+          "name": "Skinuva - Scar - FB + IG - Video Content 7.26 - 45-65 Males",
+          "spend": 219.03,
+          "adSales": 233.33,
+          "orders": 3.0,
+          "impressions": 7581,
+          "clicks": 106
+        }
+      ],
+      "fetched_at": "2026-12-23T20:01:17Z"
+    },
+    "September 2026": {
+      "spend": 262.73,
+      "adSales": 483.0,
+      "orders": 5.0,
+      "impressions": 9781,
+      "clicks": 101,
+      "campaigns": [
+        {
+          "name": "Skinuva - Scar - FB + IG - Video Content 7.26 - 45-65 Males",
+          "spend": 132.61,
+          "adSales": 130.0,
+          "orders": 1.0,
+          "impressions": 4812,
+          "clicks": 33
+        },
+        {
+          "name": "Skinuva - Scar - FB + IG - Video Content 7.26 - 35+ Females",
+          "spend": 130.12,
+          "adSales": 353.0,
+          "orders": 4.0,
+          "impressions": 4969,
+          "clicks": 68
+        }
+      ],
+      "fetched_at": "2026-12-23T20:01:17Z"
+    },
+    "October 2026": {
+      "spend": 23.81,
+      "adSales": 130.0,
+      "orders": 1.0,
+      "impressions": 736,
+      "clicks": 34,
+      "campaigns": [
+        {
+          "name": "Skinuva - Scar - Static - 10.26",
+          "spend": 23.81,
+          "adSales": 130.0,
+          "orders": 1.0,
+          "impressions": 736,
+          "clicks": 34
+        }
+      ],
+      "fetched_at": "2026-12-23T20:01:17Z"
+    },
+    "November 2026": {
+      "spend": 660.42,
+      "adSales": 1200.82,
+      "orders": 12.0,
+      "impressions": 12560,
+      "clicks": 474,
+      "campaigns": [
+        {
+          "name": "Skinuva - Scar - Static - 10.26",
+          "spend": 336.57,
+          "adSales": 348.0,
+          "orders": 3.0,
+          "impressions": 7231,
+          "clicks": 206
+        },
+        {
+          "name": "Skinuva - Scar - Video - 10.26 - Female - Engaged Shoppers",
+          "spend": 323.85,
+          "adSales": 852.82,
+          "orders": 9.0,
+          "impressions": 5329,
+          "clicks": 268
+        }
+      ],
+      "fetched_at": "2026-12-23T20:01:17Z"
+    },
+    "December 2026": {
+      "spend": 1034.31,
+      "adSales": 3214.87,
+      "orders": 35.0,
+      "impressions": 21646,
+      "clicks": 884,
+      "campaigns": [
+        {
+          "name": "Skinuva - Scar - Video - 10.26 - Female - Engaged Shoppers",
+          "spend": 942.27,
+          "adSales": 3090.67,
+          "orders": 33.0,
+          "impressions": 19309,
+          "clicks": 801
+        },
+        {
+          "name": "Skinuva - Scar - Video - 10.26 - Male",
+          "spend": 48.99,
+          "adSales": 124.2,
+          "orders": 2.0,
+          "impressions": 1408,
+          "clicks": 66
+        },
+        {
+          "name": "Skinuva - Scar - Static - 10.26",
+          "spend": 43.05,
+          "adSales": 0.0,
+          "orders": 0.0,
+          "impressions": 929,
+          "clicks": 17
+        }
+      ],
+      "fetched_at": "2026-12-23T20:01:17Z"
+    }
+  },
+  "daily": {
+    "2026-03-26": {
+      "spend": 4.4,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 135,
+      "clicks": 4
+    },
+    "2026-03-27": {
+      "spend": 5.36,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 150,
+      "clicks": 3
+    },
+    "2026-03-28": {
+      "spend": 3.25,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 90,
+      "clicks": 7
+    },
+    "2026-03-29": {
+      "spend": 6.32,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 157,
+      "clicks": 7
+    },
+    "2026-03-30": {
+      "spend": 5.09,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 161,
+      "clicks": 5
+    },
+    "2026-03-31": {
+      "spend": 3.81,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 87,
+      "clicks": 5
+    },
+    "2026-04-01": {
+      "spend": 5.18,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 124,
+      "clicks": 5
+    },
+    "2026-04-02": {
+      "spend": 5.65,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 163,
+      "clicks": 11
+    },
+    "2026-04-03": {
+      "spend": 4.22,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 157,
+      "clicks": 7
+    },
+    "2026-04-04": {
+      "spend": 4.44,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 214,
+      "clicks": 2
+    },
+    "2026-04-05": {
+      "spend": 5.66,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 233,
+      "clicks": 5
+    },
+    "2026-04-06": {
+      "spend": 4.13,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 126,
+      "clicks": 4
+    },
+    "2026-04-07": {
+      "spend": 0.98,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 31,
+      "clicks": 1
+    },
+    "2026-04-08": {
+      "spend": 1.4,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 191,
+      "clicks": 3
+    },
+    "2026-04-09": {
+      "spend": 6.97,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 580,
+      "clicks": 10
+    },
+    "2026-04-10": {
+      "spend": 9.54,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 1450,
+      "clicks": 17
+    },
+    "2026-04-11": {
+      "spend": 10.93,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 654,
+      "clicks": 10
+    },
+    "2026-04-12": {
+      "spend": 11.21,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 712,
+      "clicks": 10
+    },
+    "2026-04-13": {
+      "spend": 6.12,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 588,
+      "clicks": 14
+    },
+    "2026-04-14": {
+      "spend": 8.45,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 537,
+      "clicks": 11
+    },
+    "2026-04-15": {
+      "spend": 7.64,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 581,
+      "clicks": 7
+    },
+    "2026-04-16": {
+      "spend": 8.44,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 535,
+      "clicks": 13
+    },
+    "2026-04-17": {
+      "spend": 7.63,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 443,
+      "clicks": 17
+    },
+    "2026-04-18": {
+      "spend": 5.3,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 427,
+      "clicks": 12
+    },
+    "2026-04-19": {
+      "spend": 9.57,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 460,
+      "clicks": 6
+    },
+    "2026-04-20": {
+      "spend": 8.05,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 447,
+      "clicks": 4
+    },
+    "2026-04-21": {
+      "spend": 7.97,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 409,
+      "clicks": 9
+    },
+    "2026-04-22": {
+      "spend": 6.68,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 376,
+      "clicks": 10
+    },
+    "2026-04-23": {
+      "spend": 5.95,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 420,
+      "clicks": 4
+    },
+    "2026-04-24": {
+      "spend": 8.48,
+      "adSales": 71.42,
+      "orders": 1.0,
+      "impressions": 434,
+      "clicks": 8
+    },
+    "2026-04-25": {
+      "spend": 7.05,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 533,
+      "clicks": 9
+    },
+    "2026-04-26": {
+      "spend": 9.78,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 660,
+      "clicks": 14
+    },
+    "2026-04-27": {
+      "spend": 8.73,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 526,
+      "clicks": 10
+    },
+    "2026-04-28": {
+      "spend": 7.74,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 356,
+      "clicks": 6
+    },
+    "2026-04-29": {
+      "spend": 5.33,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 368,
+      "clicks": 6
+    },
+    "2026-04-30": {
+      "spend": 6.7,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 331,
+      "clicks": 4
+    },
+    "2026-05-01": {
+      "spend": 7.61,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 408,
+      "clicks": 5
+    },
+    "2026-05-02": {
+      "spend": 6.16,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 379,
+      "clicks": 3
+    },
+    "2026-05-03": {
+      "spend": 9.14,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 484,
+      "clicks": 9
+    },
+    "2026-05-04": {
+      "spend": 9.43,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 432,
+      "clicks": 7
+    },
+    "2026-05-05": {
+      "spend": 9.59,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 451,
+      "clicks": 6
+    },
+    "2026-05-06": {
+      "spend": 8.06,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 483,
+      "clicks": 10
+    },
+    "2026-05-07": {
+      "spend": 6.89,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 419,
+      "clicks": 4
+    },
+    "2026-05-08": {
+      "spend": 4.21,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 408,
+      "clicks": 2
+    },
+    "2026-05-09": {
+      "spend": 3.52,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 353,
+      "clicks": 6
+    },
+    "2026-05-10": {
+      "spend": 10.89,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 495,
+      "clicks": 12
+    },
+    "2026-05-11": {
+      "spend": 8.8,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 505,
+      "clicks": 9
+    },
+    "2026-05-12": {
+      "spend": 9.15,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 439,
+      "clicks": 10
+    },
+    "2026-05-13": {
+      "spend": 6.84,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 476,
+      "clicks": 10
+    },
+    "2026-05-14": {
+      "spend": 6.4,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 424,
+      "clicks": 7
+    },
+    "2026-05-15": {
+      "spend": 5.6,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 372,
+      "clicks": 5
+    },
+    "2026-05-16": {
+      "spend": 4.49,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 480,
+      "clicks": 3
+    },
+    "2026-05-17": {
+      "spend": 10.62,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 639,
+      "clicks": 10
+    },
+    "2026-05-18": {
+      "spend": 10.4,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 595,
+      "clicks": 9
+    },
+    "2026-05-19": {
+      "spend": 7.99,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 474,
+      "clicks": 7
+    },
+    "2026-05-20": {
+      "spend": 6.45,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 260,
+      "clicks": 2
+    },
+    "2026-05-21": {
+      "spend": 4.12,
+      "adSales": 6.66,
+      "orders": 0.0,
+      "impressions": 100,
+      "clicks": 2
+    },
+    "2026-05-22": {
+      "spend": 2.34,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 71,
+      "clicks": 3
+    },
+    "2026-05-23": {
+      "spend": 2.88,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 86,
+      "clicks": 1
+    },
+    "2026-05-24": {
+      "spend": 6.29,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 174,
+      "clicks": 6
+    },
+    "2026-05-25": {
+      "spend": 6.61,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 156,
+      "clicks": 1
+    },
+    "2026-05-26": {
+      "spend": 6.67,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 166,
+      "clicks": 1
+    },
+    "2026-05-27": {
+      "spend": 4.94,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 164,
+      "clicks": 2
+    },
+    "2026-05-28": {
+      "spend": 3.61,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 66,
+      "clicks": 0
+    },
+    "2026-05-29": {
+      "spend": 11.49,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 210,
+      "clicks": 2
+    },
+    "2026-05-30": {
+      "spend": 5.5,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 130,
+      "clicks": 1
+    },
+    "2026-05-31": {
+      "spend": 12.55,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 188,
+      "clicks": 6
+    },
+    "2026-06-01": {
+      "spend": 9.89,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 203,
+      "clicks": 3
+    },
+    "2026-06-02": {
+      "spend": 9.22,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 206,
+      "clicks": 2
+    },
+    "2026-06-03": {
+      "spend": 13.23,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 284,
+      "clicks": 1
+    },
+    "2026-06-04": {
+      "spend": 10.54,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 213,
+      "clicks": 3
+    },
+    "2026-06-05": {
+      "spend": 7.87,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 193,
+      "clicks": 5
+    },
+    "2026-06-06": {
+      "spend": 6.62,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 130,
+      "clicks": 2
+    },
+    "2026-06-07": {
+      "spend": 12.18,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 292,
+      "clicks": 5
+    },
+    "2026-06-08": {
+      "spend": 12.58,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 281,
+      "clicks": 3
+    },
+    "2026-06-09": {
+      "spend": 13.83,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 361,
+      "clicks": 8
+    },
+    "2026-06-10": {
+      "spend": 10.23,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 295,
+      "clicks": 9
+    },
+    "2026-06-11": {
+      "spend": 7.22,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 250,
+      "clicks": 5
+    },
+    "2026-06-12": {
+      "spend": 14.74,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 359,
+      "clicks": 15
+    },
+    "2026-06-13": {
+      "spend": 7.47,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 198,
+      "clicks": 3
+    },
+    "2026-06-14": {
+      "spend": 19.85,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 443,
+      "clicks": 8
+    },
+    "2026-06-15": {
+      "spend": 16.8,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 378,
+      "clicks": 7
+    },
+    "2026-06-16": {
+      "spend": 20.64,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 405,
+      "clicks": 8
+    },
+    "2026-06-17": {
+      "spend": 18.27,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 403,
+      "clicks": 5
+    },
+    "2026-06-18": {
+      "spend": 16.19,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 459,
+      "clicks": 11
+    },
+    "2026-06-19": {
+      "spend": 15.06,
+      "adSales": 38.7,
+      "orders": 1.0,
+      "impressions": 275,
+      "clicks": 4
+    },
+    "2026-06-20": {
+      "spend": 6.18,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 154,
+      "clicks": 1
+    },
+    "2026-06-21": {
+      "spend": 18.95,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 438,
+      "clicks": 6
+    },
+    "2026-06-22": {
+      "spend": 19.08,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 409,
+      "clicks": 11
+    },
+    "2026-06-23": {
+      "spend": 19.2,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 372,
+      "clicks": 7
+    },
+    "2026-06-24": {
+      "spend": 17.11,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 287,
+      "clicks": 2
+    },
+    "2026-06-25": {
+      "spend": 12.11,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 276,
+      "clicks": 5
+    },
+    "2026-06-26": {
+      "spend": 11.1,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 301,
+      "clicks": 6
+    },
+    "2026-06-27": {
+      "spend": 7.04,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 239,
+      "clicks": 2
+    },
+    "2026-06-28": {
+      "spend": 18.82,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 615,
+      "clicks": 9
+    },
+    "2026-06-29": {
+      "spend": 16.52,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 459,
+      "clicks": 9
+    },
+    "2026-06-30": {
+      "spend": 17.08,
+      "adSales": 1920.0,
+      "orders": 1.0,
+      "impressions": 447,
+      "clicks": 8
+    },
+    "2026-07-01": {
+      "spend": 16.49,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 477,
+      "clicks": 8
+    },
+    "2026-07-02": {
+      "spend": 14.38,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 483,
+      "clicks": 5
+    },
+    "2026-07-03": {
+      "spend": 12.51,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 356,
+      "clicks": 8
+    },
+    "2026-07-04": {
+      "spend": 8.75,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 274,
+      "clicks": 5
+    },
+    "2026-07-05": {
+      "spend": 20.68,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 575,
+      "clicks": 14
+    },
+    "2026-07-06": {
+      "spend": 17.55,
+      "adSales": 60.0,
+      "orders": 1.0,
+      "impressions": 513,
+      "clicks": 10
+    },
+    "2026-07-07": {
+      "spend": 19.56,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 734,
+      "clicks": 16
+    },
+    "2026-07-08": {
+      "spend": 17.08,
+      "adSales": 60.0,
+      "orders": 1.0,
+      "impressions": 517,
+      "clicks": 9
+    },
+    "2026-07-09": {
+      "spend": 13.76,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 523,
+      "clicks": 9
+    },
+    "2026-07-10": {
+      "spend": 9.85,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 373,
+      "clicks": 9
+    },
+    "2026-07-11": {
+      "spend": 6.24,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 265,
+      "clicks": 4
+    },
+    "2026-07-12": {
+      "spend": 21.94,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 644,
+      "clicks": 11
+    },
+    "2026-07-13": {
+      "spend": 11.26,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 372,
+      "clicks": 5
+    },
+    "2026-07-14": {
+      "spend": 11.25,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 362,
+      "clicks": 7
+    },
+    "2026-07-15": {
+      "spend": 11.13,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 338,
+      "clicks": 10
+    },
+    "2026-07-16": {
+      "spend": 9.43,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 247,
+      "clicks": 6
+    },
+    "2026-07-17": {
+      "spend": 6.42,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 184,
+      "clicks": 5
+    },
+    "2026-07-18": {
+      "spend": 6.36,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 217,
+      "clicks": 5
+    },
+    "2026-07-19": {
+      "spend": 12.31,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 270,
+      "clicks": 8
+    },
+    "2026-07-20": {
+      "spend": 13.48,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 253,
+      "clicks": 8
+    },
+    "2026-07-21": {
+      "spend": 12.85,
+      "adSales": 120.0,
+      "orders": 1.0,
+      "impressions": 324,
+      "clicks": 6
+    },
+    "2026-07-22": {
+      "spend": 8.86,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 301,
+      "clicks": 5
+    },
+    "2026-07-23": {
+      "spend": 9.37,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 287,
+      "clicks": 5
+    },
+    "2026-07-24": {
+      "spend": 8.2,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 224,
+      "clicks": 2
+    },
+    "2026-07-25": {
+      "spend": 4.76,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 187,
+      "clicks": 6
+    },
+    "2026-07-26": {
+      "spend": 13.78,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 388,
+      "clicks": 8
+    },
+    "2026-07-27": {
+      "spend": 11.52,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 344,
+      "clicks": 16
+    },
+    "2026-07-28": {
+      "spend": 12.22,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 315,
+      "clicks": 9
+    },
+    "2026-07-29": {
+      "spend": 8.62,
+      "adSales": 60.0,
+      "orders": 1.0,
+      "impressions": 324,
+      "clicks": 3
+    },
+    "2026-07-30": {
+      "spend": 4.42,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 152,
+      "clicks": 2
+    },
+    "2026-07-31": {
+      "spend": 24.82,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 373,
+      "clicks": 3
+    },
+    "2026-08-01": {
+      "spend": 8.93,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 275,
+      "clicks": 3
+    },
+    "2026-08-02": {
+      "spend": 29.68,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 458,
+      "clicks": 6
+    },
+    "2026-08-03": {
+      "spend": 22.82,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 600,
+      "clicks": 2
+    },
+    "2026-08-04": {
+      "spend": 23.94,
+      "adSales": 54.0,
+      "orders": 1.0,
+      "impressions": 859,
+      "clicks": 8
+    },
+    "2026-08-05": {
+      "spend": 20.88,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 628,
+      "clicks": 10
+    },
+    "2026-08-06": {
+      "spend": 17.54,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 659,
+      "clicks": 9
+    },
+    "2026-08-07": {
+      "spend": 16.18,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 531,
+      "clicks": 9
+    },
+    "2026-08-08": {
+      "spend": 8.51,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 417,
+      "clicks": 5
+    },
+    "2026-08-09": {
+      "spend": 27.62,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 753,
+      "clicks": 7
+    },
+    "2026-08-10": {
+      "spend": 24.78,
+      "adSales": 67.73,
+      "orders": 1.0,
+      "impressions": 708,
+      "clicks": 7
+    },
+    "2026-08-11": {
+      "spend": 20.0,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 826,
+      "clicks": 9
+    },
+    "2026-08-12": {
+      "spend": 19.96,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 672,
+      "clicks": 19
+    },
+    "2026-08-13": {
+      "spend": 16.14,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 494,
+      "clicks": 11
+    },
+    "2026-08-14": {
+      "spend": 11.47,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 440,
+      "clicks": 4
+    },
+    "2026-08-15": {
+      "spend": 5.27,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 281,
+      "clicks": 3
+    },
+    "2026-08-16": {
+      "spend": 14.38,
+      "adSales": 80.0,
+      "orders": 1.0,
+      "impressions": 513,
+      "clicks": 9
+    },
+    "2026-08-17": {
+      "spend": 12.39,
+      "adSales": 60.0,
+      "orders": 1.0,
+      "impressions": 463,
+      "clicks": 8
+    },
+    "2026-08-18": {
+      "spend": 12.49,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 437,
+      "clicks": 3
+    },
+    "2026-08-19": {
+      "spend": 11.21,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 412,
+      "clicks": 4
+    },
+    "2026-08-20": {
+      "spend": 9.54,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 286,
+      "clicks": 3
+    },
+    "2026-08-21": {
+      "spend": 6.79,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 259,
+      "clicks": 3
+    },
+    "2026-08-22": {
+      "spend": 2.95,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 164,
+      "clicks": 6
+    },
+    "2026-08-23": {
+      "spend": 15.28,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 448,
+      "clicks": 6
+    },
+    "2026-08-24": {
+      "spend": 11.26,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 507,
+      "clicks": 4
+    },
+    "2026-08-25": {
+      "spend": 10.9,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 478,
+      "clicks": 4
+    },
+    "2026-08-26": {
+      "spend": 9.94,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 409,
+      "clicks": 8
+    },
+    "2026-08-27": {
+      "spend": 10.91,
+      "adSales": 85.6,
+      "orders": 1.0,
+      "impressions": 383,
+      "clicks": 5
+    },
+    "2026-08-28": {
+      "spend": 7.57,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 342,
+      "clicks": 8
+    },
+    "2026-08-29": {
+      "spend": 3.92,
+      "adSales": 139.1,
+      "orders": 1.0,
+      "impressions": 215,
+      "clicks": 3
+    },
+    "2026-08-30": {
+      "spend": 15.13,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 529,
+      "clicks": 9
+    },
+    "2026-08-31": {
+      "spend": 12.47,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 478,
+      "clicks": 6
+    },
+    "2026-09-01": {
+      "spend": 14.72,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 479,
+      "clicks": 5
+    },
+    "2026-09-02": {
+      "spend": 10.49,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 394,
+      "clicks": 10
+    },
+    "2026-09-03": {
+      "spend": 7.66,
+      "adSales": 60.0,
+      "orders": 1.0,
+      "impressions": 352,
+      "clicks": 3
+    },
+    "2026-09-04": {
+      "spend": 5.55,
+      "adSales": 60.0,
+      "orders": 1.0,
+      "impressions": 268,
+      "clicks": 9
+    },
+    "2026-09-05": {
+      "spend": 3.66,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 185,
+      "clicks": 1
+    },
+    "2026-09-06": {
+      "spend": 13.84,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 450,
+      "clicks": 2
+    },
+    "2026-09-07": {
+      "spend": 11.0,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 436,
+      "clicks": 4
+    },
+    "2026-09-08": {
+      "spend": 10.84,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 423,
+      "clicks": 7
+    },
+    "2026-09-09": {
+      "spend": 13.47,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 404,
+      "clicks": 2
+    },
+    "2026-09-10": {
+      "spend": 8.96,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 323,
+      "clicks": 2
+    },
+    "2026-09-11": {
+      "spend": 6.86,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 263,
+      "clicks": 2
+    },
+    "2026-09-12": {
+      "spend": 4.39,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 187,
+      "clicks": 0
+    },
+    "2026-09-13": {
+      "spend": 14.49,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 355,
+      "clicks": 3
+    },
+    "2026-09-14": {
+      "spend": 10.35,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 320,
+      "clicks": 1
+    },
+    "2026-09-15": {
+      "spend": 10.88,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 444,
+      "clicks": 4
+    },
+    "2026-09-16": {
+      "spend": 9.96,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 351,
+      "clicks": 2
+    },
+    "2026-09-17": {
+      "spend": 12.54,
+      "adSales": 130.0,
+      "orders": 1.0,
+      "impressions": 553,
+      "clicks": 8
+    },
+    "2026-09-18": {
+      "spend": 7.73,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 416,
+      "clicks": 1
+    },
+    "2026-09-19": {
+      "spend": 3.76,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 210,
+      "clicks": 0
+    },
+    "2026-09-20": {
+      "spend": 13.81,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 583,
+      "clicks": 8
+    },
+    "2026-09-21": {
+      "spend": 11.36,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 432,
+      "clicks": 6
+    },
+    "2026-09-22": {
+      "spend": 7.87,
+      "adSales": 233.0,
+      "orders": 2.0,
+      "impressions": 314,
+      "clicks": 3
+    },
+    "2026-09-23": {
+      "spend": 11.9,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 371,
+      "clicks": 6
+    },
+    "2026-09-24": {
+      "spend": 10.41,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 348,
+      "clicks": 2
+    },
+    "2026-09-25": {
+      "spend": 8.23,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 297,
+      "clicks": 5
+    },
+    "2026-09-26": {
+      "spend": 5.44,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 234,
+      "clicks": 1
+    },
+    "2026-09-27": {
+      "spend": 12.56,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 389,
+      "clicks": 4
+    },
+    "2026-09-28": {
+      "spend": 0.0,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 0,
+      "clicks": 0
+    },
+    "2026-10-27": {
+      "spend": 4.98,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 226,
+      "clicks": 11
+    },
+    "2026-10-28": {
+      "spend": 5.36,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 190,
+      "clicks": 9
+    },
+    "2026-10-29": {
+      "spend": 6.99,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 190,
+      "clicks": 9
+    },
+    "2026-10-30": {
+      "spend": 3.61,
+      "adSales": 130.0,
+      "orders": 1.0,
+      "impressions": 69,
+      "clicks": 3
+    },
+    "2026-10-31": {
+      "spend": 2.87,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 61,
+      "clicks": 2
+    },
+    "2026-11-01": {
+      "spend": 7.68,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 272,
+      "clicks": 16
+    },
+    "2026-11-02": {
+      "spend": 6.2,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 206,
+      "clicks": 7
+    },
+    "2026-11-03": {
+      "spend": 4.68,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 162,
+      "clicks": 3
+    },
+    "2026-11-04": {
+      "spend": 10.26,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 336,
+      "clicks": 13
+    },
+    "2026-11-05": {
+      "spend": 10.61,
+      "adSales": 90.0,
+      "orders": 1.0,
+      "impressions": 382,
+      "clicks": 19
+    },
+    "2026-11-06": {
+      "spend": 9.54,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 347,
+      "clicks": 14
+    },
+    "2026-11-07": {
+      "spend": 4.8,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 159,
+      "clicks": 9
+    },
+    "2026-11-08": {
+      "spend": 14.73,
+      "adSales": 160.5,
+      "orders": 1.0,
+      "impressions": 495,
+      "clicks": 17
+    },
+    "2026-11-09": {
+      "spend": 10.79,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 309,
+      "clicks": 12
+    },
+    "2026-11-10": {
+      "spend": 12.35,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 326,
+      "clicks": 17
+    },
+    "2026-11-11": {
+      "spend": 12.62,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 327,
+      "clicks": 18
+    },
+    "2026-11-12": {
+      "spend": 9.39,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 221,
+      "clicks": 6
+    },
+    "2026-11-13": {
+      "spend": 7.01,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 173,
+      "clicks": 9
+    },
+    "2026-11-14": {
+      "spend": 2.83,
+      "adSales": 130.0,
+      "orders": 1.0,
+      "impressions": 120,
+      "clicks": 8
+    },
+    "2026-11-15": {
+      "spend": 15.34,
+      "adSales": 80.0,
+      "orders": 1.0,
+      "impressions": 373,
+      "clicks": 15
+    },
+    "2026-11-16": {
+      "spend": 25.15,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 579,
+      "clicks": 16
+    },
+    "2026-11-17": {
+      "spend": 25.08,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 506,
+      "clicks": 20
+    },
+    "2026-11-18": {
+      "spend": 20.39,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 409,
+      "clicks": 14
+    },
+    "2026-11-19": {
+      "spend": 22.8,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 489,
+      "clicks": 12
+    },
+    "2026-11-20": {
+      "spend": 19.74,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 369,
+      "clicks": 11
+    },
+    "2026-11-21": {
+      "spend": 8.64,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 221,
+      "clicks": 9
+    },
+    "2026-11-22": {
+      "spend": 30.45,
+      "adSales": 130.0,
+      "orders": 1.0,
+      "impressions": 545,
+      "clicks": 23
+    },
+    "2026-11-23": {
+      "spend": 26.67,
+      "adSales": 80.0,
+      "orders": 1.0,
+      "impressions": 471,
+      "clicks": 9
+    },
+    "2026-11-24": {
+      "spend": 27.37,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 416,
+      "clicks": 16
+    },
+    "2026-11-25": {
+      "spend": 23.68,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 329,
+      "clicks": 15
+    },
+    "2026-11-26": {
+      "spend": 18.62,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 263,
+      "clicks": 10
+    },
+    "2026-11-27": {
+      "spend": 67.42,
+      "adSales": 60.0,
+      "orders": 1.0,
+      "impressions": 832,
+      "clicks": 20
+    },
+    "2026-11-28": {
+      "spend": 43.42,
+      "adSales": 102.72,
+      "orders": 1.0,
+      "impressions": 557,
+      "clicks": 22
+    },
+    "2026-11-29": {
+      "spend": 87.78,
+      "adSales": 115.6,
+      "orders": 2.0,
+      "impressions": 1315,
+      "clicks": 50
+    },
+    "2026-11-30": {
+      "spend": 74.38,
+      "adSales": 252.0,
+      "orders": 2.0,
+      "impressions": 1051,
+      "clicks": 44
+    },
+    "2026-12-01": {
+      "spend": 48.68,
+      "adSales": 117.0,
+      "orders": 1.0,
+      "impressions": 813,
+      "clicks": 41
+    },
+    "2026-12-02": {
+      "spend": 36.27,
+      "adSales": 60.0,
+      "orders": 1.0,
+      "impressions": 678,
+      "clicks": 23
+    },
+    "2026-12-03": {
+      "spend": 31.81,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 621,
+      "clicks": 30
+    },
+    "2026-12-04": {
+      "spend": 43.18,
+      "adSales": 60.0,
+      "orders": 1.0,
+      "impressions": 1010,
+      "clicks": 41
+    },
+    "2026-12-05": {
+      "spend": 32.74,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 710,
+      "clicks": 23
+    },
+    "2026-12-06": {
+      "spend": 52.59,
+      "adSales": 150.0,
+      "orders": 1.0,
+      "impressions": 777,
+      "clicks": 22
+    },
+    "2026-12-07": {
+      "spend": 47.58,
+      "adSales": 80.0,
+      "orders": 1.0,
+      "impressions": 727,
+      "clicks": 30
+    },
+    "2026-12-08": {
+      "spend": 34.5,
+      "adSales": 64.2,
+      "orders": 1.0,
+      "impressions": 580,
+      "clicks": 23
+    },
+    "2026-12-09": {
+      "spend": 42.24,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 728,
+      "clicks": 37
+    },
+    "2026-12-10": {
+      "spend": 46.81,
+      "adSales": 315.0,
+      "orders": 3.0,
+      "impressions": 695,
+      "clicks": 30
+    },
+    "2026-12-11": {
+      "spend": 32.13,
+      "adSales": 220.0,
+      "orders": 1.0,
+      "impressions": 559,
+      "clicks": 18
+    },
+    "2026-12-12": {
+      "spend": 23.49,
+      "adSales": 60.0,
+      "orders": 1.0,
+      "impressions": 483,
+      "clicks": 30
+    },
+    "2026-12-13": {
+      "spend": 53.0,
+      "adSales": 184.8,
+      "orders": 3.0,
+      "impressions": 935,
+      "clicks": 45
+    },
+    "2026-12-14": {
+      "spend": 42.96,
+      "adSales": 120.0,
+      "orders": 2.0,
+      "impressions": 794,
+      "clicks": 34
+    },
+    "2026-12-15": {
+      "spend": 52.22,
+      "adSales": 410.15,
+      "orders": 3.0,
+      "impressions": 1210,
+      "clicks": 48
+    },
+    "2026-12-16": {
+      "spend": 65.07,
+      "adSales": 0.0,
+      "orders": 0.0,
+      "impressions": 1313,
+      "clicks": 58
+    },
+    "2026-12-17": {
+      "spend": 55.94,
+      "adSales": 432.35,
+      "orders": 5.0,
+      "impressions": 1194,
+      "clicks": 54
+    },
+    "2026-12-18": {
+      "spend": 53.46,
+      "adSales": 405.67,
+      "orders": 4.0,
+      "impressions": 1426,
+      "clicks": 47
+    },
+    "2026-12-19": {
+      "spend": 37.56,
+      "adSales": 60.0,
+      "orders": 1.0,
+      "impressions": 898,
+      "clicks": 43
+    },
+    "2026-12-20": {
+      "spend": 70.05,
+      "adSales": 144.2,
+      "orders": 2.0,
+      "impressions": 1740,
+      "clicks": 64
+    },
+    "2026-12-21": {
+      "spend": 67.35,
+      "adSales": 154.5,
+      "orders": 2.0,
+      "impressions": 2017,
+      "clicks": 74
+    },
+    "2026-12-22": {
+      "spend": 64.68,
+      "adSales": 177.0,
+      "orders": 2.0,
+      "impressions": 1738,
+      "clicks": 69
+    }
+  }
 }
