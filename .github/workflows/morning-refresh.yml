@@ -170,6 +170,16 @@ jobs:
       - name: Fetch Skinuva Google Ads data
         run: python3 skinuva/fetch_google_ads.py
 
+      # Meta Marketing API -> skinuva/data/meta_ads.json. Replaces the Sheet's hand-typed
+      # Meta row on the Ozlee dashboard for any month the API returns. continue-on-error
+      # because a Meta failure must never block the rest of the refresh; the script keeps
+      # every stored month when a fetch fails, and skips cleanly if the token isn't set.
+      - name: Fetch Skinuva Meta Ads data
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+        run: python3 skinuva/fetch_meta_ads.py
+        continue-on-error: true
+
       # ── Medaltus Internal Google Ads ─────────────────────────────────────────
       - name: Fetch Medaltus Google Ads data
         run: python3 fetch_medaltus_google_ads.py
@@ -228,6 +238,7 @@ jobs:
             skinuva/data/walmart_revenue.json
             skinuva/data/skinuva_supplement.json
             skinuva/data/google_ads_data.json
+            skinuva/data/meta_ads.json
             skinuva/data/skinuva_monthly.json
             skinuva/data/skinuva_daily_archive.json
             skinuva/data/eraclea_supplement.json
