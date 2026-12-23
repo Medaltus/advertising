@@ -1007,7 +1007,7 @@ body.gpu-idle *, body.gpu-idle *::before, body.gpu-idle *::after {
 const SHEET_ID = '1CITWFOhGXFSyXFE0j-Rze-oNfmmDqHXFUUSHGDeA7UI';
 let SKINUVA_AMAZON=null, GOOGLE_ADS_DATA=null, MANUAL_TOTALS={}, SKINUVA_MONTHLY={}, SKINUVA_DAILY={};
 let SKINUVA_CAMPAIGNS_BY_MONTH={}, ERACLEA_CAMPAIGNS_BY_MONTH={};
-let WALMART_ADS={}, WALMART_REVENUE={};
+let WALMART_ADS={}, WALMART_REVENUE={}, META_ADS={};
 let rangeMode=false, rangeStart=null, rangeEnd=null;
 
 const CHANNEL_COLORS = { Amazon:'#a78bfa', Google:'#4285F4', Walmart:'#0071CE', Meta:'#0668E1', Pinterest:'#E60023', TikTok:'#00F2EA', Reddit:'#FF4500', 'Shopify Shop':'#96BF48', OpenAI:'#10a37f' };
@@ -4354,6 +4354,7 @@ async function init(){
       _loadJson('/data/eraclea_campaigns_by_month.json', d=>{ERACLEA_CAMPAIGNS_BY_MONTH=d;}, false),
       _loadJson('/data/walmart_ads.json',             d=>{WALMART_ADS=d;},               false),
       _loadJson('/data/walmart_revenue.json',         d=>{WALMART_REVENUE=d;},           false),
+      _loadJson('/data/meta_ads.json',                d=>{META_ADS=d;},                  false),
     ]);
     _showDataLoadBanner(_loadFailures);
     // MUST run before the two injects below: they rebuild Total Paid Media from
@@ -4361,6 +4362,7 @@ async function init(){
     // Walmart first means the totals pick it up automatically instead of needing
     // their own recomputation.
     injectWalmartAdsData();
+    injectMetaAdsData();
     injectHistoricalApiData();
     injectJuneApiData();
     // Last: injectHistorical/injectJune both ASSIGN DATA.channels[mk], so anything
@@ -5305,6 +5307,39 @@ function injectWalmartAdsData(){
       cvr:w.clicks>0?rd(w.orders/w.clicks*100):null,
     };
     const idx=chs.findIndex(c=>c.channel==='Walmart');
+    if(idx>=0) chs[idx]=entry; else chs.push(entry);
+  });
+}
+
+// Meta from the Marketing API (skinuva/fetch_meta_ads.py -> meta_ads.json) replaces the
+// Sheet's hand-typed Meta row for any month the API has. Months the API doesn't cover keep
+// the Sheet row, so turning the API on can never blank out history.
+// Runs before injectHistorical/injectJune for the same reason Walmart does: those rebuild
+// Total Paid Media from whatever non-Amazon/Google channels are already in the array.
+// totalSales stays null on purpose: Meta has no "total sales" of its own, and its
+// purchase value is Meta-ATTRIBUTED (like Google's conversion value), never revenue.
+function injectMetaAdsData(){
+  const months=(META_ADS&&META_ADS.months)||{};
+  if(!DATA||!Object.keys(months).length) return;
+  const rd=(n,d=2)=>Math.round(n*Math.pow(10,d))/Math.pow(10,d);
+  Object.entries(months).forEach(([mk,m])=>{
+    if(!m||!(m.spend>0)) return;
+    let chs=DATA.channels[mk];
+    if(!chs) chs=DATA.channels[mk]=[];
+    const entry={
+      channel:'Meta',
+      adSpend:rd(m.spend), adSales:rd(m.adSales||0),
+      acos:m.adSales>0?rd(m.spend/m.adSales*100):null,
+      totalSales:null, tacos:null,
+      impressions:m.impressions, clicks:m.clicks,
+      ctr:m.impressions>0?rd(m.clicks/m.impressions*100):null,
+      cpc:m.clicks>0?rd(m.spend/m.clicks):null,
+      orders:m.orders!=null?Math.round(m.orders):null,
+      aov:m.orders>0?rd(m.adSales/m.orders):null,
+      cvr:m.clicks>0?rd(m.orders/m.clicks*100):null,
+      _source:'meta-api',
+    };
+    const idx=chs.findIndex(c=>c.channel==='Meta');
     if(idx>=0) chs[idx]=entry; else chs.push(entry);
   });
 }
