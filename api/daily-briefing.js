@@ -216,7 +216,7 @@ module.exports = async function handler(req, res) {
     const concFlag = topBrandPct > 60 ? ' — high concentration' : '';
     attachments.push(attachment('#aaaaaa', [`*Budget Concentration:* ${top3conc}${concFlag}`]));
 
-    await postToSlack(slackUrl, { text: `Medaltus Portfolio — ${dateStr}`, attachments });
+    await postToSlack(slackUrl, { text: `Medaltus Portfolio — ${dateStr}`, blocks: [{ type: 'section', text: { type: 'mrkdwn', text: headerText } }], attachments });
     return res.status(200).json({ ok: true });
 
   } catch (err) {
