@@ -404,20 +404,20 @@
       ],
       "Skinuva": [
         {
-          "name": "Skinuva - SB - M - video 3.26 v1",
-          "spend": 21.54,
-          "adSales": 0,
-          "orders": 0,
-          "clicks": 9,
-          "impressions": 3709
-        },
-        {
           "name": "Skinuva - SP - Manual - Scar v1 - Non-Branded",
           "spend": 98.23,
           "adSales": 56,
           "orders": 1,
           "clicks": 38,
           "impressions": 41505
+        },
+        {
+          "name": "Skinuva - SB - M - video 3.26 v1",
+          "spend": 21.54,
+          "adSales": 0,
+          "orders": 0,
+          "clicks": 9,
+          "impressions": 3709
         }
       ],
       "Just Bjorn": [
@@ -439,77 +439,77 @@
     "fetched_at": "2026-12-18T18:45:23Z",
     "source": "helium10-walmart"
   },
-  "last_checked_at": "2026-12-30T15:06:57Z",
+  "last_checked_at": "2026-12-31T13:27:16Z",
   "December 2026": {
     "byBrand": {
       "Cloud Cafe": {
-        "spend": 210.21,
+        "spend": 218.64,
         "adSales": 110,
         "orders": 7,
-        "clicks": 192,
-        "impressions": 37748
+        "clicks": 199,
+        "impressions": 38791
       },
       "Skinuva": {
-        "spend": 246.21,
+        "spend": 247.47,
         "adSales": 160,
         "orders": 2,
-        "clicks": 94,
-        "impressions": 176822
+        "clicks": 95,
+        "impressions": 181122
       },
       "Just Bjorn": {
-        "spend": 56.22,
+        "spend": 62.55,
         "adSales": 25,
         "orders": 1,
-        "clicks": 28,
-        "impressions": 14888
+        "clicks": 31,
+        "impressions": 15742
       }
     },
     "campaigns": {
       "Cloud Cafe": [
         {
           "name": "Cloud Cafe - SP - M - 8.26",
-          "spend": 210.21,
+          "spend": 218.64,
           "adSales": 110,
           "orders": 7,
-          "clicks": 192,
-          "impressions": 37748
+          "clicks": 199,
+          "impressions": 38791
         }
       ],
       "Skinuva": [
+        {
+          "name": "Skinuva - SP - Manual - Scar v1 - Non-Branded",
+          "spend": 236.7,
+          "adSales": 160,
+          "orders": 2,
+          "clicks": 90,
+          "impressions": 179402
+        },
         {
           "name": "Skinuva - SB - M - video 3.26 v1",
           "spend": 10.77,
           "adSales": 0,
           "orders": 0,
           "clicks": 5,
-          "impressions": 1716
-        },
-        {
-          "name": "Skinuva - SP - Manual - Scar v1 - Non-Branded",
-          "spend": 235.44,
-          "adSales": 160,
-          "orders": 2,
-          "clicks": 89,
-          "impressions": 175106
+          "impressions": 1720
         }
       ],
       "Just Bjorn": [
         {
           "name": "just bjorn - SP - M - travel",
-          "spend": 56.22,
+          "spend": 62.55,
           "adSales": 25,
           "orders": 1,
-          "clicks": 28,
-          "impressions": 14888
+          "clicks": 31,
+          "impressions": 15742
         }
       ]
     },
     "range": {
       "since": "2026-12-01",
-      "until": "2026-12-29"
+      "until": "2026-12-30"
     },
     "profileId": "224591",
-    "fetched_at": "2026-12-30T12:39:06Z",
+    "fetched_at": "2026-12-31T13:27:16Z",
     "source": "helium10-walmart"
   }
 }
