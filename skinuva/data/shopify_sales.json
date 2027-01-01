@@ -123,9 +123,9 @@
     "source": "shopifyql-total_sales-by-sales_channel"
   },
   "December 2026": {
-    "total": 46598.95,
+    "total": 48528.08,
     "byChannel": {
-      "Online Store": 42867.9,
+      "Online Store": 44797.03,
       "Draft Orders": 15179.08,
       "Seal Subscriptions": 1984.39,
       "Shop": 1429.89,
@@ -139,9 +139,9 @@
     "excludedTotal": 15179.08,
     "range": {
       "since": "2026-12-01",
-      "until": "2026-12-30"
+      "until": "2026-12-31"
     },
-    "fetched_at": "2026-12-31T20:56:23Z",
+    "fetched_at": "2027-01-01T15:17:45Z",
     "source": "shopifyql-total_sales-by-sales_channel"
   }
 }
