@@ -141,7 +141,24 @@
       "since": "2026-12-01",
       "until": "2026-12-31"
     },
-    "fetched_at": "2027-01-01T21:09:36Z",
+    "fetched_at": "2027-01-02T14:03:40Z",
+    "source": "shopifyql-total_sales-by-sales_channel"
+  },
+  "January 2027": {
+    "total": 1358.96,
+    "byChannel": {
+      "Online Store": 1164.92,
+      "Seal Subscriptions": 194.04
+    },
+    "excludedChannels": [
+      "Draft Orders"
+    ],
+    "excludedTotal": 0.0,
+    "range": {
+      "since": "2027-01-01",
+      "until": "2027-01-01"
+    },
+    "fetched_at": "2027-01-02T14:03:40Z",
     "source": "shopifyql-total_sales-by-sales_channel"
   }
 }
