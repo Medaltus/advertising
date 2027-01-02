@@ -629,52 +629,54 @@
   },
   "December 2026": {
     "amazon": {
-      "spend": 19638.09,
+      "spend": 19633.39,
       "adSales": 58796.3,
-      "totalSales": 127547.95,
+      "totalSales": 127192.95,
       "orders": 739,
-      "clicks": 7337,
-      "impressions": 2667356,
+      "clicks": 7335,
+      "impressions": 2667222,
       "totalSalesSource": "sp-api-brand-filtered"
     },
     "google": {
       "spend": 13634.57,
-      "adSales": 29391.81,
-      "conversions": 286,
+      "adSales": 29513.31,
+      "conversions": 288,
       "clicks": 5529,
       "impressions": 718801
     },
     "shopify": 48528.08,
     "walmart": 1469.5,
-    "combinedTotalSales": 177545.53,
-    "fetched_at": "2027-01-02T13:47:24Z",
+    "combinedTotalSales": 177190.53,
+    "fetched_at": "2027-01-02T19:21:39Z",
     "refunds": 4245.9,
     "refundsSource": "sp-api-finances",
-    "netAmazonSales": 123302.05,
-    "netCombinedTotalSales": 173299.63
+    "netAmazonSales": 122947.05,
+    "netCombinedTotalSales": 172944.63
   },
   "January 2027": {
     "amazon": {
       "spend": 517.65,
-      "adSales": 1598.27,
-      "totalSales": null,
-      "orders": 21,
+      "adSales": 1658.27,
+      "totalSales": 4443.27,
+      "orders": 22,
       "clicks": 227,
-      "impressions": 76460,
-      "totalSalesSource": "unavailable (brand missing from SP-API response)"
+      "impressions": 76640,
+      "totalSalesSource": "sp-api-brand-filtered"
     },
     "google": {
-      "spend": 0.0,
-      "adSales": 0.0,
-      "conversions": 0,
-      "clicks": 0,
-      "impressions": 0
+      "spend": 362.61,
+      "adSales": 906.87,
+      "conversions": 8,
+      "clicks": 176,
+      "impressions": 23039
     },
     "shopify": 1358.96,
     "walmart": 0.0,
-    "combinedTotalSales": null,
-    "fetched_at": "2027-01-02T13:47:24Z",
+    "combinedTotalSales": 5802.23,
+    "fetched_at": "2027-01-02T19:21:39Z",
     "refunds": 80.0,
-    "refundsSource": "sp-api-finances"
+    "refundsSource": "sp-api-finances",
+    "netAmazonSales": 4363.27,
+    "netCombinedTotalSales": 5722.23
   }
 }
